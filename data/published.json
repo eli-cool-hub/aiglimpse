@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "slug": "russia-extends-ai-strategy-through-2036-to-address-labor-shortage-c4368543",
+      "title": "Russia Extends AI Strategy Through 2036 to Address Labor Shortage",
+      "subtitle": "Putin proposes decade-long expansion of national artificial intelligence roadmap, positioning automation as demographic solution amid economic pressures.",
+      "category": "ethics",
+      "publishedAt": "2026-11-29T15:31:56.000Z",
+      "sourceUrl": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
+      "sourceName": "AI Weekly",
+      "sourceTier": 2,
+      "image": "/images/articles/russia-extends-ai-strategy-through-2036-to-address-labor-shortage-c4368543.jpg"
+    },
+    {
       "slug": "uk-parliament-demands-anthropic-release-unredacted-ai-safety-report-9cc3e804",
       "title": "UK Parliament Demands Anthropic Release Unredacted AI Safety Report",
       "subtitle": "British lawmakers intensify scrutiny of AI safety practices by compelling Anthropic to justify content removal from critical security assessment.",
@@ -15177,6 +15188,7 @@
     "514a1598ae09d5cd",
     "356cc6d92f869b03",
     "f2869957b181b2f3",
-    "9cc3e804ca3a7a74"
+    "9cc3e804ca3a7a74",
+    "c43685433eedc36c"
   ]
 }
