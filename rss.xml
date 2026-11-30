@@ -7,6 +7,14 @@
     <language>en-us</language>
     <atom:link href="https://aiglimpse.ai/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Congress to Grill Nvidia CEO on Alleged China Chip Diversion</title>
+      <link>https://aiglimpse.ai/articles/congress-to-grill-nvidia-ceo-on-alleged-china-chip-diversion-5fe93ecc</link>
+      <guid isPermaLink="true">https://aiglimpse.ai/articles/congress-to-grill-nvidia-ceo-on-alleged-china-chip-diversion-5fe93ecc</guid>
+      <description>Lawmakers prepare pointed questions about advanced AI semiconductors reaching Beijing through unauthorized channels.</description>
+      <pubDate>Sun, 29 Nov 2026 21:28:27 GMT</pubDate>
+      <category>Ethics &amp; Policy</category>
+    </item>
+    <item>
       <title>Russia Extends AI Strategy Through 2036 to Address Labor Shortage</title>
       <link>https://aiglimpse.ai/articles/russia-extends-ai-strategy-through-2036-to-address-labor-shortage-c4368543</link>
       <guid isPermaLink="true">https://aiglimpse.ai/articles/russia-extends-ai-strategy-through-2036-to-address-labor-shortage-c4368543</guid>
@@ -396,14 +404,6 @@
       <guid isPermaLink="true">https://aiglimpse.ai/articles/new-research-reveals-how-large-step-sizes-change-adversarial-training-dynamics-1c05db85</guid>
       <description>Study shows gradient descent behaves fundamentally differently when hardening AI models against attacks, with implications for training efficiency.</description>
       <pubDate>Thu, 05 Nov 2026 18:48:50 GMT</pubDate>
-      <category>AI Research</category>
-    </item>
-    <item>
-      <title>Robots Learn Multiple Tasks Better Through Online Reinforcement Learning</title>
-      <link>https://aiglimpse.ai/articles/robots-learn-multiple-tasks-better-through-online-reinforcement-learning-24913e5c</link>
-      <guid isPermaLink="true">https://aiglimpse.ai/articles/robots-learn-multiple-tasks-better-through-online-reinforcement-learning-24913e5c</guid>
-      <description>New research shows foundation model robots can improve across diverse tasks simultaneously during deployment, challenging assumptions about narrow task adaptation.</description>
-      <pubDate>Wed, 04 Nov 2026 18:52:28 GMT</pubDate>
       <category>AI Research</category>
     </item>
   </channel>
