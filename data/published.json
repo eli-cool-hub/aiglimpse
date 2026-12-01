@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "slug": "fbi-mobilizes-nationwide-task-force-to-counter-ai-powered-cyberattacks-494e6877",
+      "title": "FBI Mobilizes Nationwide Task Force to Counter AI-Powered Cyberattacks",
+      "subtitle": "Federal agencies launch coordinated 90-day defensive campaign targeting machine learning exploits across critical infrastructure.",
+      "category": "ethics",
+      "publishedAt": "2026-12-01T03:33:19.000Z",
+      "sourceUrl": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+      "sourceName": "AI Weekly",
+      "sourceTier": 2,
+      "image": "/images/articles/fbi-mobilizes-nationwide-task-force-to-counter-ai-powered-cyberattacks-494e6877.jpg"
+    },
+    {
       "slug": "congress-to-grill-nvidia-ceo-on-alleged-china-chip-diversion-5fe93ecc",
       "title": "Congress to Grill Nvidia CEO on Alleged China Chip Diversion",
       "subtitle": "Lawmakers prepare pointed questions about advanced AI semiconductors reaching Beijing through unauthorized channels.",
@@ -15201,6 +15212,7 @@
     "f2869957b181b2f3",
     "9cc3e804ca3a7a74",
     "c43685433eedc36c",
-    "5fe93ecca74b3ff9"
+    "5fe93ecca74b3ff9",
+    "494e687790c2fbde"
   ]
 }

@@ -7,6 +7,14 @@
     <language>en-us</language>
     <atom:link href="https://aiglimpse.ai/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>FBI Mobilizes Nationwide Task Force to Counter AI-Powered Cyberattacks</title>
+      <link>https://aiglimpse.ai/articles/fbi-mobilizes-nationwide-task-force-to-counter-ai-powered-cyberattacks-494e6877</link>
+      <guid isPermaLink="true">https://aiglimpse.ai/articles/fbi-mobilizes-nationwide-task-force-to-counter-ai-powered-cyberattacks-494e6877</guid>
+      <description>Federal agencies launch coordinated 90-day defensive campaign targeting machine learning exploits across critical infrastructure.</description>
+      <pubDate>Tue, 01 Dec 2026 03:33:19 GMT</pubDate>
+      <category>Ethics &amp; Policy</category>
+    </item>
+    <item>
       <title>Congress to Grill Nvidia CEO on Alleged China Chip Diversion</title>
       <link>https://aiglimpse.ai/articles/congress-to-grill-nvidia-ceo-on-alleged-china-chip-diversion-5fe93ecc</link>
       <guid isPermaLink="true">https://aiglimpse.ai/articles/congress-to-grill-nvidia-ceo-on-alleged-china-chip-diversion-5fe93ecc</guid>
@@ -396,14 +404,6 @@
       <guid isPermaLink="true">https://aiglimpse.ai/articles/new-ai-system-rates-cyclist-safety-in-real-time-using-handlebar-cameras-3d8f57d4</guid>
       <description>Researchers combine vision models and explainable machine learning to continuously monitor perceived hazards on urban routes, offering planners quantifiable infrastructure impact metrics.</description>
       <pubDate>Thu, 05 Nov 2026 18:33:58 GMT</pubDate>
-      <category>AI Research</category>
-    </item>
-    <item>
-      <title>New Research Reveals How Large Step Sizes Change Adversarial Training Dynamics</title>
-      <link>https://aiglimpse.ai/articles/new-research-reveals-how-large-step-sizes-change-adversarial-training-dynamics-1c05db85</link>
-      <guid isPermaLink="true">https://aiglimpse.ai/articles/new-research-reveals-how-large-step-sizes-change-adversarial-training-dynamics-1c05db85</guid>
-      <description>Study shows gradient descent behaves fundamentally differently when hardening AI models against attacks, with implications for training efficiency.</description>
-      <pubDate>Thu, 05 Nov 2026 18:48:50 GMT</pubDate>
       <category>AI Research</category>
     </item>
   </channel>
