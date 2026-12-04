@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "slug": "anthropics-lattice-discovery-falls-short-of-breaking-encryption-0f737758",
+      "title": "Anthropic's Lattice Discovery Falls Short of Breaking Encryption",
+      "subtitle": "Security experts conclude AI lab's cryptography findings pose no immediate threat to deployed standards.",
+      "category": "ethics",
+      "publishedAt": "2026-12-04T06:12:01.000Z",
+      "sourceUrl": "https://techpolicy.press/how-to-respond-not-if-but-when-encryption-algorithms-are-put-to-the-test",
+      "sourceName": "AI Weekly",
+      "sourceTier": 2,
+      "image": "/images/articles/anthropics-lattice-discovery-falls-short-of-breaking-encryption-0f737758.jpg"
+    },
+    {
       "slug": "federal-agencies-face-wave-of-ai-powered-cyberattacks-cisa-warns-318b12cd",
       "title": "Federal Agencies Face Wave of AI-Powered Cyberattacks, CISA Warns",
       "subtitle": "Autonomous offensive frameworks are enabling attackers to breach government and critical infrastructure at unprecedented speed and scale.",
@@ -15225,6 +15236,7 @@
     "c43685433eedc36c",
     "5fe93ecca74b3ff9",
     "494e687790c2fbde",
-    "318b12cd9e4e59b5"
+    "318b12cd9e4e59b5",
+    "0f7377588fcc6c00"
   ]
 }
