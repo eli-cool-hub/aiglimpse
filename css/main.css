@@ -115,10 +115,9 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.1;
   color: var(--color-ink);
   letter-spacing: -0.02em;
-  /* Let Fraunces pick a sturdy optical size for the actual font-size.
-     Forcing opsz 144 made every headline a hairline display cut, which
-     renders as pale gray on screen. */
-  font-optical-sizing: auto;
+  /* A mid optical size with softened hairlines. The old opsz 144 cut
+     turned every headline into a pale hairline on screen. */
+  font-variation-settings: "opsz" 32, "SOFT" 55, "WONK" 1;
 }
 
 h1 { font-size: clamp(2.25rem, 5vw, var(--text-5xl)); font-weight: 700; }
@@ -1468,10 +1467,11 @@ main { animation: ag-fade-in 0.4s ease-out both; }
 .briefing h1 {
   font-family: var(--font-display);
   font-weight: 700;
+  font-variation-settings: "opsz" 20, "SOFT" 80, "WONK" 1;
   font-size: clamp(2.6rem, 7vw, 4.5rem);
   letter-spacing: -0.035em;
   line-height: 0.98;
-  color: var(--color-ink);
+  color: #0a0a0a;
   margin-bottom: var(--space-4);
 }
 .briefing-dek {
@@ -1498,10 +1498,11 @@ main { animation: ag-fade-in 0.4s ease-out both; }
 .briefing-item h2 {
   font-family: var(--font-display);
   font-size: clamp(1.45rem, 2.6vw, 1.85rem);
-  font-weight: 600;
+  font-weight: 700;
+  font-variation-settings: "opsz" 20, "SOFT" 70, "WONK" 1;
   letter-spacing: -0.03em;
   line-height: 1.15;
-  color: var(--color-ink);
+  color: #0a0a0a;
   margin-bottom: var(--space-3);
 }
 .briefing-item--lead h2 {
