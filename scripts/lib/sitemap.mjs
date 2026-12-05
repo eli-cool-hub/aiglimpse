@@ -165,12 +165,21 @@ export async function regenerateSitemap(published, siteUrl = 'https://aiglimpse.
   }));
 
   for (const e of editions) {
-    if ((e.items || []).length) pageEntries.push(urlXml({
+    if (!(e.items || []).length) continue;
+    pageEntries.push(urlXml({
       loc: `${base}/briefings/${e.date}`,
       lastmod: e.date,
       changefreq: 'weekly',
       priority: '0.7'
     }));
+    e.items.forEach((_, i) => {
+      pageEntries.push(urlXml({
+        loc: `${base}/briefings/${e.date}-${i + 1}`,
+        lastmod: e.date,
+        changefreq: 'weekly',
+        priority: '0.8'
+      }));
+    });
   }
 
   const indexXml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -192,7 +201,9 @@ export async function regenerateSitemap(published, siteUrl = 'https://aiglimpse.
 
   const urls = collectIndexableUrls(published, base);
   for (const e of editions) {
-    if ((e.items || []).length) urls.push(`${base}/briefings/${e.date}`);
+    if (!(e.items || []).length) continue;
+    urls.push(`${base}/briefings/${e.date}`);
+    e.items.forEach((_, i) => urls.push(`${base}/briefings/${e.date}-${i + 1}`));
   }
   return [...new Set(urls)];
 }

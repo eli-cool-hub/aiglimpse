@@ -171,15 +171,22 @@ function headHtml({ title, description, canonical }) {
 </head>`;
 }
 
+export function itemPath(edition, index) {
+  return `/briefings/${edition.date}-${index + 1}`;
+}
+
 export function briefingItemsHtml(edition) {
-  return (edition.items || []).map((item, i) => `<li class="briefing-item${i === 0 ? ' briefing-item--lead' : ''}">
+  return (edition.items || []).map((item, i) => {
+    const href = itemPath(edition, i);
+    return `<li class="briefing-item${i === 0 ? ' briefing-item--lead' : ''}" id="item-${i + 1}">
         <span class="briefing-num">${String(i + 1).padStart(2, '0')}</span>
         <div>
-          <h2>${escapeHtml(item.title)}</h2>
+          <h2><a href="${href}">${escapeHtml(item.title)}</a></h2>
           <p>${escapeHtml(item.why)}</p>
-          <p class="briefing-source"><a href="${escapeHtml(item.sourceUrl)}" rel="noopener noreferrer">Read it at ${escapeHtml(item.sourceName)}</a></p>
+          <p class="briefing-source"><a href="${href}">Read it here</a> <span>Source: ${escapeHtml(item.sourceName)}</span></p>
         </div>
-      </li>`).join('\n      ');
+      </li>`;
+  }).join('\n      ');
 }
 
 export function briefingBlockHtml(edition, { developing = null } = {}) {
@@ -196,7 +203,7 @@ export function briefingBlockHtml(edition, { developing = null } = {}) {
       <div class="briefing-developing">
         <p class="briefing-kicker">Since this edition</p>
         <ul>
-          ${developing.items.map(item => `<li><a href="${escapeHtml(item.sourceUrl)}" rel="noopener noreferrer">${escapeHtml(item.title)}</a> <span>${escapeHtml(item.sourceName)}</span></li>`).join('')}
+          ${developing.items.map((item, i) => `<li><a href="${itemPath(developing, i)}">${escapeHtml(item.title)}</a> <span>${escapeHtml(item.sourceName)}</span></li>`).join('')}
         </ul>
       </div>` : '';
   return `<section class="briefing">
@@ -207,7 +214,7 @@ export function briefingBlockHtml(edition, { developing = null } = {}) {
         <ol class="briefing-list">
       ${briefingItemsHtml(edition)}
         </ol>
-        <p class="briefing-note">We link the original reporting. We do not rewrite it. Edited by Eli.</p>
+        <p class="briefing-note">The story stays on AI Glimpse. The outlet that first reported it is credited underneath.</p>
         ${developingHtml}
       </div>
     </section>`;
@@ -250,7 +257,7 @@ export async function writeBriefingPages(data) {
         <ol class="briefing-list">
       ${briefingItemsHtml(edition)}
         </ol>
-        <p class="briefing-note">We link the original reporting. We do not rewrite it. Edited by Eli. <a href="/">Today's briefing</a></p>
+        <p class="briefing-note">The story stays on AI Glimpse. The outlet that first reported it is credited underneath. <a href="/">Today's briefing</a></p>
       </div>
     </section>`,
       jsonLd: {
@@ -260,7 +267,7 @@ export async function writeBriefingPages(data) {
         datePublished: edition.date,
         dateModified: edition.updatedAt || edition.date,
         description,
-        author: { '@type': 'Person', name: 'Eli' },
+        author: { '@type': 'Organization', name: 'AI Glimpse' },
         publisher: {
           '@type': 'Organization',
           name: 'AI Glimpse',
@@ -271,6 +278,45 @@ export async function writeBriefingPages(data) {
       }
     });
     await fs.writeFile(path.join(dir, `${edition.date}.html`), html);
+
+    for (let i = 0; i < (edition.items || []).length; i++) {
+      const item = edition.items[i];
+      const pathName = itemPath(edition, i);
+      const storyCanonical = `https://aiglimpse.ai${pathName}`;
+      const storyHtml = pageShell({
+        title: `${item.title} | AI Glimpse`,
+        description: item.why,
+        canonical: storyCanonical,
+        active: '/briefings',
+        body: `<section class="briefing">
+      <div class="container container--narrow">
+        <p class="briefing-kicker"><a href="/briefings/${edition.date}">${escapeHtml(formatLongDate(edition.date))}</a></p>
+        <h1>${escapeHtml(item.title)}</h1>
+        <p class="briefing-dek">${escapeHtml(item.why)}</p>
+        <p class="briefing-note">Source: <a href="${escapeHtml(item.sourceUrl)}" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a>. This account was written for AI Glimpse.</p>
+        <p class="briefing-note"><a href="/">Back to today's briefing</a></p>
+      </div>
+    </section>`,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'NewsArticle',
+          headline: item.title,
+          datePublished: edition.date,
+          dateModified: edition.updatedAt || edition.date,
+          description: item.why,
+          author: { '@type': 'Organization', name: 'AI Glimpse' },
+          publisher: {
+            '@type': 'Organization',
+            name: 'AI Glimpse',
+            url: 'https://aiglimpse.ai/',
+            logo: { '@type': 'ImageObject', url: 'https://aiglimpse.ai/images/logo.svg' }
+          },
+          mainEntityOfPage: storyCanonical,
+          isBasedOn: item.sourceUrl
+        }
+      });
+      await fs.writeFile(path.join(dir, `${edition.date}-${i + 1}.html`), storyHtml);
+    }
   }
 
   const list = editions.map(e => `<li>

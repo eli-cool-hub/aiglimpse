@@ -31,7 +31,7 @@ export const CATEGORY_LINKS = [
 // Weights trimmed to what main.css actually uses.
 // Bump this when main.css changes. Cloudflare caches /css/main.css for hours,
 // so a new filename query is the only way a design fix shows up the same day.
-export const CSS_HREF = '/css/main.css?v=20261205c';
+export const CSS_HREF = '/css/main.css?v=20261205d';
 
 export const FONT_LINKS = `<link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,7 +94,7 @@ export function footerHtml() {
           <a href="/" class="logo">
             ${WORDMARK}
           </a>
-          <p>A five-minute AI briefing. What changed, why it matters, and a link to the original reporting.</p>
+          <p>A five-minute AI briefing. What changed, why it matters, and the source credited.</p>
         </div>
         <div class="footer-col">
           <h5>Categories</h5>

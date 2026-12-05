@@ -1515,6 +1515,8 @@ main { animation: ag-fade-in 0.4s ease-out both; }
   max-width: 40rem;
 }
 .briefing-source { margin-top: var(--space-3); }
+.briefing-item h2 a { color: inherit; }
+.briefing-item h2 a:hover { color: var(--color-accent-deep); }
 .briefing-source a {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
@@ -1522,6 +1524,15 @@ main { animation: ag-fade-in 0.4s ease-out both; }
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--color-accent-deep);
+}
+.briefing-source span {
+  display: block;
+  margin-top: 0.35rem;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-ink-muted);
 }
 .briefing-note {
   margin-top: var(--space-5);
