@@ -10,7 +10,8 @@
  *   5. GitHub Trending AI repos, Tier 2 for tools
  *   6. NewsAPI.ai (optional), Tier 3 breadth backup
  *
- * Dedupes across sources, prioritizes authoritative sources, rewrites with Claude.
+ * Dedupes across sources, then adds one short briefing item. It does not
+ * publish a rewritten article.
  *
  * Required env: ANTHROPIC_API_KEY · SITE_URL
  * Optional env: NEWSAPI_KEY · INDEXNOW_KEY
@@ -29,7 +30,7 @@ import { generateArticleImage, generateInlineImages, injectInlineImages, resetIm
 import { buildHomepage } from './build-homepage.mjs';
 import { buildCategories } from './build-categories.mjs';
 import { buildLlmsTxt } from './build-llms-txt.mjs';
-import { syndicate, syndicationStats } from './lib/syndicate.mjs';
+import { addBriefingItem, loadBriefings, editionDate, scrubDash, publisherName } from './lib/briefing.mjs';
 import { EVERGREEN_LINK_MAP } from './lib/evergreen-links.mjs';
 import { regenerateSitemap as writeSitemap, pingIndexNow } from './lib/sitemap.mjs';
 import { headerHtml, footerHtml, FONT_LINKS } from './lib/chrome.mjs';
@@ -400,17 +401,54 @@ function generateArticleHtml({ rewritten, source, slug, category, publishedAt, r
 </html>`;
 }
 
+async function distillBrief(source) {
+  const summary = scrubDash(source.summary || source.body || source.title || '').slice(0, 320);
+  if (!ANTHROPIC_API_KEY) {
+    return { title: scrubDash(source.title).slice(0, 110), why: summary || scrubDash(source.title) };
+  }
+  const prompt = `You write one item for the AI Glimpse daily briefing. The reader is a person who builds or buys AI tools.
+
+Source title: ${source.title}
+Source publication: ${source.source?.title || 'Unknown'}
+Source URL: ${source.url}
+Source text:
+${(source.body || source.summary || '').slice(0, 3500)}
+
+Return ONLY JSON:
+{"title":"factual headline, max 90 characters","why":"Two sentences. First: what happened, named to the source. Second: who should care and what changes for them. Use only facts in the source.","reject":false}
+
+If the source is not about AI, return {"reject":true}.
+Never use em dashes or en dashes. No clickbait. Do not copy a full paragraph.`;
+
+  const res = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'x-api-key': ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' },
+    body: JSON.stringify({ model: 'claude-haiku-4-5-20251001', max_tokens: 400, messages: [{ role: 'user', content: prompt }] })
+  });
+  if (!res.ok) throw new Error(`Claude API: ${res.status} ${await res.text()}`);
+  const data = await res.json();
+  const clean = data.content[0].text.trim().replace(/^```(?:json)?\s*|\s*```$/g, '');
+  const parsed = JSON.parse(clean);
+  if (parsed.reject) {
+    const err = new Error('not a briefing item');
+    err.skipped = true;
+    throw err;
+  }
+  return { title: scrubDash(parsed.title).slice(0, 110), why: scrubDash(parsed.why).slice(0, 420) };
+}
+
 async function regenerateSitemapAndRss(published) {
   await writeSitemap(published, SITE_URL, ROOT);
 
-  const recent = published.articles.slice(0, 1000);
-  const rssItems = recent.slice(0, 50).map(a => `    <item>
-      <title>${escapeHtml(a.title)}</title>
-      <link>${SITE_URL}/articles/${a.slug}</link>
-      <guid isPermaLink="true">${SITE_URL}/articles/${a.slug}</guid>
-      <description>${escapeHtml(a.subtitle || a.title)}</description>
-      <pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate>
-      <category>${escapeHtml(CATEGORIES[a.category]?.name || 'AI')}</category>
+  const briefings = await loadBriefings();
+  const editions = [...(briefings.editions || [])].sort((a, b) => b.date.localeCompare(a.date));
+  const rssItems = editions.slice(0, 20).map(e => `    <item>
+      <title>${escapeHtml(e.title || `AI Glimpse briefing ${e.date}`)}</title>
+      <link>${SITE_URL}/briefings/${e.date}</link>
+      <guid isPermaLink="true">${SITE_URL}/briefings/${e.date}</guid>
+      <description>${escapeHtml((e.items || []).map(i => i.title).join(' · ') || e.dek || '')}</description>
+      <pubDate>${new Date(e.updatedAt || `${e.date}T12:00:00.000Z`).toUTCString()}</pubDate>
+      <category>Briefing</category>
     </item>`).join('\n');
 
   await fs.writeFile(path.join(ROOT, 'rss.xml'), `<?xml version="1.0" encoding="UTF-8"?>
@@ -418,7 +456,7 @@ async function regenerateSitemapAndRss(published) {
   <channel>
     <title>AI Glimpse</title>
     <link>${SITE_URL}/</link>
-    <description>Your daily glimpse into AI</description>
+    <description>The five-minute AI briefing. What changed, why it matters, and the original source.</description>
     <language>en-us</language>
     <atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml"/>
 ${rssItems}
@@ -467,95 +505,43 @@ async function main() {
   const distribution = Object.entries(picks).map(([c, n]) => `${c}=${n}`).join(' ');
   console.log(`  ✓ Selected ${selected.length} for publication (per-cat cap ${PER_CATEGORY_CAP}): ${distribution}\n`);
 
-  console.log('PHASE 4: Rewrite & Publish');
+  console.log('PHASE 4: Briefing');
   const newUrls = [];
   let count = 0;
-  resetImageSession();
+  const todayKey = editionDate();
+  const existingBrief = await loadBriefings();
+  const todayEdition = (existingBrief.editions || []).find(e => e.date === todayKey);
+  const room = 5 - (todayEdition?.items?.length || 0);
 
-  for (const item of selected) {
-    try {
-      const rewritten = await rewriteArticle(item);
-      if (!isAiRelevant({
-        title: rewritten.title,
-        summary: rewritten.subtitle,
-        body: `${rewritten.body_html || ''} ${(rewritten.keywords || []).join(' ')}`
-      }, { minScore: 4 })) {
-        console.log(`  ↪ skip after rewrite (not AI enough): ${rewritten.title?.substring(0, 70)}`);
-        continue;
-      }
-      const category = classify(`${rewritten.title} ${rewritten.body_html}`, item.suggestedCategory);
-      rewritten.body_html = addInternalLinks(rewritten.body_html, category, published);
-      const hash = contentHash(item);
-      const slug = slugify(rewritten.title) + '-' + hash.substring(0, 8);
-      const publishedAt = new Date(item.publishedAt);
-      const wordCount = rewritten.body_html.replace(/<[^>]+>/g, ' ').split(/\s+/).length;
-      const readingMinutes = Math.max(2, Math.round(wordCount / 220));
-
-      const imageOpts = {
-        title: rewritten.title,
-        subtitle: rewritten.subtitle,
-        keywords: rewritten.keywords || [],
-        bodyHtml: rewritten.body_html,
-        category
-      };
-
-      const imagePath = await generateArticleImage(slug, imageOpts);
-
-      // Inline image: only for longer news articles (3+ H2s, ~500+ words).
-      const h2Count = (rewritten.body_html.match(/<h2\b/gi) || []).length;
-      if (h2Count >= 3 && wordCount >= 500) {
-        const inline = await generateInlineImages(slug, imageOpts, null, 1);
-        rewritten.body_html = injectInlineImages(rewritten.body_html, inline);
-      }
-
-      const html = generateArticleHtml({ rewritten, source: item, slug, category, publishedAt, readingMinutes, imagePath, published });
-      await fs.writeFile(path.join(ARTICLES_DIR, `${slug}.html`), html);
-
-      published.articles.unshift({
-        slug, title: rewritten.title, subtitle: rewritten.subtitle, category,
-        publishedAt: publishedAt.toISOString(), sourceUrl: item.url,
-        sourceName: item.source.title, sourceTier: item.source.tier,
-        image: imagePath
-      });
-      published.hashes.push(hash);
-      newUrls.push(`${SITE_URL}/articles/${slug}`);
-      count++;
-      console.log(`  ✓ [${item.source.title}] ${rewritten.title.substring(0, 70)}`);
-
-      // Syndicate to Medium / Dev.to / Hashnode with canonical_url back to
-      // aiglimpse.ai. Quality gates inside syndicate() skip short news
-      // and non-technical categories per platform. Never blocks publishing.
+  if (room <= 0) {
+    console.log(`  ✓ Briefing for ${todayKey} already has 5 items. Holding new stories for the next edition.\n`);
+  } else {
+    for (const item of selected) {
+      if (count >= room) break;
       try {
-        const synd = await syndicate({
-          slug,
-          title: rewritten.title,
-          subtitle: rewritten.subtitle,
-          excerpt: rewritten.subtitle || rewritten.title,
-          html_body: rewritten.body_html,
-          canonical_url: `${SITE_URL}/articles/${slug}`,
-          tags: [category, 'AI', 'machine learning'],
-          word_count: wordCount,
-          category
+        const brief = await distillBrief(item);
+        const hash = contentHash(item);
+        const added = await addBriefingItem({
+          title: brief.title,
+          why: brief.why,
+          sourceUrl: item.url,
+          sourceName: publisherName(item.url, item.source?.title),
+          category: item.suggestedCategory || 'industry'
         });
-        if (synd.skipped) {
-          console.log(`    · syndication skipped: ${synd.reason}`);
-        } else {
-          if (synd.medium) console.log(`    → medium: ${synd.medium}`);
-          if (synd.devto) console.log(`    → dev.to: ${synd.devto}`);
-          if (synd.hashnode) console.log(`    → hashnode: ${synd.hashnode}`);
-          if (synd.gates) {
-            const decided = Object.entries(synd.gates).map(([p, ok]) => `${p}=${ok ? '✓' : '×'}`).join(' ');
-            const tokens = Object.entries(synd.tokens_present || {}).map(([p, ok]) => `${p}${ok ? '' : '(no token)'}`).filter(s => s.includes('(')).join(' ');
-            console.log(`    · gates: ${decided} | wc=${synd.word_count} cat=${synd.category}${tokens ? ' | ' + tokens : ''}`);
-          }
-          if (synd.errors) for (const [p, m] of Object.entries(synd.errors)) console.warn(`    ! ${p}: ${m}`);
+        if (!added.added) {
+          console.log(`  ↪ ${added.reason}: ${brief.title.slice(0, 70)}`);
+          if (added.reason === 'edition-full') break;
+          continue;
         }
+        published.hashes.push(hash);
+        newUrls.push(`${SITE_URL}/`);
+        newUrls.push(`${SITE_URL}/briefings/${todayKey}`);
+        count++;
+        console.log(`  ✓ briefing: ${brief.title.slice(0, 80)}`);
       } catch (e) {
-        console.warn(`    ! syndication: ${e.message}`);
+        if (e.skipped) console.log(`  ↪ skipped: ${item.title?.slice(0, 60)}`);
+        else console.error(`  ✗ Failed on "${item.title?.substring(0, 60)}": ${e.message}`);
       }
-    } catch (e) {
-      if (e.skipped) console.log(`  ↪ skipped: ${e.message}`);
-      else console.error(`  ✗ Failed on "${item.title?.substring(0, 60)}": ${e.message}`);
     }
   }
 
@@ -577,7 +563,7 @@ async function main() {
   }
 
   console.log(`\n═══════════════════════════════════════════`);
-  console.log(`  ✓ Pipeline complete: ${count} articles published`);
+  console.log(`  ✓ Pipeline complete: ${count} briefing item(s) added`);
   console.log(`═══════════════════════════════════════════`);
 }
 

@@ -26,7 +26,8 @@ const STATIC_LASTMOD = {
   '/pages/terms': '2026-05-27',
   '/pages/advertise': '2026-08-16',
   '/pages/editorial': '2026-06-01',
-  '/pages/about': '2026-06-01',
+  '/pages/about': '2026-12-05',
+  '/briefings': '2026-12-05',
   '/pages/contact': '2026-06-01'
 };
 
@@ -96,13 +97,13 @@ export function categoryPaginationUrls(published, siteUrl) {
 export function staticSitemapUrls(siteUrl) {
   const base = siteUrl.replace(/\/$/, '');
   return [
-    { loc: `${base}/`, priority: 1.0, changefreq: 'hourly' },
-    ...CATEGORY_SLUGS.map(c => ({ loc: `${base}/categories/${c}`, priority: 0.9, changefreq: 'hourly' })),
+    { loc: `${base}/`, priority: 1.0, changefreq: 'daily' },
+    { loc: `${base}/briefings`, priority: 0.8, changefreq: 'daily' },
     { loc: `${base}/guides`, priority: 0.95, changefreq: 'weekly' },
     { loc: `${base}/pages/about`, priority: 0.5, changefreq: 'monthly' },
     { loc: `${base}/pages/contact`, priority: 0.5, changefreq: 'monthly' },
     { loc: `${base}/pages/editorial`, priority: 0.4, changefreq: 'monthly' },
-    { loc: `${base}/pages/advertise`, priority: 0.6, changefreq: 'monthly' },
+    { loc: `${base}/pages/advertise`, priority: 0.4, changefreq: 'monthly' },
     { loc: `${base}/pages/privacy`, priority: 0.3, changefreq: 'yearly' },
     { loc: `${base}/pages/terms`, priority: 0.3, changefreq: 'yearly' }
   ];
@@ -110,12 +111,9 @@ export function staticSitemapUrls(siteUrl) {
 
 export function collectIndexableUrls(published, siteUrl = 'https://aiglimpse.ai') {
   const base = siteUrl.replace(/\/$/, '');
-  const urls = [
-    ...staticSitemapUrls(base).map(u => u.loc),
-    ...categoryPaginationUrls(published, base).map(u => u.loc)
-  ];
+  const urls = staticSitemapUrls(base).map(u => u.loc);
   for (const a of published.articles || []) {
-    urls.push(`${base}/articles/${a.slug}`);
+    if (a.evergreen) urls.push(`${base}/articles/${a.slug}`);
   }
   return [...new Set(urls)];
 }
@@ -135,26 +133,45 @@ export async function regenerateSitemap(published, siteUrl = 'https://aiglimpse.
   const nowIso = new Date().toISOString();
   const pageLastmod = isoDay(newestIso);
 
-  const pageEntries = [...staticSitemapUrls(base), ...categoryPaginationUrls(published, base)].map(u => {
+  const pageEntries = staticSitemapUrls(base).map(u => {
     const pathPart = u.loc.replace(base, '') || '/';
     const lastmod = STATIC_LASTMOD[pathPart] || pageLastmod;
     return urlXml({ ...u, lastmod });
   });
 
-  const articleEntries = articles.map(a => urlXml({
+  const articleEntries = articles.filter(a => a.evergreen).map(a => urlXml({
     loc: `${base}/articles/${a.slug}`,
-    lastmod: isoDay(a.publishedAt),
-    changefreq: a.evergreen ? 'weekly' : 'daily',
-    priority: a.evergreen ? '0.9' : '0.7'
+    lastmod: isoDay(a.updatedAt || a.publishedAt),
+    changefreq: 'weekly',
+    priority: '0.9'
   }));
 
-  const newsEntries = recentNewsArticles(published).map(a => urlXml({
-    loc: `${base}/articles/${a.slug}`,
-    lastmod: isoDay(a.publishedAt),
-    changefreq: 'hourly',
+  let editions = [];
+  try {
+    const raw = JSON.parse(await fs.readFile(path.join(root, 'data', 'briefings.json'), 'utf8'));
+    editions = raw.editions || [];
+  } catch { /* no briefings yet */ }
+
+  const newsCutoff = Date.now() - NEWS_SITEMAP_MAX_AGE_MS;
+  const newsEntries = editions.filter(e => {
+    const t = Date.parse(e.date);
+    return Number.isFinite(t) && t >= newsCutoff && (e.items || []).length;
+  }).map(e => urlXml({
+    loc: `${base}/briefings/${e.date}`,
+    lastmod: e.date,
+    changefreq: 'daily',
     priority: '0.9',
-    news: { publishedAt: a.publishedAt, title: a.title }
+    news: { publishedAt: `${e.date}T12:00:00.000Z`, title: e.title || `AI Glimpse briefing ${e.date}` }
   }));
+
+  for (const e of editions) {
+    if ((e.items || []).length) pageEntries.push(urlXml({
+      loc: `${base}/briefings/${e.date}`,
+      lastmod: e.date,
+      changefreq: 'weekly',
+      priority: '0.7'
+    }));
+  }
 
   const indexXml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -173,7 +190,11 @@ export async function regenerateSitemap(published, siteUrl = 'https://aiglimpse.
     )
   ]);
 
-  return collectIndexableUrls(published, base);
+  const urls = collectIndexableUrls(published, base);
+  for (const e of editions) {
+    if ((e.items || []).length) urls.push(`${base}/briefings/${e.date}`);
+  }
+  return [...new Set(urls)];
 }
 
 export async function pingIndexNow(urls, siteUrl = 'https://aiglimpse.ai') {

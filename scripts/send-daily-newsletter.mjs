@@ -12,6 +12,7 @@
 
 import fs from 'fs/promises';
 import path from 'path';
+import { loadBriefings, featuredEdition, formatLongDate } from './lib/briefing.mjs';
 
 const SITE = (process.env.SITE_URL || 'https://aiglimpse.ai').replace(/\/$/, '');
 const apiKey = process.env.RESEND_API_KEY;
@@ -42,26 +43,14 @@ function formatDate(d) {
   return d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
 }
 
-function pickDigestArticles(articles) {
-  const cutoff = Date.now() - 24 * 3600 * 1000;
-  const recent = articles.filter(a => new Date(a.publishedAt).getTime() >= cutoff);
-  const pool = recent.length >= 3 ? recent : articles.slice(0, 8);
-  const evergreens = articles.filter(a => a.evergreen);
-  const picks = pool.slice(0, 7);
-  if (!picks.some(a => a.evergreen) && evergreens[0]) {
-    picks.push(evergreens[0]);
-  }
-  return picks.slice(0, 8);
-}
-
-function buildEmailHtml(articles, dateLabel, sponsor) {
-  const items = articles.map(a => {
-    const url = `${SITE}/articles/${a.slug}`;
+function buildEmailHtml(edition, dateLabel, sponsor) {
+  const items = (edition?.items || []).map((a, i) => {
     return `<tr>
-      <td style="padding: 0 0 20px 0;">
-        <a href="${url}" style="color:#111;font-size:17px;font-weight:700;text-decoration:none;line-height:1.35;">${escapeHtml(a.title)}</a>
-        ${a.subtitle ? `<p style="margin:6px 0 0 0;color:#555;font-size:15px;line-height:1.5;">${escapeHtml(a.subtitle)}</p>` : ''}
-        <p style="margin:8px 0 0 0;"><a href="${url}" style="color:#ff4d2e;font-size:14px;font-weight:600;text-decoration:none;">Read →</a></p>
+      <td style="padding: 0 0 22px 0;">
+        <p style="margin:0 0 6px 0;font-size:12px;font-weight:700;letter-spacing:0.08em;color:#ff4d2e;">${String(i + 1).padStart(2, '0')}</p>
+        <p style="margin:0;color:#111;font-size:17px;font-weight:700;line-height:1.35;">${escapeHtml(a.title)}</p>
+        <p style="margin:8px 0 0 0;color:#333;font-size:15px;line-height:1.5;">${escapeHtml(a.why)}</p>
+        <p style="margin:8px 0 0 0;"><a href="${escapeHtml(a.sourceUrl)}" style="color:#ff4d2e;font-size:14px;font-weight:600;text-decoration:none;">Read it at ${escapeHtml(a.sourceName)}</a></p>
       </td>
     </tr>`;
   }).join('');
@@ -86,7 +75,7 @@ function buildEmailHtml(articles, dateLabel, sponsor) {
         <tr><td style="padding:28px 28px 8px 28px;">
           <p style="margin:0 0 8px 0;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#ff4d2e;">AI Glimpse Daily</p>
           <h1 style="margin:0 0 8px 0;font-family:Georgia,serif;font-size:26px;line-height:1.25;color:#111;">${escapeHtml(dateLabel)}</h1>
-          <p style="margin:0 0 24px 0;color:#555;font-size:15px;line-height:1.5;">The AI stories that matter, in five minutes.</p>
+          <p style="margin:0 0 24px 0;color:#555;font-size:15px;line-height:1.5;">${escapeHtml(edition?.dek || 'What changed, why it matters, and the original reporting.')}</p>
         </td></tr>
         <tr><td style="padding:0 28px 8px 28px;"><table role="presentation" width="100%">${items}</table></td></tr>
         ${sponsorRow}
@@ -118,18 +107,18 @@ if (state.last_sent_date === today && !process.argv.includes('--force')) {
   process.exit(0);
 }
 
-const published = JSON.parse(await fs.readFile(PUBLISHED_PATH, 'utf8'));
-const articles = pickDigestArticles(published.articles || []);
-if (!articles.length) {
-  console.log('No articles to include — skipping send.');
+const briefings = await loadBriefings();
+const edition = featuredEdition(briefings);
+if (!edition || !(edition.items || []).length) {
+  console.log('No briefing to send. Skipping.');
   process.exit(0);
 }
 
-const dateLabel = formatDate(new Date());
-const subject = `AI Glimpse Daily — ${new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`;
+const dateLabel = formatLongDate(edition.date);
+const subject = `AI Glimpse: ${new Date(edition.date + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}`;
 let sponsor = { active: false };
 try { sponsor = JSON.parse(await fs.readFile(SPONSOR_PATH, 'utf8')); } catch { /* none booked */ }
-const html = buildEmailHtml(articles, dateLabel, sponsor);
+const html = buildEmailHtml(edition, dateLabel, sponsor);
 
 const createRes = await fetch('https://api.resend.com/broadcasts', {
   method: 'POST',
@@ -162,9 +151,10 @@ if (!sendRes.ok) {
 
 state.last_sent_date = today;
 state.last_broadcast_id = created.id;
-state.article_count = articles.length;
+state.article_count = edition.items.length;
+state.edition = edition.date;
 state.sent_at = new Date().toISOString();
 await fs.mkdir(path.dirname(STATE_PATH), { recursive: true });
 await fs.writeFile(STATE_PATH, JSON.stringify(state, null, 2) + '\n');
 
-console.log(`✓ Sent AI Glimpse Daily to audience (${articles.length} stories, broadcast ${created.id})`);
+console.log(`Sent AI Glimpse Daily (${edition.date}, ${edition.items.length} items, broadcast ${created.id})`);

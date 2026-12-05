@@ -370,24 +370,11 @@ async function applyOne(rec, snapshot, state) {
 }
 
 export async function applySeoRecommendations(recommendations, snapshot) {
-  const pinned = await applyPinnedPageOptimizations(snapshot);
-  const state = await loadState();
-  let filesChanged = pinned.changed;
-  const enriched = [];
-
-  for (const rec of recommendations) {
-    const id = recId(rec);
-    const outcome = await applyOne(rec, snapshot, state);
-    if (outcome.changed) filesChanged = true;
-    enriched.push({
-      ...rec,
-      id,
-      status: outcome.status,
-      applied_at: outcome.applied_at || state.actions[id]?.applied_at || null,
-      applied_note: outcome.applied_note || state.actions[id]?.applied_note || null
-    });
-  }
-
-  if (filesChanged) await saveState(state);
-  return { recommendations: enriched, filesChanged };
+  // Title and meta rewrites were chasing clicks on pages readers were not
+  // choosing. They stay off. Recommendations are recorded, not applied.
+  void snapshot;
+  return {
+    recommendations: recommendations.map(rec => ({ ...rec, status: rec.status || 'open' })),
+    filesChanged: false
+  };
 }

@@ -1,15 +1,17 @@
 name: Send AI Glimpse Daily newsletter
 
-# Collect-only mode: signup + verify run on Cloudflare Pages. Daily digests are
-# OFF until you manually run this workflow with send_digest=true.
+# Sends the featured briefing each morning. Signup and verify stay on
+# Cloudflare Pages. A manual run can force another send the same day.
 
 on:
+  schedule:
+    - cron: '0 7 * * *'
   workflow_dispatch:
     inputs:
       send_digest:
-        description: Send today's digest to all verified subscribers
+        description: Send the current briefing to verified subscribers
         type: boolean
-        default: false
+        default: true
 
 concurrency:
   group: aiglimpse-newsletter-daily
@@ -17,7 +19,7 @@ concurrency:
 
 jobs:
   send:
-    if: github.event.inputs.send_digest == true
+    if: github.event_name == 'schedule' || github.event.inputs.send_digest == true || github.event.inputs.send_digest == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -77,7 +79,7 @@ jobs:
           fi
 
   collect-only:
-    if: github.event.inputs.send_digest != true
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.send_digest != true && github.event.inputs.send_digest != 'true'
     runs-on: ubuntu-latest
     steps:
       - run: |

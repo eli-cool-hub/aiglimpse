@@ -1,6 +1,8 @@
 // Daily morning briefing: growth trends + operational health checks.
 // Runs inside seo-report.mjs and surfaces on the dashboard + markdown report.
 
+import fs from 'node:fs';
+import path from 'node:path';
 import { isAiRelevant } from './ai-relevance.mjs';
 
 const CATEGORY_LABELS = {
@@ -161,18 +163,17 @@ export function buildMorningBriefing(ctx) {
     wins.push(`${snapshot.gsc.totals.clicks} search click(s) in the last 7 days.`);
   }
 
-  // --- Content pipeline ---
+  // --- Briefing, not article volume ---
   const totalArticles = published?.articles?.length || 0;
-  if (published48h === 0) {
-    issues.push('No articles published in the last 48 hours — check Fetch AI News workflow.');
-  } else if (published24h === 0) {
-    watches.push(`${published48h} article(s) in 48h but none in the last 24h — pipeline may have slowed.`);
-  } else if (published24h < 2) {
-    watches.push(`Only ${published24h} article(s) in the last 24h (target ~4–6 while Google catches up).`);
-  } else if (published24h > 8) {
-    watches.push(`${published24h} article(s) in 24h — too much volume while indexing is stalled; cap news until coverage climbs.`);
-  } else {
-    wins.push(`${published24h} article(s) published in the last 24h — cadence matches the indexing throttle.`);
+  try {
+    const brief = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data', 'briefings.json'), 'utf8'));
+    const latest = [...(brief.editions || [])].sort((a, b) => b.date.localeCompare(a.date))[0];
+    const n = latest?.items?.length || 0;
+    if (!latest) issues.push('No daily briefing on file. Check the fetch workflow.');
+    else if (n < 3) watches.push(`Latest briefing (${latest.date}) has only ${n} item(s).`);
+    else wins.push(`Daily briefing is live (${latest.date}, ${n} items).`);
+  } catch {
+    watches.push('Could not read the daily briefing file.');
   }
 
   // Category balance: flag chronically under-served sections.
@@ -213,7 +214,7 @@ export function buildMorningBriefing(ctx) {
     const indexPct = Math.round((indexed / urlCount) * 100);
     if (indexed > 0) wins.push(`${indexed} URL(s) confirmed indexed in Search Console (${indexPct}% of ${urlCount}).`);
     if (indexPct < 40 && urlCount >= 200) {
-      issues.push(`Indexing coverage only ${indexPct}% (${indexed}/${urlCount}) with ${waiting} waiting — slow news volume until Google catches up.`);
+      issues.push(`Indexing coverage is ${indexPct}% (${indexed}/${urlCount}), with ${waiting} still waiting. Rewritten news is noindexed on purpose. Watch the briefing and the guides.`);
       actions.push({ label: 'Prioritize evergreen + hub URL Inspection in GSC', href: 'https://search.google.com/search-console' });
     } else if (unknown >= 20) {
       watches.push(`${unknown} URLs still "unknown" to Google (${indexed} indexed).`);

@@ -1,0 +1,47 @@
+{
+  "editions": [
+    {
+      "date": "2026-12-05",
+      "title": "The briefing for Saturday, December 5, 2026",
+      "dek": "Five developments from the last few days, and what they change if you build or buy AI.",
+      "updatedAt": "2026-12-05T09:30:00.000Z",
+      "items": [
+        {
+          "title": "Jensen Huang is called to a classified House briefing on chip exports",
+          "why": "CNBC reports the Nvidia chief executive is due before the House Intelligence Committee on December 10, his third Capitol Hill appearance in two weeks, over national security and AI chip exports. If your product runs on Nvidia hardware, export rules are now a supply risk, not a side story.",
+          "sourceUrl": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+          "sourceName": "CNBC",
+          "category": "ethics"
+        },
+        {
+          "title": "Anthropic's lattice finding does not break the encryption you use",
+          "why": "Tech Policy Press reports that security experts do not see an immediate threat to standards already deployed. Treat 'AI broke encryption' headlines as a research note until a standards body says a real system has to change.",
+          "sourceUrl": "https://techpolicy.press/how-to-respond-not-if-but-when-encryption-algorithms-are-put-to-the-test",
+          "sourceName": "Tech Policy Press",
+          "category": "ethics"
+        },
+        {
+          "title": "CISA says AI-assisted attacks are hitting US agencies",
+          "why": "The Register reports the warning: autonomous attack tools are speeding breaches of government and critical infrastructure. The practical change is that the cheap part of an intrusion just got cheaper, so patching speed matters more than a new policy memo.",
+          "sourceUrl": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+          "sourceName": "The Register",
+          "category": "ethics"
+        },
+        {
+          "title": "The FBI is standing up a 90-day push on AI cyberattacks",
+          "why": "Axios reports a coordinated federal campaign aimed at machine-learning exploits. Read it as the operational follow-through to the CISA warning, not as a separate scare.",
+          "sourceUrl": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+          "sourceName": "Axios",
+          "category": "ethics"
+        },
+        {
+          "title": "Texas just reopened a wave of AI data-center permits",
+          "why": "Tom's Hardware reports the outgoing governor lifted a freeze on about 1,800 projects, and companies are rushing approvals before the next governor arrives in January. For new compute, power and permits are the constraint, not which model scored highest this week.",
+          "sourceUrl": "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival",
+          "sourceName": "Tom's Hardware",
+          "category": "industry"
+        }
+      ]
+    }
+  ]
+}

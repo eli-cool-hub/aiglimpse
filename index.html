@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Primary SEO -->
-  <title>AI Glimpse: Your Daily Glimpse Into Artificial Intelligence</title>
-  <meta name="description" content="Independent AI news, research, and analysis. Daily reporting on LLMs, AI tools, business, ethics, and the future of artificial intelligence.">
+  <title>AI Glimpse: the five-minute AI briefing</title>
+  <meta name="description" content="Five developments from the last few days, and what they change if you build or buy AI.">
   <meta name="keywords" content="AI news, artificial intelligence, ChatGPT, Claude, OpenAI, Anthropic, machine learning, AI research, AI tools, AI business">
   <link rel="canonical" href="https://aiglimpse.ai/">
   <link rel="alternate" type="text/plain" href="https://aiglimpse.ai/llms.txt" title="LLM site summary">
@@ -16,8 +16,8 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AI Glimpse">
-  <meta property="og:title" content="AI Glimpse: Your Daily Glimpse Into Artificial Intelligence">
-  <meta property="og:description" content="Independent AI news, research, and analysis. Daily reporting on LLMs, AI tools, business, ethics, and the future of artificial intelligence.">
+  <meta property="og:title" content="AI Glimpse: the five-minute AI briefing">
+  <meta property="og:description" content="Five developments from the last few days, and what they change if you build or buy AI.">
   <meta property="og:url" content="https://aiglimpse.ai/">
   <meta property="og:image" content="https://aiglimpse.ai/images/og-default.png">
   <meta property="og:locale" content="en_US">
@@ -25,8 +25,8 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@aiglimpse">
-  <meta name="twitter:title" content="AI Glimpse: Your Daily Glimpse Into Artificial Intelligence">
-  <meta name="twitter:description" content="Independent AI news, research, and analysis. Daily reporting on LLMs, AI tools, business, ethics, and the future of artificial intelligence.">
+  <meta name="twitter:title" content="AI Glimpse: the five-minute AI briefing">
+  <meta name="twitter:description" content="Five developments from the last few days, and what they change if you build or buy AI.">
   <meta name="twitter:image" content="https://aiglimpse.ai/images/og-default.png">
 
   <!-- Favicons -->
@@ -43,7 +43,6 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="/css/main.css">
-  <link rel="preload" as="image" href="/images/articles/nvidia-ceo-huang-summoned-for-classified-congressional-briefing-ccfe407b.webp" type="image/webp" fetchpriority="high">
 
   <!-- Structured Data: Organization + WebSite -->
   <script type="application/ld+json">
@@ -68,7 +67,7 @@
         "@id": "https://aiglimpse.ai/#website",
         "url": "https://aiglimpse.ai/",
         "name": "AI Glimpse",
-        "description": "Independent AI news, research, and analysis",
+        "description": "A five-minute AI briefing and practical guides",
         "publisher": { "@id": "https://aiglimpse.ai/#organization" }
       }
     ]
@@ -94,13 +93,10 @@
           <span class="logo-wordmark" aria-label="AI Glimpse">A<span class="iris-i" aria-hidden="true">ı</span><span aria-hidden="true"> Glimpse</span></span>
         </a>
         <nav class="nav-primary" aria-label="Primary">
-          <a href="/categories/llms">LLMs</a>
-            <a href="/categories/research">Research</a>
-            <a href="/categories/tools">Tools</a>
-            <a href="/categories/business">Business</a>
-            <a href="/categories/ethics">Ethics</a>
-            <a href="/categories/industry">Industry</a>
-            <a href="/categories/robotics">Robotics</a>
+          <a href="/" class="active">Briefing</a>
+            <a href="/guides">Guides</a>
+            <a href="/briefings">Archive</a>
+            <a href="/pages/about">About</a>
         </nav>
         <div class="header-actions">
           <a class="search-btn" href="/search" aria-label="Search">
@@ -108,7 +104,7 @@
               <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>
             </svg>
           </a>
-          <a href="#newsletter" class="btn btn--primary btn--sm">Subscribe</a>
+          <a href="/#newsletter" class="btn btn--primary btn--sm">Subscribe</a>
           <button class="menu-btn" aria-label="Open menu">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
@@ -125,231 +121,131 @@
       </a>
       <button class="mobile-menu-close" aria-label="Close menu" style="font-size:24px;">×</button>
     </div>
-    <a href="/categories/llms">LLMs</a>
-    <a href="/categories/research">Research</a>
-    <a href="/categories/tools">Tools</a>
-    <a href="/categories/business">Business</a>
-    <a href="/categories/ethics">Ethics</a>
-    <a href="/categories/industry">Industry</a>
-    <a href="/categories/robotics">Robotics</a>
-    <a href="/search">Search</a>
+    <a href="/">Briefing</a>
+    <a href="/guides">Guides</a>
+    <a href="/briefings">Archive</a>
     <a href="/pages/about">About</a>
-    <a href="#newsletter">Subscribe</a>
+    <a href="/search">Search</a>
+    <a href="/#newsletter">Subscribe</a>
   </aside>
-
-  <!-- Breaking news ticker -->
-  <div class="breaking-bar" aria-label="Breaking news">
-    <div class="container">
-      <span class="breaking-label"><span class="breaking-dot"></span>Breaking</span>
-      <div class="breaking-ticker">
-        <div class="breaking-ticker-track">
-          <a href="/articles/nvidia-ceo-huang-summoned-for-classified-congressional-briefing-ccfe407b">Nvidia CEO Huang Summoned for Classified Congressional Briefing</a>
-          <a href="/articles/anthropics-lattice-discovery-falls-short-of-breaking-encryption-0f737758">Anthropic's Lattice Discovery Falls Short of Breaking Encryption</a>
-          <a href="/articles/federal-agencies-face-wave-of-ai-powered-cyberattacks-cisa-warns-318b12cd">Federal Agencies Face Wave of AI-Powered Cyberattacks, CISA Warns</a>
-          <a href="/articles/fbi-mobilizes-nationwide-task-force-to-counter-ai-powered-cyberattacks-494e6877">FBI Mobilizes Nationwide Task Force to Counter AI-Powered Cyberattacks</a>
-          <a href="/articles/nvidia-ceo-huang-summoned-for-classified-congressional-briefing-ccfe407b">Nvidia CEO Huang Summoned for Classified Congressional Briefing</a>
-          <a href="/articles/anthropics-lattice-discovery-falls-short-of-breaking-encryption-0f737758">Anthropic's Lattice Discovery Falls Short of Breaking Encryption</a>
-          <a href="/articles/federal-agencies-face-wave-of-ai-powered-cyberattacks-cisa-warns-318b12cd">Federal Agencies Face Wave of AI-Powered Cyberattacks, CISA Warns</a>
-          <a href="/articles/fbi-mobilizes-nationwide-task-force-to-counter-ai-powered-cyberattacks-494e6877">FBI Mobilizes Nationwide Task Force to Counter AI-Powered Cyberattacks</a>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <article class="card card--featured">
-            <a href="/articles/nvidia-ceo-huang-summoned-for-classified-congressional-briefing-ccfe407b">
-              <div class="card-image"><picture><source srcset="/images/articles/nvidia-ceo-huang-summoned-for-classified-congressional-briefing-ccfe407b.webp" type="image/webp"><img src="/images/articles/nvidia-ceo-huang-summoned-for-classified-congressional-briefing-ccfe407b.jpg" alt="Nvidia CEO Huang Summoned for Classified Congressional Briefing" loading="eager" fetchpriority="high" width="1200" height="630"></picture></div>
-            </a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics &amp; Policy</span>
-              <span class="card-byline"><time datetime="2026-12-04T22:59:00.000Z">Dec 4, 2026</time></span>
-            </div>
-            <a href="/articles/nvidia-ceo-huang-summoned-for-classified-congressional-briefing-ccfe407b"><h1 class="card-title">Nvidia CEO Huang Summoned for Classified Congressional Briefing</h1></a>
-            <p class="card-excerpt">Jensen Huang faces third Capitol Hill appearance in two weeks as House Intelligence Committee investigates national security concerns tied to AI chip exports.</p>
-          </article>
-          <aside class="hero-secondary">
-            <article class="card card--medium">
-              <div class="card-meta">
-                <span class="tag tag--ethics">Ethics</span>
-                <span class="card-byline"><time datetime="2026-12-04T06:12:01.000Z">Dec 4, 2026</time></span>
-              </div>
-              <a href="/articles/anthropics-lattice-discovery-falls-short-of-breaking-encryption-0f737758"><h2 class="card-title">Anthropic's Lattice Discovery Falls Short of Breaking Encryption</h2></a>
-              <p class="card-excerpt">Security experts conclude AI lab's cryptography findings pose no immediate threat to deployed standards.</p>
-            </article>
-            <article class="card card--medium">
-              <div class="card-meta">
-                <span class="tag tag--ethics">Ethics</span>
-                <span class="card-byline"><time datetime="2026-12-02T04:58:21.000Z">Dec 2, 2026</time></span>
-              </div>
-              <a href="/articles/federal-agencies-face-wave-of-ai-powered-cyberattacks-cisa-warns-318b12cd"><h2 class="card-title">Federal Agencies Face Wave of AI-Powered Cyberattacks, CISA Warns</h2></a>
-              <p class="card-excerpt">Autonomous offensive frameworks are enabling attackers to breach government and critical infrastructure at unprecedented speed and scale.</p>
-            </article>
-            <article class="card card--medium">
-              <div class="card-meta">
-                <span class="tag tag--ethics">Ethics</span>
-                <span class="card-byline"><time datetime="2026-12-01T03:33:19.000Z">Dec 1, 2026</time></span>
-              </div>
-              <a href="/articles/fbi-mobilizes-nationwide-task-force-to-counter-ai-powered-cyberattacks-494e6877"><h2 class="card-title">FBI Mobilizes Nationwide Task Force to Counter AI-Powered Cyberattacks</h2></a>
-              <p class="card-excerpt">Federal agencies launch coordinated 90-day defensive campaign targeting machine learning exploits across critical infrastructure.</p>
-            </article>
-          </aside>
+    <section class="briefing">
+      <div class="container container--narrow">
+        <p class="briefing-kicker">Saturday, December 5, 2026</p>
+        <h1>The five-minute briefing</h1>
+        <p class="briefing-dek">Five developments from the last few days, and what they change if you build or buy AI.</p>
+        <ol class="briefing-list">
+      <li class="briefing-item">
+        <span class="briefing-num">01</span>
+        <div>
+          <h2>Jensen Huang is called to a classified House briefing on chip exports</h2>
+          <p>CNBC reports the Nvidia chief executive is due before the House Intelligence Committee on December 10, his third Capitol Hill appearance in two weeks, over national security and AI chip exports. If your product runs on Nvidia hardware, export rules are now a supply risk, not a side story.</p>
+          <p class="briefing-source"><a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html" rel="noopener noreferrer">Read it at CNBC</a></p>
         </div>
-      </div>
-    </section>
-
-    <!-- CATEGORIES STRIP -->
-    <section class="categories-strip" aria-label="Browse categories">
-      <div class="container">
-        <div class="categories-grid">
-          <a href="/categories/llms" class="category-pill">
-            <span class="category-pill-icon">💬</span>
-            <span class="category-pill-name">LLMs &amp; Chatbots</span>
-          </a>
-          <a href="/categories/research" class="category-pill">
-            <span class="category-pill-icon">🔬</span>
-            <span class="category-pill-name">AI Research</span>
-          </a>
-          <a href="/categories/tools" class="category-pill">
-            <span class="category-pill-icon">🛠</span>
-            <span class="category-pill-name">Tools &amp; Products</span>
-          </a>
-          <a href="/categories/business" class="category-pill">
-            <span class="category-pill-icon">📈</span>
-            <span class="category-pill-name">Business</span>
-          </a>
-          <a href="/categories/ethics" class="category-pill">
-            <span class="category-pill-icon">⚖️</span>
-            <span class="category-pill-name">Ethics &amp; Policy</span>
-          </a>
-          <a href="/categories/industry" class="category-pill">
-            <span class="category-pill-icon">🏭</span>
-            <span class="category-pill-name">Industry</span>
-          </a>
-          <a href="/categories/robotics" class="category-pill">
-            <span class="category-pill-icon">🤖</span>
-            <span class="category-pill-name">Robotics</span>
-          </a>
+      </li>
+      <li class="briefing-item">
+        <span class="briefing-num">02</span>
+        <div>
+          <h2>Anthropic's lattice finding does not break the encryption you use</h2>
+          <p>Tech Policy Press reports that security experts do not see an immediate threat to standards already deployed. Treat 'AI broke encryption' headlines as a research note until a standards body says a real system has to change.</p>
+          <p class="briefing-source"><a href="https://techpolicy.press/how-to-respond-not-if-but-when-encryption-algorithms-are-put-to-the-test" rel="noopener noreferrer">Read it at Tech Policy Press</a></p>
         </div>
+      </li>
+      <li class="briefing-item">
+        <span class="briefing-num">03</span>
+        <div>
+          <h2>CISA says AI-assisted attacks are hitting US agencies</h2>
+          <p>The Register reports the warning: autonomous attack tools are speeding breaches of government and critical infrastructure. The practical change is that the cheap part of an intrusion just got cheaper, so patching speed matters more than a new policy memo.</p>
+          <p class="briefing-source"><a href="https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752" rel="noopener noreferrer">Read it at The Register</a></p>
+        </div>
+      </li>
+      <li class="briefing-item">
+        <span class="briefing-num">04</span>
+        <div>
+          <h2>The FBI is standing up a 90-day push on AI cyberattacks</h2>
+          <p>Axios reports a coordinated federal campaign aimed at machine-learning exploits. Read it as the operational follow-through to the CISA warning, not as a separate scare.</p>
+          <p class="briefing-source"><a href="https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks" rel="noopener noreferrer">Read it at Axios</a></p>
+        </div>
+      </li>
+      <li class="briefing-item">
+        <span class="briefing-num">05</span>
+        <div>
+          <h2>Texas just reopened a wave of AI data-center permits</h2>
+          <p>Tom's Hardware reports the outgoing governor lifted a freeze on about 1,800 projects, and companies are rushing approvals before the next governor arrives in January. For new compute, power and permits are the constraint, not which model scored highest this week.</p>
+          <p class="briefing-source"><a href="https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival" rel="noopener noreferrer">Read it at Tom's Hardware</a></p>
+        </div>
+      </li>
+        </ol>
+        <p class="briefing-note">We link the original reporting. We do not rewrite it. Edited by Eli.</p>
+        
       </div>
     </section>
 
 
 
-    <!-- LATEST NEWS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Latest</h2>
-          <a href="/rss.xml" class="section-link">RSS feed</a>
-        </div>
-        <div class="grid grid-3">
-          <article class="card card--large">
-            <a href="/articles/congress-to-grill-nvidia-ceo-on-alleged-china-chip-diversion-5fe93ecc"><div class="card-image"><picture><source srcset="/images/articles/congress-to-grill-nvidia-ceo-on-alleged-china-chip-diversion-5fe93ecc.webp" type="image/webp"><img src="/images/articles/congress-to-grill-nvidia-ceo-on-alleged-china-chip-diversion-5fe93ecc.jpg" alt="Congress to Grill Nvidia CEO on Alleged China Chip Diversion" loading="lazy" width="1200" height="630"></picture></div></a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics</span>
-              <span class="card-byline"><time datetime="2026-11-29T21:28:27.000Z">Nov 29, 2026</time></span>
-            </div>
-            <a href="/articles/congress-to-grill-nvidia-ceo-on-alleged-china-chip-diversion-5fe93ecc"><h3 class="card-title">Congress to Grill Nvidia CEO on Alleged China Chip Diversion</h3></a>
-            <p class="card-excerpt">Lawmakers prepare pointed questions about advanced AI semiconductors reaching Beijing through unauthorized channels.</p>
-          </article>
-          <article class="card card--large">
-            <a href="/articles/russia-extends-ai-strategy-through-2036-to-address-labor-shortage-c4368543"><div class="card-image"><picture><source srcset="/images/articles/russia-extends-ai-strategy-through-2036-to-address-labor-shortage-c4368543.webp" type="image/webp"><img src="/images/articles/russia-extends-ai-strategy-through-2036-to-address-labor-shortage-c4368543.jpg" alt="Russia Extends AI Strategy Through 2036 to Address Labor Shortage" loading="lazy" width="1200" height="630"></picture></div></a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics</span>
-              <span class="card-byline"><time datetime="2026-11-29T15:31:56.000Z">Nov 29, 2026</time></span>
-            </div>
-            <a href="/articles/russia-extends-ai-strategy-through-2036-to-address-labor-shortage-c4368543"><h3 class="card-title">Russia Extends AI Strategy Through 2036 to Address Labor Shortage</h3></a>
-            <p class="card-excerpt">Putin proposes decade-long expansion of national artificial intelligence roadmap, positioning automation as demographic solution amid economic pressures.</p>
-          </article>
-          <article class="card card--large">
-            <a href="/articles/uk-parliament-demands-anthropic-release-unredacted-ai-safety-report-9cc3e804"><div class="card-image"><picture><source srcset="/images/articles/uk-parliament-demands-anthropic-release-unredacted-ai-safety-report-9cc3e804.webp" type="image/webp"><img src="/images/articles/uk-parliament-demands-anthropic-release-unredacted-ai-safety-report-9cc3e804.jpg" alt="UK Parliament Demands Anthropic Release Unredacted AI Safety Report" loading="lazy" width="1200" height="630"></picture></div></a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics</span>
-              <span class="card-byline"><time datetime="2026-11-28T23:00:28.000Z">Nov 28, 2026</time></span>
-            </div>
-            <a href="/articles/uk-parliament-demands-anthropic-release-unredacted-ai-safety-report-9cc3e804"><h3 class="card-title">UK Parliament Demands Anthropic Release Unredacted AI Safety Report</h3></a>
-            <p class="card-excerpt">British lawmakers intensify scrutiny of AI safety practices by compelling Anthropic to justify content removal from critical security assessment.</p>
-          </article>
-          <article class="card card--large">
-            <a href="/articles/texas-resumes-ai-data-center-permits-after-political-shift-f2869957"><div class="card-image"><picture><source srcset="/images/articles/texas-resumes-ai-data-center-permits-after-political-shift-f2869957.webp" type="image/webp"><img src="/images/articles/texas-resumes-ai-data-center-permits-after-political-shift-f2869957.jpg" alt="Texas Resumes AI Data Center Permits After Political Shift" loading="lazy" width="1200" height="630"></picture></div></a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics</span>
-              <span class="card-byline"><time datetime="2026-11-28T21:39:53.000Z">Nov 28, 2026</time></span>
-            </div>
-            <a href="/articles/texas-resumes-ai-data-center-permits-after-political-shift-f2869957"><h3 class="card-title">Texas Resumes AI Data Center Permits After Political Shift</h3></a>
-            <p class="card-excerpt">Outgoing governor reverses grid freeze, triggering rush for approvals before Democratic successor takes office.</p>
-          </article>
-          <article class="card card--large">
-            <a href="/articles/new-robot-training-method-achieves-98-success-rate-on-complex-tasks-356cc6d9"><div class="card-image"><picture><source srcset="/images/articles/new-robot-training-method-achieves-98-success-rate-on-complex-tasks-356cc6d9.webp" type="image/webp"><img src="/images/articles/new-robot-training-method-achieves-98-success-rate-on-complex-tasks-356cc6d9.jpg" alt="New Robot Training Method Achieves 98% Success Rate on Complex Tasks" loading="lazy" width="1200" height="630"></picture></div></a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics</span>
-              <span class="card-byline"><time datetime="2026-11-28T03:54:42.000Z">Nov 28, 2026</time></span>
-            </div>
-            <a href="/articles/new-robot-training-method-achieves-98-success-rate-on-complex-tasks-356cc6d9"><h3 class="card-title">New Robot Training Method Achieves 98% Success Rate on Complex Tasks</h3></a>
-            <p class="card-excerpt">Boundary-Aware Policy Learning bridges a critical gap in robotic control by addressing handoff failures between planning and execution layers.</p>
-          </article>
-          <article class="card card--large">
-            <a href="/articles/top-ai-researchers-clash-over-timeline-for-fully-automated-research-514a1598"><div class="card-image"><picture><source srcset="/images/articles/top-ai-researchers-clash-over-timeline-for-fully-automated-research-514a1598.webp" type="image/webp"><img src="/images/articles/top-ai-researchers-clash-over-timeline-for-fully-automated-research-514a1598.jpg" alt="Top AI Researchers Clash Over Timeline for Fully Automated Research" loading="lazy" width="1200" height="630"></picture></div></a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics</span>
-              <span class="card-byline"><time datetime="2026-11-27T21:30:46.000Z">Nov 27, 2026</time></span>
-            </div>
-            <a href="/articles/top-ai-researchers-clash-over-timeline-for-fully-automated-research-514a1598"><h3 class="card-title">Top AI Researchers Clash Over Timeline for Fully Automated Research</h3></a>
-            <p class="card-excerpt">Competing visions of when AI will independently advance itself reveal deep uncertainty among experts about the field's near-term trajectory.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- DEEP DIVES -->
     <section class="section" style="background:var(--color-paper-soft);">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Deep Dives</h2>
-          <a href="/guides" class="section-link">All explainers</a>
+          <h2 class="section-title">Guides worth keeping</h2>
+          <a href="/guides" class="section-link">All guides</a>
         </div>
-        <div class="grid grid-2">
+        <p class="section-dek">Prices, comparisons, and production setups, kept up to date for people who build with these tools.</p>
+        <div class="grid grid-3">
           <article class="card card--large">
-            <a href="/articles/nvidia-gpu-ai-infrastructure-guide"><div class="card-image"><picture><source srcset="/images/articles/nvidia-gpu-ai-infrastructure-guide.webp" type="image/webp"><img src="/images/articles/nvidia-gpu-ai-infrastructure-guide.jpg" alt="NVIDIA GPU Infrastructure for AI: Training vs Inference at Scale" loading="lazy" width="1200" height="630"></picture></div></a>
+            <a href="/articles/llm-api-pricing-comparison-2026"><div class="card-image"><picture><source srcset="/images/articles/llm-api-pricing-comparison-2026.webp" type="image/webp"><img src="/images/articles/llm-api-pricing-comparison-2026.jpg" alt="LLM API pricing compared in 2026: which provider costs least" loading="lazy" width="1200" height="630"></picture></div></a>
             <div class="card-meta">
-              <span class="tag tag--business">Business</span>
-              <span class="card-byline"><time datetime="2026-08-28T17:54:28.293Z">Aug 28, 2026</time></span>
+              <span class="tag tag--llm">LLMs</span>
+              <span class="card-byline"><time datetime="2026-07-01T09:32:52.631Z">Jul 1, 2026</time></span>
             </div>
-            <a href="/articles/nvidia-gpu-ai-infrastructure-guide"><h3 class="card-title">NVIDIA GPU Infrastructure for AI: Training vs Inference at Scale</h3></a>
-            <p class="card-excerpt">How to architect, cost, and operationalize H100 clusters for production AI workloads</p>
+            <a href="/articles/llm-api-pricing-comparison-2026"><h3 class="card-title">LLM API pricing compared in 2026: which provider costs least</h3></a>
+            <p class="card-excerpt">Per-token pricing, context windows, and batch discounts across OpenAI, Anthropic, Google, and newer challengers.</p>
           </article>
           <article class="card card--large">
-            <a href="/articles/small-language-models-edge-ai"><div class="card-image"><picture><source srcset="/images/articles/small-language-models-edge-ai.webp" type="image/webp"><img src="/images/articles/small-language-models-edge-ai.jpg" alt="Small Language Models for Edge AI: On-Device Inference Guide" loading="lazy" width="1200" height="630"></picture></div></a>
+            <a href="/articles/gpt-5-vs-claude-4-5-vs-gemini-ultra-2026"><div class="card-image"><picture><source srcset="/images/articles/gpt-5-vs-claude-4-5-vs-gemini-ultra-2026.webp" type="image/webp"><img src="/images/articles/gpt-5-vs-claude-4-5-vs-gemini-ultra-2026.jpg" alt="GPT-5 vs Claude 4.5 vs Gemini Ultra: Choose the Right LLM" loading="lazy" width="1200" height="630"></picture></div></a>
+            <div class="card-meta">
+              <span class="tag tag--llm">LLMs</span>
+              <span class="card-byline"><time datetime="2026-05-26T23:58:17.710Z">May 27, 2026</time></span>
+            </div>
+            <a href="/articles/gpt-5-vs-claude-4-5-vs-gemini-ultra-2026"><h3 class="card-title">GPT-5 vs Claude 4.5 vs Gemini Ultra: Choose the Right LLM</h3></a>
+            <p class="card-excerpt">A technical comparison for production teams selecting a frontier model in 2026</p>
+          </article>
+          <article class="card card--large">
+            <a href="/articles/ai-coding-agents-developer-guide-2026"><div class="card-image"><picture><source srcset="/images/articles/ai-coding-agents-developer-guide-2026.webp" type="image/webp"><img src="/images/articles/ai-coding-agents-developer-guide-2026.jpg" alt="AI coding agents in 2026: What actually works in production" loading="lazy" width="1200" height="630"></picture></div></a>
             <div class="card-meta">
               <span class="tag tag--tools">Tools</span>
-              <span class="card-byline"><time datetime="2026-08-26T06:33:44.171Z">Aug 26, 2026</time></span>
+              <span class="card-byline"><time datetime="2026-07-19T07:55:54.458Z">Jul 19, 2026</time></span>
             </div>
-            <a href="/articles/small-language-models-edge-ai"><h3 class="card-title">Small Language Models for Edge AI: On-Device Inference Guide</h3></a>
-            <p class="card-excerpt">How to run compact LLMs on phones and edge hardware with quantization, latency trade-offs, and framework options.</p>
+            <a href="/articles/ai-coding-agents-developer-guide-2026"><h3 class="card-title">AI coding agents in 2026: What actually works in production</h3></a>
+            <p class="card-excerpt">A technical breakdown of Copilot, Cursor, and competing tools for real codebases, with honest limits.</p>
           </article>
           <article class="card card--large">
-            <a href="/articles/hybrid-search-rag-guide"><div class="card-image"><picture><source srcset="/images/articles/hybrid-search-rag-guide.webp" type="image/webp"><img src="/images/articles/hybrid-search-rag-guide.jpg" alt="Hybrid Search for RAG: BM25 + Vector Fusion Explained" loading="lazy" width="1200" height="630"></picture></div></a>
+            <a href="/articles/ai-transcription-pricing-comparison-2026"><div class="card-image"><picture><source srcset="/images/articles/ai-transcription-pricing-comparison-2026.webp" type="image/webp"><img src="/images/articles/ai-transcription-pricing-comparison-2026.jpg" alt="AI Transcription Pricing 2026: Whisper vs Deepgram vs AssemblyAI" loading="lazy" width="1200" height="630"></picture></div></a>
+            <div class="card-meta">
+              <span class="tag tag--tools">Tools</span>
+              <span class="card-byline"><time datetime="2026-06-28T08:38:54.846Z">Jun 28, 2026</time></span>
+            </div>
+            <a href="/articles/ai-transcription-pricing-comparison-2026"><h3 class="card-title">AI Transcription Pricing 2026: Whisper vs Deepgram vs AssemblyAI</h3></a>
+            <p class="card-excerpt">Compare per-minute rates, free tiers, and accuracy across the top speech-to-text APIs.</p>
+          </article>
+          <article class="card card--large">
+            <a href="/articles/embedding-models-compared-2026"><div class="card-image"><picture><source srcset="/images/articles/embedding-models-compared-2026.webp" type="image/webp"><img src="/images/articles/embedding-models-compared-2026.jpg" alt="Embedding Models Compared: OpenAI, Cohere, Open Source 2026" loading="lazy" width="1200" height="630"></picture></div></a>
             <div class="card-meta">
               <span class="tag tag--research">Research</span>
-              <span class="card-byline"><time datetime="2026-08-24T07:10:54.533Z">Aug 24, 2026</time></span>
+              <span class="card-byline"><time datetime="2026-07-15T07:53:38.725Z">Jul 15, 2026</time></span>
             </div>
-            <a href="/articles/hybrid-search-rag-guide"><h3 class="card-title">Hybrid Search for RAG: BM25 + Vector Fusion Explained</h3></a>
-            <p class="card-excerpt">Combine keyword and semantic retrieval to boost RAG recall. Implementation patterns, tuning strategies, and when hybrid beats pure vector search.</p>
+            <a href="/articles/embedding-models-compared-2026"><h3 class="card-title">Embedding Models Compared: OpenAI, Cohere, Open Source 2026</h3></a>
+            <p class="card-excerpt">Choose the right text embeddings for semantic search and RAG with benchmark data, cost analysis, and latency trade-offs</p>
           </article>
           <article class="card card--large">
-            <a href="/articles/ai-agents-vs-chatbots-difference"><div class="card-image"><picture><source srcset="/images/articles/ai-agents-vs-chatbots-difference.webp" type="image/webp"><img src="/images/articles/ai-agents-vs-chatbots-difference.jpg" alt="AI Agents vs Chatbots: Capabilities, Costs, and When to Build" loading="lazy" width="1200" height="630"></picture></div></a>
+            <a href="/articles/ai-image-generators-compared-2026"><div class="card-image"><picture><source srcset="/images/articles/ai-image-generators-compared-2026.webp" type="image/webp"><img src="/images/articles/ai-image-generators-compared-2026.jpg" alt="Best AI image generators in 2026: Midjourney, DALL-E, Stable Diffusion, Flux" loading="lazy" width="1200" height="630"></picture></div></a>
             <div class="card-meta">
               <span class="tag tag--tools">Tools</span>
-              <span class="card-byline"><time datetime="2026-08-21T06:29:43.360Z">Aug 21, 2026</time></span>
+              <span class="card-byline"><time datetime="2026-07-05T08:38:04.319Z">Jul 5, 2026</time></span>
             </div>
-            <a href="/articles/ai-agents-vs-chatbots-difference"><h3 class="card-title">AI Agents vs Chatbots: Capabilities, Costs, and When to Build</h3></a>
-            <p class="card-excerpt">A technical comparison for product teams deciding between conversational AI and agentic systems.</p>
+            <a href="/articles/ai-image-generators-compared-2026"><h3 class="card-title">Best AI image generators in 2026: Midjourney, DALL-E, Stable Diffusion, Flux</h3></a>
+            <p class="card-excerpt">A technical comparison of four leading models: quality, pricing, licensing, and which to pick for your workflow.</p>
           </article>
         </div>
       </div>
@@ -361,8 +257,8 @@
         <div class="newsletter-inner">
           <div>
             <span class="newsletter-eyebrow">AI Glimpse Daily</span>
-            <h2 class="newsletter-title">The AI news that matters, in five minutes.</h2>
-            <p class="newsletter-subtitle">One email each morning. No hype, no fluff, just the stories that will shape your next week in AI.</p>
+            <h2 class="newsletter-title">The same briefing, in your inbox.</h2>
+            <p class="newsletter-subtitle">One email each morning. Five items, why they matter, and a link to the original. No rewritten articles.</p>
           </div>
           <form class="newsletter-form" novalidate>
             <label class="sr-only" for="newsletter-email">Email address</label>
@@ -377,41 +273,6 @@
     </section>
 
 
-    <!-- MORE -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">More from AI Glimpse</h2>
-        </div>
-        <div class="grid grid-3">
-          <article class="card card--medium">
-            <a href="/articles/why-ai-wont-replace-management-consultants-despite-hype-9859054e"><div class="card-image"><picture><source srcset="/images/articles/why-ai-wont-replace-management-consultants-despite-hype-9859054e.webp" type="image/webp"><img src="/images/articles/why-ai-wont-replace-management-consultants-despite-hype-9859054e.jpg" alt="Why AI Won't Replace Management Consultants, Despite Hype" loading="lazy" width="1200" height="630"></picture></div></a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics</span>
-              <span class="card-byline"><time datetime="2026-11-23T20:12:32.000Z">Nov 23, 2026</time></span>
-            </div>
-            <a href="/articles/why-ai-wont-replace-management-consultants-despite-hype-9859054e"><h3 class="card-title">Why AI Won't Replace Management Consultants, Despite Hype</h3></a>
-          </article>
-          <article class="card card--medium">
-            <a href="/articles/chinese-military-warns-ai-could-slash-us-nuclear-response-time-to-90-seconds-a41e0890"><div class="card-image"><picture><source srcset="/images/articles/chinese-military-warns-ai-could-slash-us-nuclear-response-time-to-90-seconds-a41e0890.webp" type="image/webp"><img src="/images/articles/chinese-military-warns-ai-could-slash-us-nuclear-response-time-to-90-seconds-a41e0890.jpg" alt="Chinese Military Warns AI Could Slash US Nuclear Response Time to 90 Seconds" loading="lazy" width="1200" height="630"></picture></div></a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics</span>
-              <span class="card-byline"><time datetime="2026-11-23T11:03:51.000Z">Nov 23, 2026</time></span>
-            </div>
-            <a href="/articles/chinese-military-warns-ai-could-slash-us-nuclear-response-time-to-90-seconds-a41e0890"><h3 class="card-title">Chinese Military Warns AI Could Slash US Nuclear Response Time to 90 Seconds</h3></a>
-          </article>
-          <article class="card card--medium">
-            <a href="/articles/trump-proposes-us-china-cooperation-on-ai-safety-standards-83e765f1"><div class="card-image"><picture><source srcset="/images/articles/trump-proposes-us-china-cooperation-on-ai-safety-standards-83e765f1.webp" type="image/webp"><img src="/images/articles/trump-proposes-us-china-cooperation-on-ai-safety-standards-83e765f1.jpg" alt="Trump Proposes US-China Cooperation on AI Safety Standards" loading="lazy" width="1200" height="630"></picture></div></a>
-            <div class="card-meta">
-              <span class="tag tag--ethics">Ethics</span>
-              <span class="card-byline"><time datetime="2026-11-23T00:43:28.000Z">Nov 23, 2026</time></span>
-            </div>
-            <a href="/articles/trump-proposes-us-china-cooperation-on-ai-safety-standards-83e765f1"><h3 class="card-title">Trump Proposes US-China Cooperation on AI Safety Standards</h3></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <footer class="site-footer" role="contentinfo">
@@ -421,7 +282,7 @@
           <a href="/" class="logo">
             <span class="logo-wordmark" aria-label="AI Glimpse">A<span class="iris-i" aria-hidden="true">ı</span><span aria-hidden="true"> Glimpse</span></span>
           </a>
-          <p>Your daily glimpse into AI. Independent reporting and analysis on the people, products, and policies shaping artificial intelligence.</p>
+          <p>A five-minute AI briefing. What changed, why it matters, and a link to the original reporting.</p>
         </div>
         <div class="footer-col">
           <h5>Categories</h5>

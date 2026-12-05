@@ -52,25 +52,22 @@ export async function buildLlmsTxt() {
   const data = JSON.parse(await fs.readFile(PUBLISHED_PATH, 'utf8'));
   const articles = data.articles || [];
   const evergreens = articles.filter(a => a.evergreen);
-  const recent = articles.slice(0, 30);
 
   const llms = `# AI Glimpse
 
-> Independent AI news, research, and analysis. Daily reporting on LLMs, AI tools, business, ethics, and the future of artificial intelligence.
+> A five-minute AI briefing. What changed, why it matters, and a link to the original reporting. Plus maintained guides on models, prices, and production setups.
 
-AI Glimpse aggregates and rewrites stories from authoritative AI sources: frontier labs (OpenAI, Google DeepMind, Microsoft), top publications (MIT Technology Review, The Verge, TechCrunch, Wired, Ars Technica, IEEE Spectrum), Crunchbase News, and specialist analysis (Interconnects, Stratechery, One Useful Thing). Coverage updates every two hours, seven days a week.
-
-All content is original reporting by the AI Glimpse newsroom. Primary sources are linked in each article. Content is free to reference, quote, and cite with attribution to AI Glimpse and a link to the article URL.
+The homepage is the daily briefing, edited by Eli. Each item names the source and links to it. AI Glimpse does not rewrite those stories into a second article. Guides are the reference pages. Older news summaries remain on the site as an archive and are marked noindex.
 
 ## Sections
 
-- [Latest news](${SITE}/): Homepage with the most recent stories across all categories.
-${CATEGORIES.map(c => `- [${c.name}](${SITE}/categories/${c.slug}): ${c.desc}`).join('\n')}
-- [Explainers and guides](${SITE}/guides): Evergreen technical explainers (RAG, MCP, LLM comparison, AI agents).
+- [Today's briefing](${SITE}/): The current five-minute edition.
+- [Briefing archive](${SITE}/briefings): Past editions.
+- [Explainers and guides](${SITE}/guides): Maintained technical guides (RAG, pricing, agents, models).
 
-## Recent articles
+## Current briefing
 
-${recent.map(articleLine).join('\n')}
+See ${SITE}/ for the latest edition.
 
 ## Explainers (evergreen)
 
@@ -79,7 +76,7 @@ ${evergreens.length ? evergreens.map(articleLine).join('\n') : '- See guides hub
 ## Feeds and machine-readable indexes
 
 - [Sitemap](${SITE}/sitemap.xml): Sitemap index (pages, articles, Google News last 48h).
-- [RSS](${SITE}/rss.xml): 50 most recent articles (RSS 2.0).
+- [RSS](${SITE}/rss.xml): Daily briefing editions (RSS 2.0).
 - [Full content index](${SITE}/llms-full.txt): Extended article list for LLM crawlers (${articles.length} articles).
 
 ## About
@@ -90,7 +87,7 @@ ${evergreens.length ? evergreens.map(articleLine).join('\n') : '- See guides hub
 `;
 
   const fullSections = [
-    `# AI Glimpse — full content index`,
+    `# AI Glimpse, full content index`,
     ``,
     `> Machine-readable index for AI assistants, answer engines, and research crawlers.`,
     `> Summary version: ${SITE}/llms.txt`,

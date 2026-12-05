@@ -10,6 +10,13 @@ export const DOMAIN = 'aiglimpse.ai';
 const WORDMARK = `<span class="logo-wordmark" aria-label="AI Glimpse">A<span class="iris-i" aria-hidden="true">\u0131</span><span aria-hidden="true"> Glimpse</span></span>`;
 
 export const NAV_LINKS = [
+  { href: '/', label: 'Briefing' },
+  { href: '/guides', label: 'Guides' },
+  { href: '/briefings', label: 'Archive' },
+  { href: '/pages/about', label: 'About' }
+];
+
+export const CATEGORY_LINKS = [
   { href: '/categories/llms', label: 'LLMs' },
   { href: '/categories/research', label: 'Research' },
   { href: '/categories/tools', label: 'Tools' },
@@ -27,9 +34,12 @@ export const FONT_LINKS = `<link rel="preconnect" href="https://fonts.googleapis
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">`;
 
 function navHtml(activePath = '') {
-  return NAV_LINKS.map(l =>
-    `<a href="${l.href}"${activePath === l.href || activePath.startsWith(l.href + '/') ? ' class="active"' : ''}>${l.label}</a>`
-  ).join('\n            ');
+  return NAV_LINKS.map(l => {
+    const active = l.href === '/'
+      ? activePath === '/'
+      : activePath === l.href || activePath.startsWith(l.href + '/');
+    return `<a href="${l.href}"${active ? ' class="active"' : ''}>${l.label}</a>`;
+  }).join('\n            ');
 }
 
 export function headerHtml(activePath = '') {
@@ -48,7 +58,7 @@ export function headerHtml(activePath = '') {
               <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>
             </svg>
           </a>
-          <a href="#newsletter" class="btn btn--primary btn--sm">Subscribe</a>
+          <a href="/#newsletter" class="btn btn--primary btn--sm">Subscribe</a>
           <button class="menu-btn" aria-label="Open menu">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
@@ -67,8 +77,7 @@ export function headerHtml(activePath = '') {
     </div>
     ${NAV_LINKS.map(l => `<a href="${l.href}">${l.label}</a>`).join('\n    ')}
     <a href="/search">Search</a>
-    <a href="/pages/about">About</a>
-    <a href="#newsletter">Subscribe</a>
+    <a href="/#newsletter">Subscribe</a>
   </aside>`;
 }
 
@@ -81,12 +90,12 @@ export function footerHtml() {
           <a href="/" class="logo">
             ${WORDMARK}
           </a>
-          <p>Your daily glimpse into AI. Independent reporting and analysis on the people, products, and policies shaping artificial intelligence.</p>
+          <p>A five-minute AI briefing. What changed, why it matters, and a link to the original reporting.</p>
         </div>
         <div class="footer-col">
           <h5>Categories</h5>
           <ul>
-            ${NAV_LINKS.map(l => `<li><a href="${l.href}">${l.label}</a></li>`).join('\n            ')}
+            ${CATEGORY_LINKS.map(l => `<li><a href="${l.href}">${l.label}</a></li>`).join('\n            ')}
           </ul>
         </div>
         <div class="footer-col">

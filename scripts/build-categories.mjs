@@ -175,6 +175,7 @@ ${articles.map(a => card(a, cat)).join('\n')}
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${escapeHtml(cat.name)}: Latest News &amp; Analysis${titleSuffix} | AI Glimpse</title>
   <meta name="description" content="${escapeHtml(cat.description)}">
+  <meta name="robots" content="noindex, follow">
   <meta name="keywords" content="${escapeHtml(cat.keywords)}">
   <link rel="canonical" href="${url}">
 

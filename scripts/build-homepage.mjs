@@ -15,7 +15,10 @@ import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { headerHtml, footerHtml, FONT_LINKS } from './lib/chrome.mjs';
-import { pictureHtml, heroPreload } from './lib/media.mjs';
+import { pictureHtml } from './lib/media.mjs';
+import {
+  loadBriefings, featuredEdition, developingEdition, briefingBlockHtml, writeBriefingPages, formatLongDate, escapeHtml as esc
+} from './lib/briefing.mjs';
 
 const ROOT = path.resolve(process.cwd());
 const PUBLISHED_PATH = path.join(ROOT, 'data', 'published.json');
@@ -125,88 +128,70 @@ function emptyHero() {
       </div>`;
 }
 
-function renderTicker(articles) {
-  const top = articles.slice(0, Math.min(4, articles.length));
-  if (top.length === 0) {
-    return `<a href="#newsletter">Subscribe to AI Glimpse Daily, the AI news that matters, in five minutes.</a>`;
-  }
-  const item = (a) => `<a href="${articleUrl(a)}">${escapeHtml(a.title)}</a>`;
-  return [...top, ...top].map(item).join('\n          ');
+const GUIDE_ORDER = [
+  'llm-api-pricing-comparison-2026',
+  'gpt-5-vs-claude-4-5-vs-gemini-ultra-2026',
+  'ai-coding-agents-developer-guide-2026',
+  'ai-transcription-pricing-comparison-2026',
+  'embedding-models-compared-2026',
+  'ai-image-generators-compared-2026',
+  'vector-databases-rag-guide-2026',
+  'open-source-llms-comparison-2026',
+  'building-production-rag-pipeline',
+  'local-llms-vs-cloud-api'
+];
+
+function pickGuides(articles) {
+  const guides = articles.filter(a => a.evergreen);
+  const rank = (a) => {
+    const i = GUIDE_ORDER.indexOf(a.slug);
+    return i === -1 ? 100 : i;
+  };
+  return [...guides].sort((a, b) => rank(a) - rank(b)).slice(0, 6);
 }
 
-function renderHero(articles) {
-  const featured = articles[0];
-  if (!featured) return emptyHero();
-  const secondary = articles.slice(1, 4);
-  return `<div class="container">
-        <div class="hero-grid">
-          ${cardFeatured(featured)}
-          ${secondary.length ? `<aside class="hero-secondary">
-            ${secondary.map(cardSecondary).join('\n            ')}
-          </aside>` : ''}
-        </div>
-      </div>`;
-}
-
-function renderLatest(articles) {
-  const items = articles.slice(4, 10);
+function renderGuides(articles) {
+  const items = pickGuides(articles);
   if (!items.length) return '';
   return `
 
-    <!-- LATEST NEWS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Latest</h2>
-          <a href="/rss.xml" class="section-link">RSS feed</a>
-        </div>
-        <div class="grid grid-3">
-          ${items.map(cardLarge).join('\n          ')}
-        </div>
-      </div>
-    </section>`;
-}
-
-function renderDeepDives(articles) {
-  const evergreens = articles.filter(a => a.evergreen);
-  const items = (evergreens.length >= 2 ? evergreens : articles.slice(10, 12)).slice(0, 4);
-  if (!items.length) return '';
-  return `
-
-    <!-- DEEP DIVES -->
     <section class="section" style="background:var(--color-paper-soft);">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Deep Dives</h2>
-          <a href="/guides" class="section-link">All explainers</a>
+          <h2 class="section-title">Guides worth keeping</h2>
+          <a href="/guides" class="section-link">All guides</a>
         </div>
-        <div class="grid grid-2">
+        <p class="section-dek">Prices, comparisons, and production setups, kept up to date for people who build with these tools.</p>
+        <div class="grid grid-3">
           ${items.map(cardLarge).join('\n          ')}
         </div>
       </div>
     </section>`;
 }
 
-function renderMore(articles) {
-  const items = articles.slice(12, 15);
-  if (!items.length) return '';
+function renderArchive(editions, featured) {
+  const rest = (editions || []).filter(e => e.date !== featured?.date).slice(0, 6);
+  if (!rest.length) return '';
   return `
 
-    <!-- MORE -->
     <section class="section">
-      <div class="container">
+      <div class="container container--narrow">
         <div class="section-header">
-          <h2 class="section-title">More from AI Glimpse</h2>
+          <h2 class="section-title">Earlier briefings</h2>
+          <a href="/briefings" class="section-link">Archive</a>
         </div>
-        <div class="grid grid-3">
-          ${items.map(cardCompact).join('\n          ')}
-        </div>
+        <ul class="briefing-archive">
+          ${rest.map(e => `<li><a href="/briefings/${e.date}"><time datetime="${e.date}">${esc(formatLongDate(e.date))}</time><span>${(e.items || []).length} items</span></a></li>`).join('\n          ')}
+        </ul>
       </div>
     </section>`;
 }
 
-function renderPage(articles) {
-  const featured = articles[0];
+function renderPage(articles, briefings) {
+  const featured = featuredEdition(briefings);
+  const developing = developingEdition(briefings, featured);
+  const description = featured?.dek || 'A five-minute AI briefing: what changed, why it matters, and a link to the original reporting.';
+  const title = 'AI Glimpse: the five-minute AI briefing';
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -214,8 +199,8 @@ function renderPage(articles) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Primary SEO -->
-  <title>AI Glimpse: Your Daily Glimpse Into Artificial Intelligence</title>
-  <meta name="description" content="Independent AI news, research, and analysis. Daily reporting on LLMs, AI tools, business, ethics, and the future of artificial intelligence.">
+  <title>${title}</title>
+  <meta name="description" content="${escapeHtml(description)}">
   <meta name="keywords" content="AI news, artificial intelligence, ChatGPT, Claude, OpenAI, Anthropic, machine learning, AI research, AI tools, AI business">
   <link rel="canonical" href="https://aiglimpse.ai/">
   <link rel="alternate" type="text/plain" href="https://aiglimpse.ai/llms.txt" title="LLM site summary">
@@ -225,8 +210,8 @@ function renderPage(articles) {
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AI Glimpse">
-  <meta property="og:title" content="AI Glimpse: Your Daily Glimpse Into Artificial Intelligence">
-  <meta property="og:description" content="Independent AI news, research, and analysis. Daily reporting on LLMs, AI tools, business, ethics, and the future of artificial intelligence.">
+  <meta property="og:title" content="${escapeHtml(title)}">
+  <meta property="og:description" content="${escapeHtml(description)}">
   <meta property="og:url" content="https://aiglimpse.ai/">
   <meta property="og:image" content="https://aiglimpse.ai/images/og-default.png">
   <meta property="og:locale" content="en_US">
@@ -234,8 +219,8 @@ function renderPage(articles) {
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@aiglimpse">
-  <meta name="twitter:title" content="AI Glimpse: Your Daily Glimpse Into Artificial Intelligence">
-  <meta name="twitter:description" content="Independent AI news, research, and analysis. Daily reporting on LLMs, AI tools, business, ethics, and the future of artificial intelligence.">
+  <meta name="twitter:title" content="${escapeHtml(title)}">
+  <meta name="twitter:description" content="${escapeHtml(description)}">
   <meta name="twitter:image" content="https://aiglimpse.ai/images/og-default.png">
 
   <!-- Favicons -->
@@ -250,7 +235,6 @@ function renderPage(articles) {
 
   <!-- Styles -->
   <link rel="stylesheet" href="/css/main.css">
-  ${featured ? heroPreload(articleImage(featured)) : ''}
 
   <!-- Structured Data: Organization + WebSite -->
   <script type="application/ld+json">
@@ -275,7 +259,7 @@ function renderPage(articles) {
         "@id": "https://aiglimpse.ai/#website",
         "url": "https://aiglimpse.ai/",
         "name": "AI Glimpse",
-        "description": "Independent AI news, research, and analysis",
+        "description": "A five-minute AI briefing and practical guides",
         "publisher": { "@id": "https://aiglimpse.ai/#organization" }
       }
     ]
@@ -296,62 +280,11 @@ function renderPage(articles) {
 
   ${headerHtml('/')}
 
-  <!-- Breaking news ticker -->
-  <div class="breaking-bar" aria-label="Breaking news">
-    <div class="container">
-      <span class="breaking-label"><span class="breaking-dot"></span>Breaking</span>
-      <div class="breaking-ticker">
-        <div class="breaking-ticker-track">
-          ${renderTicker(articles)}
-        </div>
-      </div>
-    </div>
-  </div>
-
   <main>
 
-    <!-- HERO -->
-    <section class="hero">
-      ${renderHero(articles)}
-    </section>
+    ${briefingBlockHtml(featured, { developing })}
 
-    <!-- CATEGORIES STRIP -->
-    <section class="categories-strip" aria-label="Browse categories">
-      <div class="container">
-        <div class="categories-grid">
-          <a href="/categories/llms" class="category-pill">
-            <span class="category-pill-icon">💬</span>
-            <span class="category-pill-name">LLMs &amp; Chatbots</span>
-          </a>
-          <a href="/categories/research" class="category-pill">
-            <span class="category-pill-icon">🔬</span>
-            <span class="category-pill-name">AI Research</span>
-          </a>
-          <a href="/categories/tools" class="category-pill">
-            <span class="category-pill-icon">🛠</span>
-            <span class="category-pill-name">Tools &amp; Products</span>
-          </a>
-          <a href="/categories/business" class="category-pill">
-            <span class="category-pill-icon">📈</span>
-            <span class="category-pill-name">Business</span>
-          </a>
-          <a href="/categories/ethics" class="category-pill">
-            <span class="category-pill-icon">⚖️</span>
-            <span class="category-pill-name">Ethics &amp; Policy</span>
-          </a>
-          <a href="/categories/industry" class="category-pill">
-            <span class="category-pill-icon">🏭</span>
-            <span class="category-pill-name">Industry</span>
-          </a>
-          <a href="/categories/robotics" class="category-pill">
-            <span class="category-pill-icon">🤖</span>
-            <span class="category-pill-name">Robotics</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-${renderLatest(articles)}${renderDeepDives(articles)}
+${renderGuides(articles)}
 
     <!-- NEWSLETTER -->
     <section class="newsletter" id="newsletter">
@@ -359,8 +292,8 @@ ${renderLatest(articles)}${renderDeepDives(articles)}
         <div class="newsletter-inner">
           <div>
             <span class="newsletter-eyebrow">AI Glimpse Daily</span>
-            <h2 class="newsletter-title">The AI news that matters, in five minutes.</h2>
-            <p class="newsletter-subtitle">One email each morning. No hype, no fluff, just the stories that will shape your next week in AI.</p>
+            <h2 class="newsletter-title">The same briefing, in your inbox.</h2>
+            <p class="newsletter-subtitle">One email each morning. Five items, why they matter, and a link to the original. No rewritten articles.</p>
           </div>
           <form class="newsletter-form" novalidate>
             <label class="sr-only" for="newsletter-email">Email address</label>
@@ -373,7 +306,7 @@ ${renderLatest(articles)}${renderDeepDives(articles)}
         </div>
       </div>
     </section>
-${renderMore(articles)}
+${renderArchive(briefings.editions, featured)}
 
   </main>
 
@@ -391,11 +324,13 @@ export async function buildHomepage() {
   try { idx = JSON.parse(await fs.readFile(PUBLISHED_PATH, 'utf8')); }
   catch { /* no published.json yet, render empty state */ }
   const articles = idx.articles || [];
-  const html = renderPage(articles);
+  const briefings = await loadBriefings();
+  const html = renderPage(articles, briefings);
   await fs.writeFile(OUTPUT_PATH, html);
-  const placed = Math.min(15, articles.length);
-  console.log(`  ✓ index.html rebuilt (${articles.length} articles in index, ${placed} placed on homepage)`);
-  return { total: articles.length, placed };
+  const pages = await writeBriefingPages(briefings);
+  const edition = featuredEdition(briefings);
+  console.log(`  ✓ index.html rebuilt (briefing ${edition?.date || 'none'}, ${edition?.items?.length || 0} items, ${pages} archive pages)`);
+  return { total: articles.length, placed: edition?.items?.length || 0 };
 }
 
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
