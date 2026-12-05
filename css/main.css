@@ -1534,6 +1534,27 @@ main { animation: ag-fade-in 0.4s ease-out both; }
   text-transform: none;
   color: var(--color-ink-muted);
 }
+.briefing-action-title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  margin: var(--space-6) 0 var(--space-3);
+  color: #0a0a0a;
+}
+.briefing-guide {
+  margin-top: var(--space-6);
+  padding: var(--space-5);
+  background: var(--color-paper-elevated);
+  border: 1px solid var(--color-rule);
+  border-left: 3px solid var(--color-accent);
+}
+.briefing-guide h2 {
+  font-size: var(--text-xl);
+  margin: var(--space-2) 0 var(--space-2);
+}
+.briefing-guide h2 a { color: inherit; }
+.briefing-guide h2 a:hover { color: var(--color-accent-deep); }
+.briefing-guide p:last-child { color: var(--color-ink-soft); }
 .briefing-note {
   margin-top: var(--space-5);
   font-size: var(--text-sm);

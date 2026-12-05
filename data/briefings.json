@@ -3,40 +3,60 @@
     {
       "date": "2026-12-05",
       "title": "The briefing for Saturday, December 5, 2026",
-      "dek": "Five developments from the last few days, and what they change if you build or buy AI.",
-      "updatedAt": "2026-12-05T09:30:00.000Z",
+      "dek": "Five developments from the last few days. Open one for what to do about it.",
+      "updatedAt": "2026-12-05T10:00:00.000Z",
       "items": [
         {
           "title": "Jensen Huang is called to a classified House briefing on chip exports",
-          "why": "CNBC reports the Nvidia chief executive is due before the House Intelligence Committee on December 10, his third Capitol Hill appearance in two weeks, over national security and AI chip exports. If your product runs on Nvidia hardware, export rules are now a supply risk, not a side story.",
+          "tease": "He is due before the House Intelligence Committee on December 10, his third Capitol Hill appearance in two weeks.",
+          "why": "He is due before the House Intelligence Committee on December 10, his third Capitol Hill appearance in two weeks.",
+          "body": "CNBC reports the December 10 session is classified. The subject is national security and AI chip exports. It is Huang's third appearance in two weeks, which means the questions are not finished.",
+          "action": "If your product runs on Nvidia hardware, treat export rules as a supply risk. Price a hosted API against owning the chips before you commit to a cluster.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
           "sourceUrl": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
           "sourceName": "CNBC",
           "category": "ethics"
         },
         {
           "title": "Anthropic's lattice finding does not break the encryption you use",
-          "why": "Tech Policy Press reports that security experts do not see an immediate threat to standards already deployed. Treat 'AI broke encryption' headlines as a research note until a standards body says a real system has to change.",
+          "tease": "Security experts say the finding is not an immediate threat to encryption already deployed.",
+          "why": "Security experts say the finding is not an immediate threat to encryption already deployed.",
+          "body": "Tech Policy Press reports that the lattice work does not break standards that are already in use. Headlines that say AI broke encryption are ahead of the evidence.",
+          "action": "Do not migrate systems because of that headline. Wait until a standards body says a real system has to change. While you wait, check how your agents store secrets.",
+          "guide": "enterprise-ai-security-best-practices",
           "sourceUrl": "https://techpolicy.press/how-to-respond-not-if-but-when-encryption-algorithms-are-put-to-the-test",
           "sourceName": "Tech Policy Press",
           "category": "ethics"
         },
         {
           "title": "CISA says AI-assisted attacks are hitting US agencies",
-          "why": "The Register reports the warning: autonomous attack tools are speeding breaches of government and critical infrastructure. The practical change is that the cheap part of an intrusion just got cheaper, so patching speed matters more than a new policy memo.",
+          "tease": "Autonomous attack tools are speeding breaches of government and critical infrastructure.",
+          "why": "Autonomous attack tools are speeding breaches of government and critical infrastructure.",
+          "body": "The Register reports the CISA warning. The cheap part of an intrusion, the scanning and the first exploit, just got cheaper. That is a speed problem, not a new kind of policy debate.",
+          "action": "Patch faster than you write a memo. If you ship an agent that can browse or call tools, limit what it can reach before you debate governance.",
+          "guide": "enterprise-ai-security-best-practices",
           "sourceUrl": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
           "sourceName": "The Register",
           "category": "ethics"
         },
         {
           "title": "The FBI is standing up a 90-day push on AI cyberattacks",
-          "why": "Axios reports a coordinated federal campaign aimed at machine-learning exploits. Read it as the operational follow-through to the CISA warning, not as a separate scare.",
+          "tease": "A coordinated federal campaign is aimed at machine-learning exploits.",
+          "why": "A coordinated federal campaign is aimed at machine-learning exploits.",
+          "body": "Axios reports a 90-day push. It is the operational follow-through to the CISA warning, not a second, separate scare.",
+          "action": "Use the same checklist as the CISA warning: secrets, tool access, and how fast you patch. Do not staff a new project for a headline that is the same story.",
+          "guide": "enterprise-ai-security-best-practices",
           "sourceUrl": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
           "sourceName": "Axios",
           "category": "ethics"
         },
         {
           "title": "Texas just reopened a wave of AI data-center permits",
-          "why": "Tom's Hardware reports the outgoing governor lifted a freeze on about 1,800 projects, and companies are rushing approvals before the next governor arrives in January. For new compute, power and permits are the constraint, not which model scored highest this week.",
+          "tease": "The state lifted a freeze on about 1,800 projects, and companies are rushing approvals before January.",
+          "why": "The state lifted a freeze on about 1,800 projects, and companies are rushing approvals before January.",
+          "body": "Tom's Hardware reports the outgoing governor reversed the freeze before the next governor arrives in January. The rush is about permits and power, not about a new model release.",
+          "action": "If you are buying compute, the constraint is power and permits, not which model scored highest this week. Price the API before you assume you will own the cluster.",
+          "guide": "llm-api-pricing-comparison-2026",
           "sourceUrl": "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival",
           "sourceName": "Tom's Hardware",
           "category": "industry"

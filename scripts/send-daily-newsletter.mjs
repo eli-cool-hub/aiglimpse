@@ -49,8 +49,8 @@ function buildEmailHtml(edition, dateLabel, sponsor) {
       <td style="padding: 0 0 22px 0;">
         <p style="margin:0 0 6px 0;font-size:12px;font-weight:700;letter-spacing:0.08em;color:#ff4d2e;">${String(i + 1).padStart(2, '0')}</p>
         <p style="margin:0;color:#111;font-size:17px;font-weight:700;line-height:1.35;"><a href="${SITE}/briefings/${edition.date}-${i + 1}" style="color:#111;text-decoration:none;">${escapeHtml(a.title)}</a></p>
-        <p style="margin:8px 0 0 0;color:#333;font-size:15px;line-height:1.5;">${escapeHtml(a.why)}</p>
-        <p style="margin:8px 0 0 0;"><a href="${SITE}/briefings/${edition.date}-${i + 1}" style="color:#ff4d2e;font-size:14px;font-weight:600;text-decoration:none;">Read it on AI Glimpse</a></p>
+        <p style="margin:8px 0 0 0;color:#333;font-size:15px;line-height:1.5;">${escapeHtml(a.tease || a.why)}</p>
+        <p style="margin:8px 0 0 0;"><a href="${SITE}/briefings/${edition.date}-${i + 1}" style="color:#ff4d2e;font-size:14px;font-weight:600;text-decoration:none;">What to do</a></p>
         <p style="margin:4px 0 0 0;color:#888;font-size:12px;">Source: ${escapeHtml(a.sourceName)}</p>
       </td>
     </tr>`;

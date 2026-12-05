@@ -30,7 +30,7 @@ import { generateArticleImage, generateInlineImages, injectInlineImages, resetIm
 import { buildHomepage } from './build-homepage.mjs';
 import { buildCategories } from './build-categories.mjs';
 import { buildLlmsTxt } from './build-llms-txt.mjs';
-import { addBriefingItem, loadBriefings, editionDate, scrubDash, publisherName } from './lib/briefing.mjs';
+import { addBriefingItem, loadBriefings, editionDate, scrubDash, publisherName, STORY_GUIDES } from './lib/briefing.mjs';
 import { EVERGREEN_LINK_MAP } from './lib/evergreen-links.mjs';
 import { regenerateSitemap as writeSitemap, pingIndexNow } from './lib/sitemap.mjs';
 import { headerHtml, footerHtml, FONT_LINKS } from './lib/chrome.mjs';
@@ -401,12 +401,35 @@ function generateArticleHtml({ rewritten, source, slug, category, publishedAt, r
 </html>`;
 }
 
+const GUIDE_SLUGS = Object.keys(STORY_GUIDES).join(', ');
+
+function pickGuide(text) {
+  const t = String(text || '').toLowerCase();
+  if (/chip|gpu|nvidia|data cent/.test(t)) return 'nvidia-gpu-ai-infrastructure-guide';
+  if (/pric|api cost|token/.test(t)) return 'llm-api-pricing-comparison-2026';
+  if (/encrypt|attack|cisa|fbi|secur|hack/.test(t)) return 'enterprise-ai-security-best-practices';
+  if (/cod(e|ing) agent|cursor|copilot/.test(t)) return 'ai-coding-agents-developer-guide-2026';
+  if (/image|midjourney|diffusion/.test(t)) return 'ai-image-generators-compared-2026';
+  if (/transcri|whisper|speech/.test(t)) return 'ai-transcription-pricing-comparison-2026';
+  if (/rag|vector|retriev/.test(t)) return 'building-production-rag-pipeline';
+  if (/local model|self-host|open source|llama|mistral/.test(t)) return 'local-llms-vs-cloud-api';
+  if (/claude|gemini|gpt|frontier model/.test(t)) return 'gpt-5-vs-claude-4-5-vs-gemini-ultra-2026';
+  return 'llm-api-pricing-comparison-2026';
+}
+
 async function distillBrief(source) {
-  const summary = scrubDash(source.summary || source.body || source.title || '').slice(0, 320);
+  const summary = scrubDash(source.summary || source.body || source.title || '');
   if (!ANTHROPIC_API_KEY) {
-    return { title: scrubDash(source.title).slice(0, 110), why: summary || scrubDash(source.title) };
+    const tease = summary.split(/(?<=\.)\s/)[0]?.slice(0, 180) || scrubDash(source.title);
+    return {
+      title: scrubDash(source.title).slice(0, 110),
+      tease,
+      body: summary.slice(0, 600),
+      action: 'Read the linked guide before you change a stack because of this headline.',
+      guide: pickGuide(`${source.title} ${summary}`)
+    };
   }
-  const prompt = `You write one item for the AI Glimpse daily briefing. The reader is a person who builds or buys AI tools.
+  const prompt = `You write one item for the AI Glimpse daily briefing. The reader builds or buys AI tools.
 
 Source title: ${source.title}
 Source publication: ${source.source?.title || 'Unknown'}
@@ -415,15 +438,22 @@ Source text:
 ${(source.body || source.summary || '').slice(0, 3500)}
 
 Return ONLY JSON:
-{"title":"factual headline, max 90 characters","why":"Two sentences. First: what happened, named to the source. Second: who should care and what changes for them. Use only facts in the source.","reject":false}
+{
+  "title": "factual headline, max 90 characters",
+  "tease": "ONE sentence for the homepage. A fact, not the advice.",
+  "body": "Two or three sentences on what happened. Name the source. Do not repeat the tease word for word.",
+  "action": "Two sentences on what a builder or buyer should do. This must not appear in the tease.",
+  "guide": "one slug from this list: ${GUIDE_SLUGS}",
+  "reject": false
+}
 
 If the source is not about AI, return {"reject":true}.
-Never use em dashes or en dashes. No clickbait. Do not copy a full paragraph.`;
+Never use em dashes or en dashes. No clickbait. Do not write a 700-word rewrite of the source.`;
 
   const res = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'x-api-key': ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' },
-    body: JSON.stringify({ model: 'claude-haiku-4-5-20251001', max_tokens: 400, messages: [{ role: 'user', content: prompt }] })
+    body: JSON.stringify({ model: 'claude-haiku-4-5-20251001', max_tokens: 700, messages: [{ role: 'user', content: prompt }] })
   });
   if (!res.ok) throw new Error(`Claude API: ${res.status} ${await res.text()}`);
   const data = await res.json();
@@ -434,7 +464,14 @@ Never use em dashes or en dashes. No clickbait. Do not copy a full paragraph.`;
     err.skipped = true;
     throw err;
   }
-  return { title: scrubDash(parsed.title).slice(0, 110), why: scrubDash(parsed.why).slice(0, 420) };
+  const guide = STORY_GUIDES[parsed.guide] ? parsed.guide : pickGuide(`${parsed.title} ${parsed.body} ${parsed.action}`);
+  return {
+    title: scrubDash(parsed.title).slice(0, 110),
+    tease: scrubDash(parsed.tease).slice(0, 220),
+    body: scrubDash(parsed.body).slice(0, 800),
+    action: scrubDash(parsed.action).slice(0, 400),
+    guide
+  };
 }
 
 async function regenerateSitemapAndRss(published) {
@@ -523,7 +560,10 @@ async function main() {
         const hash = contentHash(item);
         const added = await addBriefingItem({
           title: brief.title,
-          why: brief.why,
+          tease: brief.tease,
+          body: brief.body,
+          action: brief.action,
+          guide: brief.guide,
           sourceUrl: item.url,
           sourceName: publisherName(item.url, item.source?.title),
           category: item.suggestedCategory || 'industry'

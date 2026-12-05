@@ -9,6 +9,62 @@ const ROOT = process.cwd();
 export const BRIEFINGS_PATH = path.join(ROOT, 'data', 'briefings.json');
 export const MAX_ITEMS = 5;
 
+// Guides that already carry a labeled partner card, plus the security guide
+// the briefing sends policy stories toward.
+export const STORY_GUIDES = {
+  'nvidia-gpu-ai-infrastructure-guide': {
+    title: 'NVIDIA GPU infrastructure: training vs inference',
+    blurb: 'How to cost a cluster before you assume you will own the hardware.'
+  },
+  'llm-api-pricing-comparison-2026': {
+    title: 'LLM API pricing compared',
+    blurb: 'Per-token prices across OpenAI, Anthropic, Google, and the rest.'
+  },
+  'enterprise-ai-security-best-practices': {
+    title: 'Enterprise AI security',
+    blurb: 'Prompt injection, data leaks, and what to lock down before an agent ships.'
+  },
+  'gpt-5-vs-claude-4-5-vs-gemini-ultra-2026': {
+    title: 'GPT-5 vs Claude vs Gemini',
+    blurb: 'Which frontier model fits a production workload.'
+  },
+  'ai-coding-agents-developer-guide-2026': {
+    title: 'AI coding agents',
+    blurb: 'What actually works in a real codebase.'
+  },
+  'ai-transcription-pricing-comparison-2026': {
+    title: 'AI transcription pricing',
+    blurb: 'Whisper, Deepgram, and AssemblyAI, priced per minute.'
+  },
+  'ai-image-generators-compared-2026': {
+    title: 'AI image generators',
+    blurb: 'Midjourney, DALL-E, Stable Diffusion, and Flux.'
+  },
+  'vector-databases-rag-guide-2026': {
+    title: 'Vector databases for RAG',
+    blurb: 'Pinecone, pgvector, Chroma, and how to choose.'
+  },
+  'building-production-rag-pipeline': {
+    title: 'A production RAG pipeline',
+    blurb: 'Chunking, retrieval, and what breaks after the demo.'
+  },
+  'local-llms-vs-cloud-api': {
+    title: 'Local models vs a cloud API',
+    blurb: 'When owning the weights is cheaper than renting them.'
+  },
+  'open-source-llms-comparison-2026': {
+    title: 'Open source LLMs',
+    blurb: 'Llama, Mistral, Qwen, and what it costs to run them.'
+  }
+};
+
+export function itemTease(item) {
+  if (item.tease) return item.tease;
+  const why = String(item.why || '').trim();
+  const sentence = why.split(/(?<=\.)\s/)[0];
+  return sentence || why;
+}
+
 const PUBLISHERS = {
   'cnbc.com': 'CNBC',
   'techpolicy.press': 'Tech Policy Press',
@@ -128,9 +184,17 @@ export async function addBriefingItem(item) {
   if (edition.items.some(i => i.sourceUrl && i.sourceUrl === item.sourceUrl)) {
     return { added: false, reason: 'duplicate', edition };
   }
+  const tease = scrubDash(item.tease || item.why).slice(0, 220);
+  const body = scrubDash(item.body || '').slice(0, 1200);
+  const action = scrubDash(item.action || '').slice(0, 400);
+  const guide = STORY_GUIDES[item.guide] ? item.guide : '';
   edition.items.push({
     title: scrubDash(item.title).slice(0, 140),
-    why: scrubDash(item.why).slice(0, 500),
+    tease,
+    why: tease,
+    body,
+    action,
+    guide,
     sourceUrl: item.sourceUrl,
     sourceName: publisherName(item.sourceUrl, item.sourceName),
     category: item.category || 'industry'
@@ -175,15 +239,29 @@ export function itemPath(edition, index) {
   return `/briefings/${edition.date}-${index + 1}`;
 }
 
+function guideCardHtml(slug) {
+  const guide = STORY_GUIDES[slug];
+  if (!guide) return '';
+  return `<aside class="briefing-guide">
+        <p class="briefing-kicker">If you are choosing a tool</p>
+        <h2><a href="/articles/${escapeHtml(slug)}">${escapeHtml(guide.title)}</a></h2>
+        <p>${escapeHtml(guide.blurb)}</p>
+      </aside>`;
+}
+
 export function briefingItemsHtml(edition) {
   return (edition.items || []).map((item, i) => {
     const href = itemPath(edition, i);
+    const hasStory = Boolean(item.body && item.action);
+    const title = hasStory
+      ? `<a href="${href}">${escapeHtml(item.title)}</a>`
+      : escapeHtml(item.title);
     return `<li class="briefing-item${i === 0 ? ' briefing-item--lead' : ''}" id="item-${i + 1}">
         <span class="briefing-num">${String(i + 1).padStart(2, '0')}</span>
         <div>
-          <h2><a href="${href}">${escapeHtml(item.title)}</a></h2>
-          <p>${escapeHtml(item.why)}</p>
-          <p class="briefing-source"><a href="${href}">Read it here</a> <span>Source: ${escapeHtml(item.sourceName)}</span></p>
+          <h2>${title}</h2>
+          <p>${escapeHtml(itemTease(item))}</p>
+          <p class="briefing-source"><span>Source: ${escapeHtml(item.sourceName)}</span></p>
         </div>
       </li>`;
   }).join('\n      ');
@@ -214,7 +292,7 @@ export function briefingBlockHtml(edition, { developing = null } = {}) {
         <ol class="briefing-list">
       ${briefingItemsHtml(edition)}
         </ol>
-        <p class="briefing-note">The story stays on AI Glimpse. The outlet that first reported it is credited underneath.</p>
+        <p class="briefing-note">Open a headline for what to do about it. The outlet that reported it is credited under each item.</p>
         ${developingHtml}
       </div>
     </section>`;
@@ -257,7 +335,7 @@ export async function writeBriefingPages(data) {
         <ol class="briefing-list">
       ${briefingItemsHtml(edition)}
         </ol>
-        <p class="briefing-note">The story stays on AI Glimpse. The outlet that first reported it is credited underneath. <a href="/">Today's briefing</a></p>
+        <p class="briefing-note">Open a headline for what to do about it. <a href="/">Today's briefing</a></p>
       </div>
     </section>`,
       jsonLd: {
@@ -281,19 +359,22 @@ export async function writeBriefingPages(data) {
 
     for (let i = 0; i < (edition.items || []).length; i++) {
       const item = edition.items[i];
+      if (!item.body || !item.action) continue;
       const pathName = itemPath(edition, i);
       const storyCanonical = `https://aiglimpse.ai${pathName}`;
       const storyHtml = pageShell({
         title: `${item.title} | AI Glimpse`,
-        description: item.why,
+        description: item.action || item.tease || item.why,
         canonical: storyCanonical,
         active: '/briefings',
         body: `<section class="briefing">
       <div class="container container--narrow">
         <p class="briefing-kicker"><a href="/briefings/${edition.date}">${escapeHtml(formatLongDate(edition.date))}</a></p>
         <h1>${escapeHtml(item.title)}</h1>
-        <p class="briefing-dek">${escapeHtml(item.why)}</p>
-        <p class="briefing-note">Source: <a href="${escapeHtml(item.sourceUrl)}" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a>. This account was written for AI Glimpse.</p>
+        ${String(item.body || '').split(/\n\n+/).filter(Boolean).map(p => `<p class="briefing-dek">${escapeHtml(p)}</p>`).join('\n        ')}
+        ${item.action ? `<h2 class="briefing-action-title">What to do</h2><p class="briefing-dek">${escapeHtml(item.action)}</p>` : ''}
+        ${guideCardHtml(item.guide)}
+        <p class="briefing-note">Source: <a href="${escapeHtml(item.sourceUrl)}" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></p>
         <p class="briefing-note"><a href="/">Back to today's briefing</a></p>
       </div>
     </section>`,
@@ -303,7 +384,7 @@ export async function writeBriefingPages(data) {
           headline: item.title,
           datePublished: edition.date,
           dateModified: edition.updatedAt || edition.date,
-          description: item.why,
+          description: item.action || item.tease || item.why,
           author: { '@type': 'Organization', name: 'AI Glimpse' },
           publisher: {
             '@type': 'Organization',
