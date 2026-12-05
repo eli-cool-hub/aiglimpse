@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "slug": "nvidia-ceo-huang-summoned-for-classified-congressional-briefing-ccfe407b",
+      "title": "Nvidia CEO Huang Summoned for Classified Congressional Briefing",
+      "subtitle": "Jensen Huang faces third Capitol Hill appearance in two weeks as House Intelligence Committee investigates national security concerns tied to AI chip exports.",
+      "category": "ethics",
+      "publishedAt": "2026-12-04T22:59:00.000Z",
+      "sourceUrl": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "sourceName": "AI Weekly",
+      "sourceTier": 2,
+      "image": "/images/articles/nvidia-ceo-huang-summoned-for-classified-congressional-briefing-ccfe407b.jpg"
+    },
+    {
       "slug": "anthropics-lattice-discovery-falls-short-of-breaking-encryption-0f737758",
       "title": "Anthropic's Lattice Discovery Falls Short of Breaking Encryption",
       "subtitle": "Security experts conclude AI lab's cryptography findings pose no immediate threat to deployed standards.",
@@ -15237,6 +15248,7 @@
     "5fe93ecca74b3ff9",
     "494e687790c2fbde",
     "318b12cd9e4e59b5",
-    "0f7377588fcc6c00"
+    "0f7377588fcc6c00",
+    "ccfe407bb22579b4"
   ]
 }
