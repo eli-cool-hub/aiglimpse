@@ -3,7 +3,7 @@
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { headerHtml, footerHtml, FONT_LINKS } from './chrome.mjs';
+import { headerHtml, footerHtml, FONT_LINKS, CSS_HREF } from './chrome.mjs';
 
 const ROOT = process.cwd();
 export const BRIEFINGS_PATH = path.join(ROOT, 'data', 'briefings.json');
@@ -162,7 +162,7 @@ function headHtml({ title, description, canonical }) {
   <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
   <link rel="alternate" type="application/rss+xml" title="AI Glimpse RSS" href="/rss.xml">
   ${FONT_LINKS}
-  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="${CSS_HREF}">
   <meta name="google-site-verification" content="B132aMlqf1nssWYhjOSKUgSjmfwNWgPgtozZsHDxWlU" />
   <meta name="msvalidate.01" content="F3762E555B3E685836AE39C90B79ECBF" />
   <script>(function(){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});try{var s=JSON.parse(localStorage.getItem('aiglimpse-consent')||'null');if(s&&s.choice==='granted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});}}catch(e){}})();</script>
@@ -172,7 +172,7 @@ function headHtml({ title, description, canonical }) {
 }
 
 export function briefingItemsHtml(edition) {
-  return (edition.items || []).map((item, i) => `<li class="briefing-item">
+  return (edition.items || []).map((item, i) => `<li class="briefing-item${i === 0 ? ' briefing-item--lead' : ''}">
         <span class="briefing-num">${String(i + 1).padStart(2, '0')}</span>
         <div>
           <h2>${escapeHtml(item.title)}</h2>

@@ -34,7 +34,7 @@ import { EVERGREEN_TOPICS } from './lib/evergreen-topics.mjs';
 import { EVERGREEN_LINK_MAP } from './lib/evergreen-links.mjs';
 import { buildGuidesPage } from './build-guides.mjs';
 import { buildSearchIndex } from './build-search-index.mjs';
-import { headerHtml, footerHtml, FONT_LINKS } from './lib/chrome.mjs';
+import { headerHtml, footerHtml, FONT_LINKS, CSS_HREF } from './lib/chrome.mjs';
 import { affiliateBoxHtml, affiliateDisclosureHtml, loadAffiliateConfig } from './lib/affiliates.mjs';
 import { pictureHtml, heroPreload } from './lib/media.mjs';
 import { relatedSectionHtml, breadcrumbSchema } from './lib/related.mjs';
@@ -372,7 +372,7 @@ function generateEvergreenHtml({ piece, slug, category, publishedAt, readingMinu
   <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
   <link rel="alternate" type="application/rss+xml" title="AI Glimpse RSS" href="/rss.xml">
   ${FONT_LINKS}
-  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="${CSS_HREF}">
   ${heroPreload(imagePath)}
   <style>.reading-progress{position:fixed;top:0;left:0;height:3px;background:var(--color-accent);width:0%;z-index:200;transition:width 100ms linear;}</style>
   <script type="application/ld+json">${JSON.stringify(articleSchema)}</script>

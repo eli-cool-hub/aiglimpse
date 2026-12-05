@@ -13,7 +13,7 @@
 import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { headerHtml, footerHtml, FONT_LINKS } from './lib/chrome.mjs';
+import { headerHtml, footerHtml, FONT_LINKS, CSS_HREF } from './lib/chrome.mjs';
 import { pictureHtml } from './lib/media.mjs';
 import { CATEGORY_PER_PAGE } from './lib/sitemap.mjs';
 
@@ -194,7 +194,7 @@ ${articles.map(a => card(a, cat)).join('\n')}
   <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
   <link rel="alternate" type="application/rss+xml" title="AI Glimpse RSS" href="/rss.xml">
   ${FONT_LINKS}
-  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="${CSS_HREF}">
 
   <meta name="google-site-verification" content="B132aMlqf1nssWYhjOSKUgSjmfwNWgPgtozZsHDxWlU" />
   <meta name="msvalidate.01" content="F3762E555B3E685836AE39C90B79ECBF" />

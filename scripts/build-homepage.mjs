@@ -14,7 +14,7 @@
 import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { headerHtml, footerHtml, FONT_LINKS } from './lib/chrome.mjs';
+import { headerHtml, footerHtml, FONT_LINKS, CSS_HREF } from './lib/chrome.mjs';
 import { pictureHtml } from './lib/media.mjs';
 import {
   loadBriefings, featuredEdition, developingEdition, briefingBlockHtml, writeBriefingPages, formatLongDate, escapeHtml as esc
@@ -234,7 +234,7 @@ function renderPage(articles, briefings) {
   ${FONT_LINKS}
 
   <!-- Styles -->
-  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="${CSS_HREF}">
 
   <!-- Structured Data: Organization + WebSite -->
   <script type="application/ld+json">

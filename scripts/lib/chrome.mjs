@@ -29,6 +29,10 @@ export const CATEGORY_LINKS = [
 // Fonts are loaded with a direct <link> (not a CSS @import) so the browser
 // discovers them in parallel with main.css instead of after it.
 // Weights trimmed to what main.css actually uses.
+// Bump this when main.css changes. Cloudflare caches /css/main.css for hours,
+// so a new filename query is the only way a design fix shows up the same day.
+export const CSS_HREF = '/css/main.css?v=20261205b';
+
 export const FONT_LINKS = `<link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">`;

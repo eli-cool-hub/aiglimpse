@@ -5,7 +5,7 @@ import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { EVERGREEN_TOPICS } from './lib/evergreen-topics.mjs';
-import { headerHtml, footerHtml, FONT_LINKS } from './lib/chrome.mjs';
+import { headerHtml, footerHtml, FONT_LINKS, CSS_HREF } from './lib/chrome.mjs';
 import { pictureHtml } from './lib/media.mjs';
 
 const ROOT = process.cwd();
@@ -55,7 +55,7 @@ export async function buildGuidesPage() {
   <meta property="og:description" content="Long-form evergreen guides on RAG, AI agents, LLMs, and production AI.">
   <meta property="og:url" content="${SITE}/guides">
   ${FONT_LINKS}
-  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="${CSS_HREF}">
   <script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
