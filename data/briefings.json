@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-06",
+      "title": "The briefing for Sunday, December 6, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "China-Linked Hackers Use AI Agents to Breach 2,250 Cloud Tenants",
+          "tease": "Microsoft revealed that Storm-0940 deployed an autonomous attack framework called ARTEX to compromise cloud environments in under three hours.",
+          "why": "Microsoft revealed that Storm-0940 deployed an autonomous attack framework called ARTEX to compromise cloud environments in under three hours.",
+          "body": "According to Microsoft's tracking, the China state-aligned group Storm-0940 used AI agents to attempt sign-ins across more than 2,250 cloud tenants and hijacked ConnectWise application identities. In multiple incidents, attackers progressed from initial targeting to privileged cloud access in less than three hours. The FBI and Microsoft jointly warned about the ARTEX agentic attack framework in December.",
+          "action": "If you build or deploy cloud applications, audit your authentication logs and ConnectWise configurations immediately for unauthorized access attempts. Implement multi-factor authentication and rate-limiting on sign-in endpoints to slow down automated attack agents.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+          "sourceName": "thehackernews.com",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-06T06:06:39.781Z"
+    },
+    {
       "date": "2026-12-05",
       "title": "The briefing for Saturday, December 5, 2026",
       "dek": "Five developments from the last few days. Open one for what to do about it.",
