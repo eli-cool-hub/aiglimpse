@@ -15,9 +15,20 @@
           "sourceUrl": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
           "sourceName": "thehackernews.com",
           "category": "ethics"
+        },
+        {
+          "title": "China finds training data problems at 60% of inspected AI firms",
+          "tease": "Chinese police discovered that over 60% of AI companies inspected this year had issues with sourcing, labeling, or using training data.",
+          "why": "Chinese police discovered that over 60% of AI companies inspected this year had issues with sourcing, labeling, or using training data.",
+          "body": "China's Ministry of Public Security cybersecurity bureau flagged training data compliance failures across the majority of AI firms it audited, according to AI Weekly. The inspection also identified over 200 AI services that failed to meet China's cybersecurity classification and protection requirements. A leading AI model developer was singled out for failing to properly oversee contractor qualifications.",
+          "action": "If you're buying or building AI tools that use data from Chinese sources or operate in China, audit your data sourcing and labeling practices against local compliance standards now. Review contracts with data vendors and model developers to ensure they can demonstrate proper data governance and security classification.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
+          "sourceName": "Bloomberg",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-06T06:06:39.781Z"
+      "updatedAt": "2026-12-06T16:50:43.187Z"
     },
     {
       "date": "2026-12-05",
