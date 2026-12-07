@@ -15,9 +15,20 @@
           "sourceUrl": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
           "sourceName": "cbsnews.com",
           "category": "ethics"
+        },
+        {
+          "title": "Healthcare AI Must Move Beyond Retrieval to Clinical Reasoning",
+          "tease": "Hospital leaders say AI documentation and retrieval tools are becoming standard, but the next frontier is supporting clinical reasoning - a task that demands grounding in validated evidence rather than pattern matching a",
+          "why": "Hospital leaders say AI documentation and retrieval tools are becoming standard, but the next frontier is supporting clinical reasoning - a task that demands grounding in validated evidence rather than pattern matching a",
+          "body": "According to Becker's Hospital Review, healthcare systems are shifting focus from information retrieval and documentation AI to tools that support clinical reasoning during patient encounters. Dr. Amanda Heidemann of Wolters Kluwer Health explained that reasoning requires weighing patient history, exam data, and diagnostic findings against thousands of possible conditions while recognizing gaps - far more complex than retrieving structured data or organizing documentation. The challenge grows more acute because AI tools that don't show their reasoning process may prevent early-career clinicians from developing the judgment skills they'll need independently.",
+          "action": "Builders developing clinical decision support tools should ensure their systems reference validated evidence and expert guidelines rather than relying solely on learned patterns. Buyers evaluating these tools should ask vendors specifically how their reasoning is grounded and whether the tool explains its logic to clinicians during use.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.beckershospitalreview.com/healthcare-information-technology/beyond-information-retrieval-why-clinical-reasoning-is-healthcares-next-ai-challenge/",
+          "sourceName": "Becker's Hospital Review",
+          "category": "industry"
         }
       ],
-      "updatedAt": "2026-12-07T01:45:45.435Z"
+      "updatedAt": "2026-12-07T14:45:13.992Z"
     },
     {
       "date": "2026-12-06",
