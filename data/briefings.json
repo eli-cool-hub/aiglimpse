@@ -15,9 +15,20 @@
           "sourceUrl": "https://lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
           "sourceName": "lawfaremedia.org",
           "category": "ethics"
+        },
+        {
+          "title": "Megaspeed Chip Diversion Scandal Widens Beyond Nvidia Executive",
+          "tease": "Multiple executives at Singapore-based Megaspeed maintained contact with China's Ministry of State Security, according to US officials cited by the New York Times.",
+          "why": "Multiple executives at Singapore-based Megaspeed maintained contact with China's Ministry of State Security, according to US officials cited by the New York Times.",
+          "body": "The chip-diversion scandal involving Nvidia customer Megaspeed has expanded beyond Alice Huang, with current and former executives at the company allegedly maintaining ties to Chinese intelligence. US officials told the New York Times that some executives may have worked as assets for China's Ministry of State Security, though specific names and details of communications remain undisclosed. The intelligence community is reportedly focusing investigation efforts on particular individuals involved.",
+          "action": "If you source chips or AI infrastructure through third parties, review your supply chain vetting procedures and ensure compliance with export control regulations. Consider whether your vendor relationships require additional security audits, particularly for companies with international operations or ties to sensitive jurisdictions.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+          "sourceName": "The New York Times",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-08T04:50:02.981Z"
+      "updatedAt": "2026-12-08T20:03:38.162Z"
     },
     {
       "date": "2026-12-07",
