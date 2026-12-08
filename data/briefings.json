@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-08",
+      "title": "The briefing for Tuesday, December 8, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Midterm Results Signal Shift Toward Stricter US AI Regulation",
+          "tease": "Democrats' midterm gains in key states could accelerate AI policy restrictions, as 56% of voters cited AI and data centers as crucial to their congressional votes.",
+          "why": "Democrats' midterm gains in key states could accelerate AI policy restrictions, as 56% of voters cited AI and data centers as crucial to their congressional votes.",
+          "body": "Following November's midterm elections, a Lawfare analysis found that voter concern about AI and data centers influenced congressional races, with data center moratoriums or bans passing in 40 of 41 local ballots. Democrats won Senate races in traditionally Republican states like Ohio, Iowa, Texas, and Kansas, potentially reshaping the regulatory landscape for AI infrastructure. The shift suggests growing public demand for AI oversight may now align with legislative power.",
+          "action": "Review your AI infrastructure costs and data residency requirements, as state-level regulations on data centers could affect deployment options and pricing. Monitor proposed federal AI regulations in coming months, particularly around data centers and compute resources, to anticipate compliance needs.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
+          "sourceName": "lawfaremedia.org",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-08T04:50:02.981Z"
+    },
+    {
       "date": "2026-12-07",
       "title": "The briefing for Monday, December 7, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
