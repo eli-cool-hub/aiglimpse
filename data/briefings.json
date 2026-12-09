@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "title": "The briefing for Wednesday, December 9, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Biden's AI Bill of Rights rescinded; Nelson discusses regulation path forward",
+          "tease": "The White House AI Bill of Rights was rescinded on Trump's first day back in office, but its author will discuss alignment and regulation on Ars Live December 8.",
+          "why": "The White House AI Bill of Rights was rescinded on Trump's first day back in office, but its author will discuss alignment and regulation on Ars Live December 8.",
+          "body": "Alondra Nelson, who directed the White House Office of Science and Technology Policy and helped draft the Biden administration's AI Bill of Rights, will participate in an Ars Live conversation on December 8 at 1:30 pm Eastern. The discussion with Ars senior science editor John Timmer, titled \"Rights and Regulation: How to Align AI with Humanity,\" comes after Trump rescinded the executive order underpinning that policy roadmap.",
+          "action": "Watch the live stream to understand how regulatory frameworks may evolve and what principles builders should consider embedding in AI systems. This context matters for anyone shipping AI products in uncertain policy environments.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://youtube.com/live/txLsXSVDrR8",
+          "sourceName": "youtube.com",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-09T09:59:12.554Z"
+    },
+    {
       "date": "2026-12-08",
       "title": "The briefing for Tuesday, December 8, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
