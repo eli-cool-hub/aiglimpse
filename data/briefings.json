@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "title": "The briefing for Thursday, December 10, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Nvidia Faces SEC, DOJ Probes Over Export Controls and Leadership",
+          "tease": "Nvidia's delayed 10-Q filing reveals multiple government investigations into export compliance, customer relationships, and CEO Jensen Huang's oversight.",
+          "why": "Nvidia's delayed 10-Q filing reveals multiple government investigations into export compliance, customer relationships, and CEO Jensen Huang's oversight.",
+          "body": "Nvidia disclosed in its quarterly report that the SEC, DOJ, Commerce Department, and state authorities are investigating matters related to export control compliance, customer relationships, and decisions by CEO Jensen Huang and the board, according to AI Weekly. The filing itself became newsworthy due to the breadth of regulatory scrutiny the company is now facing. These investigations could impact Nvidia's ability to sell AI chips in certain markets, particularly involving restricted destinations.",
+          "action": "Builders and buyers should monitor Nvidia's regulatory status closely, as export restrictions could affect chip availability and pricing. Consider diversifying supplier relationships and understanding how geopolitical compliance requirements might impact your AI infrastructure roadmap.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+          "sourceName": "CNBC",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-10T02:30:16.811Z"
+    },
+    {
       "date": "2026-12-09",
       "title": "The briefing for Wednesday, December 9, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
