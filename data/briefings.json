@@ -15,9 +15,20 @@
           "sourceUrl": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
           "sourceName": "CNBC",
           "category": "ethics"
+        },
+        {
+          "title": "UK publishes first technical best practices for frontier AI labs",
+          "tease": "The UK AI Security Institute released draft guidance on monitoring high-risk deployments, R&D automation transparency, and risk documentation for frontier AI developers.",
+          "why": "The UK AI Security Institute released draft guidance on monitoring high-risk deployments, R&D automation transparency, and risk documentation for frontier AI developers.",
+          "body": "The UK AI Security Institute (AISI) published its first three technical best practices for frontier AI development, developed with input from Anthropic, Google DeepMind, Meta, OpenAI, METR, and others. The guidance covers monitoring of high-risk internal deployments, transparency on AI R&D automation, and risk documentation for high-stakes activities. AISI is now opening these drafts for public comment over the coming months.",
+          "action": "Review these emerging standards if you're building or deploying frontier models, as regulatory frameworks are solidifying around these practices. Consider how your internal deployment monitoring, automation disclosure, and risk documentation processes compare to these guidelines.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+          "sourceName": "aisi.gov.uk",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-10T02:30:16.811Z"
+      "updatedAt": "2026-12-10T19:16:59.900Z"
     },
     {
       "date": "2026-12-09",
