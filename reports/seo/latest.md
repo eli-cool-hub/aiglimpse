@@ -1,16 +1,15 @@
 # AI Glimpse SEO + Traffic Report
-_Generated 2026-12-10T21:08:42.624Z_
+_Generated 2026-12-11T00:29:50.940Z_
 
 Dashboard: https://aiglimpse.ai/dashboard.html (Basic Auth required)
 
 ## Morning briefing — Good
 
-Overall trajectory looks healthy. Search visibility +0.0% DoD (60 impressions), traffic +0.0% DoD (3 sessions). Organic search contributed 1 session(s) this week. 3 item(s) on the watch list.
+Overall trajectory looks healthy. Search visibility -5.0% DoD (57 impressions), traffic +0.0% DoD (3 sessions). Organic search contributed 1 session(s) this week. 4 item(s) on the watch list.
 
 ### Wins
 
-- Average search position improved to 57.7 (was 58.4).
-- Week-over-week momentum: impressions -92.2%, sessions +50.0%.
+- Week-over-week momentum: impressions -91.3%, sessions +200.0%.
 - 1 organic search session(s) in 7d (33% of traffic).
 - 31 evergreen guides live — good hub depth.
 - 30 URL(s) confirmed indexed in Search Console (53% of 57).
@@ -19,13 +18,14 @@ Overall trajectory looks healthy. Search visibility +0.0% DoD (60 impressions), 
 
 ### Watch list
 
-- GSC impressions down -92.2% vs 7 days ago.
+- Average search position slipped to 60.1 (was 57.7).
+- GSC impressions down -91.3% vs 7 days ago.
 - Latest briefing (2026-12-10) has only 2 item(s).
 - 1 high-priority SEO recommendation(s) still open.
 
 ### Suggested actions
 
-- [CTR: Starlette/FastAPI meta auto-tuned daily (60 impressions, 0 clicks)](/articles/critical-flaw-in-popular-python-framework-exposes-ai-agents-globally-dba2f662)
+- [CTR: Starlette/FastAPI meta auto-tuned daily (57 impressions, 0 clicks)](/articles/critical-flaw-in-popular-python-framework-exposes-ai-agents-globally-dba2f662)
 
 ### Operations snapshot
 
@@ -38,8 +38,8 @@ Overall trajectory looks healthy. Search visibility +0.0% DoD (60 impressions), 
 | | GSC | GA4 |
 |---|---:|---:|
 | Clicks | 0 | - |
-| Impressions | 60 | - |
-| Avg position | 57.7 | - |
+| Impressions | 57 | - |
+| Avg position | 60.1 | - |
 | Sessions | - | 3 |
 | Users | - | 3 |
 | Pageviews | - | 21 |
@@ -77,8 +77,7 @@ Overall trajectory looks healthy. Search visibility +0.0% DoD (60 impressions), 
 | /articles/cohere-launches-north-mini-code-for-developer-focused-ai-d9cd1181 | 0 | 1 | 0.0% | 1.0 |
 | /articles/darpas-heavy-lift-drone-challenge-showcases-unconventional-aircraft-designs-bcdd9c76 | 0 | 1 | 0.0% | 80.0 |
 | /articles/endava-restructures-development-operations-with-ai-agent-technology-a9ceef8c | 0 | 1 | 0.0% | 6.0 |
-| /articles/general-catalysts-healthcare-ai-experiment-takes-shape-at-summa-health-1f8ac8a1 | 0 | 2 | 0.0% | 35.5 |
-| /articles/hackensack-meridian-health-appoints-executive-to-lead-ai-strategy-3f251da9 | 0 | 1 | 0.0% | 9.0 |
+| /articles/general-catalysts-healthcare-ai-experiment-takes-shape-at-summa-health-1f8ac8a1 | 0 | 1 | 0.0% | 67.0 |
 | /articles/mayo-clinic-names-ai-strategy-leader-as-next-chief-executive-cd01f5c8 | 0 | 1 | 0.0% | 6.0 |
 | /articles/new-framework-teaches-ai-models-to-reason-through-analogies-43b3aa97 | 0 | 1 | 0.0% | 12.0 |
 | /articles/new-training-method-fixes-critical-imbalance-in-multimodal-ai-models-94e9e916 | 0 | 1 | 0.0% | 63.0 |
@@ -86,6 +85,7 @@ Overall trajectory looks healthy. Search visibility +0.0% DoD (60 impressions), 
 | /articles/newyork-presbyterian-centralizes-ai-governance-across-health-system-58058311 | 0 | 1 | 0.0% | 74.0 |
 | /articles/nvidia-magpie-tts-brings-fast-multilingual-voice-to-open-ai-642cc1e9 | 0 | 1 | 0.0% | 91.0 |
 | /articles/nyc-official-criticizes-federal-ai-inaction-backs-data-center-bill-ef5914a7 | 0 | 1 | 0.0% | 72.0 |
+| /articles/openai-cuts-codex-context-window-by-27-percent-in-quiet-update-23a69389 | 0 | 1 | 0.0% | 57.0 |
 
 ## Top pages (GA4, 7d)
 
