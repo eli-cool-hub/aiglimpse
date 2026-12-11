@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "title": "The briefing for Friday, December 11, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Tech Giants Lobby Against Open-Weight AI Regulations",
+          "tease": "Nvidia, Microsoft, and 11 other major tech companies coordinated opposition to proposed rules on open-weight AI models, per Politico.",
+          "why": "Nvidia, Microsoft, and 11 other major tech companies coordinated opposition to proposed rules on open-weight AI models, per Politico.",
+          "body": "Nvidia's chief lobbyist Bruce Andrews and Microsoft's government affairs lead Fred Humphries organized a Sept. 28 call with representatives from Meta, Amazon, Palantir, SpaceX, AMD, Dell, IBM, Intel, Workade, Scale AI, Andreessen Horowitz, and Hugging Face to align their stance against new open-weight AI regulations. The coalition is particularly concerned about proposed 'kill switch' requirements for AI models. Notably, OpenAI and Google, despite supporting open models in a July letter, were absent from the call, according to Politico.",
+          "action": "If you rely on open-source or open-weight models for your tools, monitor regulatory developments closely as compliance requirements could affect model availability and costs. Consider diversifying your AI infrastructure strategy to include proprietary APIs as potential regulatory constraints on open models tighten.",
+          "guide": "open-source-llms-comparison-2026",
+          "sourceUrl": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+          "sourceName": "politico.com",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-11T09:59:26.665Z"
+    },
+    {
       "date": "2026-12-10",
       "title": "The briefing for Thursday, December 10, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
