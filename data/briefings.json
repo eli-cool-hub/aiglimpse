@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "title": "The briefing for Saturday, December 12, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Video codec artifacts trick AI models into false temporal understanding",
+          "tease": "Researchers found that video models may appear to understand time flow, but are actually exploiting compression artifacts.",
+          "why": "Researchers found that video models may appear to understand time flow, but are actually exploiting compression artifacts.",
+          "body": "A new paper from Jagiellonian University and the University of Copenhagen challenges how the AI field evaluates video models. The researchers discovered that asymmetric codec artifacts in compressed videos create shortcuts that let models pass temporal reasoning tests without actually grasping time structure, according to their arXiv submission.",
+          "action": "If you're evaluating or building video understanding systems, test models on codec-agnostic or uncompressed footage to verify genuine temporal reasoning. Consider this finding when benchmarking video AI tools against published performance claims.",
+          "guide": "ai-image-generators-compared-2026",
+          "sourceUrl": "https://arxiv.org/abs/2612.17284",
+          "sourceName": "arXiv",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-12T05:15:24.814Z"
+    },
+    {
       "date": "2026-12-11",
       "title": "The briefing for Friday, December 11, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
