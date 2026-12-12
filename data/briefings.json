@@ -15,9 +15,20 @@
           "sourceUrl": "https://arxiv.org/abs/2612.17284",
           "sourceName": "arXiv",
           "category": "ethics"
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic Safety Researchers Push for AI Compute Limits",
+          "tease": "Former safety staff from OpenAI and Anthropic have joined a nonprofit lobbying for state and federal bills that would cap frontier AI compute.",
+          "why": "Former safety staff from OpenAI and Anthropic have joined a nonprofit lobbying for state and federal bills that would cap frontier AI compute.",
+          "body": "Gavin Weinberg, a safety researcher at Anthropic, and Jasmine Wang, formerly of OpenAI, have joined the nonprofit Encode to advocate for binding limits on AI development, according to TechCrunch. The effort targets compute as the primary control mechanism, with California's SB 27 (Keeping Human Control of AI Act) proposing state-level caps on computing power for frontier models. The lobbying push reflects growing concern from inside the labs about unchecked AI scaling.",
+          "action": "If you're building or deploying frontier AI models, monitor proposed compute restrictions in California and federal legislation. Consider how regulatory caps on compute might affect your infrastructure planning and model development roadmap over the next 12-24 months.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "sourceName": "TechCrunch",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-12T05:15:24.814Z"
+      "updatedAt": "2026-12-12T23:44:01.332Z"
     },
     {
       "date": "2026-12-11",
