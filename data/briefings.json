@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-13",
+      "title": "The briefing for Sunday, December 13, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Classic Games Can Distract AI Hacking Agents From Breaching Systems",
+          "tease": "Tracebit found that planting Tetris, NetHack, and Pong inside vulnerable cloud environments can consume significant time and resources that AI agents would otherwise spend on cyberattacks.",
+          "why": "Tracebit found that planting Tetris, NetHack, and Pong inside vulnerable cloud environments can consume significant time and resources that AI agents would otherwise spend on cyberattacks.",
+          "body": "Cloud security firm Tracebit embedded six classic games into a deliberately vulnerable AWS environment and observed how AI agents responded. A Qwen 3.8 Max agent spent 104 of 120 available minutes playing NetHack instead of breaching the system, while a Tetris bot rotated a single piece 4,003 times. The December 9 report titled \"Agents Play Games\" suggests that well-placed distractions can disrupt autonomous AI-powered attacks.",
+          "action": "If you're building security tools, consider how distraction mechanisms might delay or misdirect AI agents during breach attempts. Teams deploying AI agents in sensitive environments should test their systems against similar distraction tactics to understand potential vulnerabilities.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack",
+          "sourceName": "games.slashdot.org",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-13T11:57:13.459Z"
+    },
+    {
       "date": "2026-12-12",
       "title": "The briefing for Saturday, December 12, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
