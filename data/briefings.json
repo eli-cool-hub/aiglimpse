@@ -15,9 +15,20 @@
           "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
           "sourceName": "TechCrunch",
           "category": "ethics"
+        },
+        {
+          "title": "RSI-Compass benchmark shows no single frontier agent dominates research tasks",
+          "tease": "Gemini 4 Neon leads in most tier-0 research tasks, but GPT-6.2 Sol, Opus 5.5, and DeepSeek V4.1 Flash split wins across a new 10-task benchmark.",
+          "why": "Gemini 4 Neon leads in most tier-0 research tasks, but GPT-6.2 Sol, Opus 5.5, and DeepSeek V4.1 Flash split wins across a new 10-task benchmark.",
+          "body": "RSI-Compass, an open benchmark on Hugging Face, grades six frontier AI agents on self-improvement across ten long-horizon research tasks spanning LLM post-training, model training, protein modeling, and bioanalysis. Gemini 4 Neon takes first place on 6 of 10 tier-0 tasks, while GPT-6.2 Sol, Opus 5.5, and DeepSeek V4.1 Flash share the remaining wins. The suite reveals competitive parity among leading models on complex research workflows rather than clear dominance.",
+          "action": "Review RSI-Compass results if you're evaluating frontier agents for research or long-horizon automation tasks. Consider the specific task families that matter most to your use case, since no single model wins across all categories.",
+          "guide": "gpt-5-vs-claude-4-5-vs-gemini-ultra-2026",
+          "sourceUrl": "https://huggingface.co/papers/2612.18769",
+          "sourceName": "huggingface.co",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-14T03:34:33.901Z"
+      "updatedAt": "2026-12-14T20:28:11.862Z"
     },
     {
       "date": "2026-12-13",
