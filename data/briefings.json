@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-14",
+      "title": "The briefing for Monday, December 14, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Claude users prioritize AI safety in Anthropic's 490K-person survey",
+          "tease": "32% of Claude users across 180 countries say safer AI development should be Anthropic's top priority, outpacing improved access at 27%.",
+          "why": "32% of Claude users across 180 countries say safer AI development should be Anthropic's top priority, outpacing improved access at 27%.",
+          "body": "Anthropic conducted its largest qualitative study ever, surveying nearly half a million Claude and Claude Code users globally. Safety topped the list of requests, followed by expanding AI access. The survey revealed a wealth divide: wealthier nations emphasized safety more, while lower-income countries prioritized cost and accessibility concerns.",
+          "action": "If you're evaluating Claude or building with it, understand that user demand for safety features is growing. Consider how safety guardrails and transparency impact your tool selection and deployment strategy.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "sourceName": "TechCrunch",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-14T03:34:33.901Z"
+    },
+    {
       "date": "2026-12-13",
       "title": "The briefing for Sunday, December 13, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
