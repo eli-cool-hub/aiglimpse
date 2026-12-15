@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-15",
+      "title": "The briefing for Tuesday, December 15, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "New Model Turns Video Trackers Into Robot Manipulation Policies",
+          "tease": "Researchers repurposed a 3D point tracker from video diffusion models to control robot arms, achieving zero-shot transfer to real tasks after training only on synthetic data.",
+          "why": "Researchers repurposed a 3D point tracker from video diffusion models to control robot arms, achieving zero-shot transfer to real tasks after training only on synthetic data.",
+          "body": "Track Action Model (TAM) adapts pretrained video tracking technology to predict robot manipulation sequences from RGB-D images and language instructions. The model forecasts dense 3D scene motion and reads task-relevant points to output complete robot poses and gripper commands. According to arXiv research by Yang, Cui, Kim, and Oh, TAM outperforms video-generation and VLM-based baselines on real-world tasks including occlusion handling and pouring, plus learns new tasks from just ten demonstrations.",
+          "action": "If you're building robot control systems, consider whether pretrained video models in your stack could be repurposed for manipulation tasks rather than training end-to-end policies from scratch. Teams integrating synthetic-to-real robotics should evaluate whether this dual-supervision approach (dense tracking plus action learning) improves both accuracy and generalization versus standard imitation",
+          "guide": "ai-coding-agents-developer-guide-2026",
+          "sourceUrl": "http://arxiv.org/abs/2612.22942v1",
+          "sourceName": "arXiv",
+          "category": "research"
+        }
+      ],
+      "updatedAt": "2026-12-15T18:37:00.056Z"
+    },
+    {
       "date": "2026-12-14",
       "title": "The briefing for Monday, December 14, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
