@@ -1,17 +1,15 @@
 # AI Glimpse SEO + Traffic Report
-_Generated 2026-12-14T23:04:31.442Z_
+_Generated 2026-12-15T03:56:22.783Z_
 
 Dashboard: https://aiglimpse.ai/dashboard.html (Basic Auth required)
 
 ## Morning briefing — Good
 
-Overall trajectory looks healthy. Search visibility +43.1% DoD (511 impressions), traffic +0.0% DoD (1 sessions). Organic search contributed 1 session(s) this week. 2 item(s) on the watch list.
+Overall trajectory looks healthy. Search visibility -0.8% DoD (507 impressions), traffic +0.0% DoD (1 sessions). Organic search contributed 1 session(s) this week. 2 item(s) on the watch list.
 
 ### Wins
 
-- GSC impressions +43.1% since yesterday (357 → 511).
-- Average search position improved to 19.7 (was 22.2).
-- Week-over-week momentum: impressions +87.2%, sessions -66.7%.
+- Week-over-week momentum: impressions +201.8%, sessions -66.7%.
 - 1 organic search session(s) in 7d (100% of traffic).
 - 1 search click(s) in the last 7 days.
 - 31 evergreen guides live — good hub depth.
@@ -35,8 +33,8 @@ Overall trajectory looks healthy. Search visibility +43.1% DoD (511 impressions)
 | | GSC | GA4 |
 |---|---:|---:|
 | Clicks | 1 | - |
-| Impressions | 511 | - |
-| Avg position | 19.7 | - |
+| Impressions | 507 | - |
+| Avg position | 19.5 | - |
 | Sessions | - | 1 |
 | Users | - | 1 |
 | Pageviews | - | 1 |
@@ -51,7 +49,7 @@ Overall trajectory looks healthy. Search visibility +43.1% DoD (511 impressions)
 
 ## Recommendations
 
-- **[high]** 22 impressions, 0 clicks at position 4.7. Rewrite the page title and meta description to be more clickable.
+- **[high]** 21 impressions, 0 clicks at position 4.7. Rewrite the page title and meta description to be more clickable.
 - **[high]** 77 impressions, 0 clicks at position 7.2. Rewrite the page title and meta description to be more clickable.
 - **[high]** 57 impressions, 0 clicks at position 17.0. Rewrite the page title and meta description to be more clickable.
 - **[high]** 43 impressions, 0 clicks at position 19.3. Rewrite the page title and meta description to be more clickable.
@@ -89,7 +87,7 @@ Overall trajectory looks healthy. Search visibility +43.1% DoD (511 impressions)
 | /articles/ai-agents-overwhelm-government-services-across-multiple-countries-c45d5c0d | 0 | 1 | 0.0% | 46.0 |
 | /articles/ai-agents-vs-chatbots-difference | 0 | 3 | 0.0% | 76.3 |
 | /articles/ai-generated-music-breaks-through-creative-barriers-in-producers-latest-ep-9edda249 | 0 | 1 | 0.0% | 4.0 |
-| /articles/ai-models-show-promise-in-automating-scientific-reproducibility-checks-5e8b8636 | 0 | 22 | 0.0% | 4.7 |
+| /articles/ai-models-show-promise-in-automating-scientific-reproducibility-checks-5e8b8636 | 0 | 21 | 0.0% | 4.7 |
 | /articles/ai-models-waste-context-by-copying-input-researchers-find-fix-f26f0779 | 0 | 7 | 0.0% | 19.1 |
 | /articles/ai-powered-robots-tackle-logistics-nomagic-expands-warehouse-automation-a53a628a | 0 | 77 | 0.0% | 7.2 |
 | /articles/ai-transcription-pricing-comparison-2026 | 0 | 57 | 0.0% | 17.0 |
