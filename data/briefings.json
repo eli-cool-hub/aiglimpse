@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-16",
+      "title": "The briefing for Wednesday, December 16, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "New Framework Balances Safety and Quality in Multimodal AI Models",
+          "tease": "SafeUMM improves safety across both image understanding and generation without sacrificing utility on benign requests.",
+          "why": "SafeUMM improves safety across both image understanding and generation without sacrificing utility on benign requests.",
+          "body": "Researchers from multiple institutions have published SafeUMM, a safety alignment framework designed for unified multimodal models that handle both image understanding and generation. The approach uses learned prompt refinement to rewrite harmful requests into safer alternatives before synthesis, while preserving quality on benign inputs. According to arXiv, experiments show SafeUMM improves safety in both understanding and generation capabilities while maintaining general performance on standard tasks.",
+          "action": "If you're building with multimodal models like Janus-Pro or evaluating safety solutions, review SafeUMM's approach to utility-aware reward design. This framework may inform how you implement safety guardrails without degrading model helpfulness on legitimate requests.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "http://arxiv.org/abs/2612.25141v1",
+          "sourceName": "arXiv",
+          "category": "research"
+        }
+      ],
+      "updatedAt": "2026-12-16T09:07:40.529Z"
+    },
+    {
       "date": "2026-12-15",
       "title": "The briefing for Tuesday, December 15, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
