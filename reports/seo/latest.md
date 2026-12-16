@@ -1,61 +1,61 @@
 # AI Glimpse SEO + Traffic Report
-_Generated 2026-12-15T03:56:22.783Z_
+_Generated 2026-12-16T01:25:59.876Z_
 
 Dashboard: https://aiglimpse.ai/dashboard.html (Basic Auth required)
 
 ## Morning briefing — Good
 
-Overall trajectory looks healthy. Search visibility -0.8% DoD (507 impressions), traffic +0.0% DoD (1 sessions). Organic search contributed 1 session(s) this week. 2 item(s) on the watch list.
+Overall trajectory looks healthy. Search visibility +1.8% DoD (516 impressions), traffic +0.0% DoD (1 sessions). Organic search contributed 1 session(s) this week. 2 item(s) on the watch list.
 
 ### Wins
 
-- Week-over-week momentum: impressions +201.8%, sessions -66.7%.
+- Week-over-week momentum: impressions +760.0%, sessions -66.7%.
 - 1 organic search session(s) in 7d (100% of traffic).
 - 1 search click(s) in the last 7 days.
 - 31 evergreen guides live — good hub depth.
-- 34 URL(s) confirmed indexed in Search Console (51% of 67).
-- GSC sitemap counter (142) is above live (40) — stale GSC tally; live sitemap is authoritative.
+- 34 URL(s) confirmed indexed in Search Console (49% of 70).
+- GSC sitemap counter (148) is above live (40) — stale GSC tally; live sitemap is authoritative.
 - 721 articles syndicated (Dev.to 721, Medium 0).
 
 ### Watch list
 
-- Latest briefing (2026-12-14) has only 2 item(s).
+- Latest briefing (2026-12-15) has only 1 item(s).
 - 6 high-priority SEO recommendation(s) still open.
 
 ### Operations snapshot
 
 - Articles on site: **1270** (0 in last 24h)
 - Organic sessions (7d): **1**
-- Indexing: **34** indexed (85%), **20** waiting, **13** unknown
+- Indexing: **34** indexed (85%), **27** waiting, **9** unknown
 
 ## At a glance (last 7 days)
 
 | | GSC | GA4 |
 |---|---:|---:|
 | Clicks | 1 | - |
-| Impressions | 507 | - |
-| Avg position | 19.5 | - |
+| Impressions | 516 | - |
+| Avg position | 19.4 | - |
 | Sessions | - | 1 |
 | Users | - | 1 |
 | Pageviews | - | 1 |
 
 ## Sitemap
 
-- GSC submitted tally: **142**
+- GSC submitted tally: **148**
 - GSC sitemap "indexed" counter: **0** (often stays 0)
-- URL Inspection: **34** indexed, **20** waiting, **13** unknown (67 live URLs)
+- URL Inspection: **34** indexed, **27** waiting, **9** unknown (70 live URLs)
 - Errors: 0
-- Last downloaded: 2026-12-13T23:43:30.944Z
+- Last downloaded: 2026-12-15T04:58:58.570Z
 
 ## Recommendations
 
 - **[high]** 21 impressions, 0 clicks at position 4.7. Rewrite the page title and meta description to be more clickable.
-- **[high]** 77 impressions, 0 clicks at position 7.2. Rewrite the page title and meta description to be more clickable.
+- **[high]** 76 impressions, 0 clicks at position 6.6. Rewrite the page title and meta description to be more clickable.
 - **[high]** 57 impressions, 0 clicks at position 17.0. Rewrite the page title and meta description to be more clickable.
 - **[high]** 43 impressions, 0 clicks at position 19.3. Rewrite the page title and meta description to be more clickable.
 - **[high]** 20 impressions, 0 clicks at position 11.4. Rewrite the page title and meta description to be more clickable.
 - **[high]** Page is at position 11.4 with 20 impressions. Add 2-3 internal links from related articles to push it to page 1.
-- **[info]** GSC sitemap API still reports 0 indexed of 142 submitted. That counter is often empty — trust URL Inspection coverage on the dashboard instead.
+- **[info]** GSC sitemap API still reports 0 indexed of 148 submitted. That counter is often empty — trust URL Inspection coverage on the dashboard instead.
 
 ## Top queries (GSC, 7d)
 
@@ -68,7 +68,7 @@ Overall trajectory looks healthy. Search visibility -0.8% DoD (507 impressions),
 | autonomous agents government | 0 | 1 | 0.0% | 46.0 |
 | best embedding model | 0 | 1 | 0.0% | 6.0 |
 | best embedding models | 0 | 3 | 0.0% | 13.3 |
-| bm25 vs vector search | 0 | 2 | 0.0% | 73.5 |
+| bm25 vs vector search | 0 | 3 | 0.0% | 74.0 |
 | cohere/wikipedia-22-12-en-embeddings | 0 | 1 | 0.0% | 5.0 |
 | deepgram pricing 2026 | 0 | 13 | 0.0% | 22.3 |
 | deepgram pricing free credits official 2026 | 0 | 4 | 0.0% | 19.5 |
@@ -82,14 +82,14 @@ Overall trajectory looks healthy. Search visibility -0.8% DoD (507 impressions),
 | Page | Clicks | Impressions | CTR | Position |
 |---|---:|---:|---:|---:|
 | /articles/popular-image-models-on-hugging-face-can-generate-nonconsensual-deepfakes-7eff9f35 | 1 | 1 | 100.0% | 11.0 |
-| / | 0 | 3 | 0.0% | 3.0 |
+| / | 0 | 4 | 0.0% | 24.5 |
 | /articles/ai-agents-are-dismantling-the-saas-business-model-785f1f28 | 0 | 2 | 0.0% | 92.5 |
 | /articles/ai-agents-overwhelm-government-services-across-multiple-countries-c45d5c0d | 0 | 1 | 0.0% | 46.0 |
 | /articles/ai-agents-vs-chatbots-difference | 0 | 3 | 0.0% | 76.3 |
 | /articles/ai-generated-music-breaks-through-creative-barriers-in-producers-latest-ep-9edda249 | 0 | 1 | 0.0% | 4.0 |
 | /articles/ai-models-show-promise-in-automating-scientific-reproducibility-checks-5e8b8636 | 0 | 21 | 0.0% | 4.7 |
-| /articles/ai-models-waste-context-by-copying-input-researchers-find-fix-f26f0779 | 0 | 7 | 0.0% | 19.1 |
-| /articles/ai-powered-robots-tackle-logistics-nomagic-expands-warehouse-automation-a53a628a | 0 | 77 | 0.0% | 7.2 |
+| /articles/ai-models-waste-context-by-copying-input-researchers-find-fix-f26f0779 | 0 | 8 | 0.0% | 17.5 |
+| /articles/ai-powered-robots-tackle-logistics-nomagic-expands-warehouse-automation-a53a628a | 0 | 76 | 0.0% | 6.6 |
 | /articles/ai-transcription-pricing-comparison-2026 | 0 | 57 | 0.0% | 17.0 |
 | /articles/apples-reimagined-siri-shows-promise-as-conversational-ai-assistant-5c0c7ec9 | 0 | 1 | 0.0% | 10.0 |
 | /articles/chinese-military-warns-ai-could-slash-us-nuclear-response-time-to-90-seconds-a41e0890 | 0 | 1 | 0.0% | 67.0 |
