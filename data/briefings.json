@@ -15,9 +15,20 @@
           "sourceUrl": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
           "sourceName": "CNBC",
           "category": "ethics"
+        },
+        {
+          "title": "16+ Americans Wrongly Arrested Due to Faulty AI Facial Recognition",
+          "tease": "Police facial-recognition systems have led to at least 16 wrongful arrests, with some departments failing to document their use of the technology.",
+          "why": "Police facial-recognition systems have led to at least 16 wrongful arrests, with some departments failing to document their use of the technology.",
+          "body": "According to a Wall Street Journal report, criminal-justice groups documented cases where AI facial-recognition software misidentified suspects, including one Florida case where the system claimed a 93% match to an innocent man. Police departments have sometimes avoided creating records of their reliance on these AI tools, raising concerns about accountability and due process. The WSJ found instances where officers proceeded with arrests despite low confidence in AI-generated matches.",
+          "action": "If you're building law enforcement or identity-verification tools, implement mandatory audit trails and human-in-the-loop requirements before any match triggers action. Buyers evaluating facial-recognition systems should demand transparency reports on false-positive rates and require documentation policies that protect defendants' rights to challenge AI evidence.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+          "sourceName": "The Wall Street Journal",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-17T04:52:29.381Z"
+      "updatedAt": "2026-12-17T14:54:08.462Z"
     },
     {
       "date": "2026-12-16",
