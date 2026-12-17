@@ -1,51 +1,50 @@
 # AI Glimpse SEO + Traffic Report
-_Generated 2026-12-16T01:25:59.876Z_
+_Generated 2026-12-17T11:49:57.171Z_
 
 Dashboard: https://aiglimpse.ai/dashboard.html (Basic Auth required)
 
 ## Morning briefing — Good
 
-Overall trajectory looks healthy. Search visibility +1.8% DoD (516 impressions), traffic +0.0% DoD (1 sessions). Organic search contributed 1 session(s) this week. 2 item(s) on the watch list.
+Overall trajectory looks healthy. Search visibility +0.6% DoD (519 impressions), traffic -100.0% DoD (0 sessions). Organic search is still minimal while Google indexes new URLs. 2 item(s) on the watch list.
 
 ### Wins
 
-- Week-over-week momentum: impressions +760.0%, sessions -66.7%.
-- 1 organic search session(s) in 7d (100% of traffic).
+- Week-over-week momentum: impressions +765.0%, sessions -100.0%.
 - 1 search click(s) in the last 7 days.
 - 31 evergreen guides live — good hub depth.
-- 34 URL(s) confirmed indexed in Search Console (49% of 70).
-- GSC sitemap counter (148) is above live (40) — stale GSC tally; live sitemap is authoritative.
+- 34 URL(s) confirmed indexed in Search Console (46% of 74).
+- GSC sitemap counter (156) is above live (40) — stale GSC tally; live sitemap is authoritative.
 - 721 articles syndicated (Dev.to 721, Medium 0).
 
 ### Watch list
 
-- Latest briefing (2026-12-15) has only 1 item(s).
+- Latest briefing (2026-12-17) has only 1 item(s).
 - 6 high-priority SEO recommendation(s) still open.
 
 ### Operations snapshot
 
 - Articles on site: **1270** (0 in last 24h)
-- Organic sessions (7d): **1**
-- Indexing: **34** indexed (85%), **27** waiting, **9** unknown
+- Organic sessions (7d): **0**
+- Indexing: **34** indexed (85%), **34** waiting, **6** unknown
 
 ## At a glance (last 7 days)
 
 | | GSC | GA4 |
 |---|---:|---:|
 | Clicks | 1 | - |
-| Impressions | 516 | - |
+| Impressions | 519 | - |
 | Avg position | 19.4 | - |
-| Sessions | - | 1 |
-| Users | - | 1 |
-| Pageviews | - | 1 |
+| Sessions | - | 0 |
+| Users | - | 0 |
+| Pageviews | - | 0 |
 
 ## Sitemap
 
-- GSC submitted tally: **148**
+- GSC submitted tally: **156**
 - GSC sitemap "indexed" counter: **0** (often stays 0)
-- URL Inspection: **34** indexed, **27** waiting, **9** unknown (70 live URLs)
+- URL Inspection: **34** indexed, **34** waiting, **6** unknown (74 live URLs)
 - Errors: 0
-- Last downloaded: 2026-12-15T04:58:58.570Z
+- Last downloaded: 2026-12-16T18:53:28.563Z
 
 ## Recommendations
 
@@ -55,7 +54,8 @@ Overall trajectory looks healthy. Search visibility +1.8% DoD (516 impressions),
 - **[high]** 43 impressions, 0 clicks at position 19.3. Rewrite the page title and meta description to be more clickable.
 - **[high]** 20 impressions, 0 clicks at position 11.4. Rewrite the page title and meta description to be more clickable.
 - **[high]** Page is at position 11.4 with 20 impressions. Add 2-3 internal links from related articles to push it to page 1.
-- **[info]** GSC sitemap API still reports 0 indexed of 148 submitted. That counter is often empty — trust URL Inspection coverage on the dashboard instead.
+- **[info]** GSC sitemap API still reports 0 indexed of 156 submitted. That counter is often empty — trust URL Inspection coverage on the dashboard instead.
+- **[info]** No GA4 sessions recorded in the last 7 days. Tag is live; this is normal until Google indexes the site and visitors arrive.
 
 ## Top queries (GSC, 7d)
 
@@ -95,16 +95,4 @@ Overall trajectory looks healthy. Search visibility +1.8% DoD (516 impressions),
 | /articles/chinese-military-warns-ai-could-slash-us-nuclear-response-time-to-90-seconds-a41e0890 | 0 | 1 | 0.0% | 67.0 |
 | /articles/cohere-ceo-accuses-ai-leaders-of-collusion-over-industry-standards-93ac9875 | 0 | 1 | 0.0% | 65.0 |
 | /articles/cryptography-expert-builds-ai-tool-to-automate-cipher-analysis-8a0e1f84 | 0 | 2 | 0.0% | 69.5 |
-| /articles/darpas-heavy-lift-drone-challenge-showcases-unconventional-aircraft-designs-bcdd9c76 | 0 | 5 | 0.0% | 40.4 |
-
-## Top pages (GA4, 7d)
-
-| Page | Views | Users |
-|---|---:|---:|
-| /articles/uk-police-record-16x-surge-in-ai-generated-crime-cases-since-2023-f06a10b4 | 1 | 1 |
-
-## Traffic sources (GA4, 7d)
-
-| Channel | Source | Sessions | Users |
-|---|---|---:|---:|
-| Organic Search | bing | 1 | 1 |
+| /articles/darpas-heavy-lift-drone-challenge-showcases-unconventional-aircraft-designs-bcdd9c76 | 0 | 4 | 0.0% | 30.5 |
