@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "title": "The briefing for Thursday, December 17, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "FDA-Style AI Licensing Bill Proposed by House Democrats",
+          "tease": "Rep. Greg Landsman introduced the FAIR Act, which would create an independent federal commission to license general-purpose AI models with enforcement powers.",
+          "why": "Rep. Greg Landsman introduced the FAIR Act, which would create an independent federal commission to license general-purpose AI models with enforcement powers.",
+          "body": "The Federal AI Regulator (FAIR) Act, unveiled December 16, proposes an independent commission modeled after the FDA to oversee AI development. The five-commissioner body would have authority to issue and revoke licenses for general-purpose AI models, levy civil penalties up to $10 million, and refer criminal violations to prosecutors, according to CNBC. Developers would be required to register models under the draft legislation.",
+          "action": "Review your AI model deployment and licensing requirements if you operate general-purpose models, as federal licensing frameworks could significantly impact development timelines and compliance costs. Track this legislation's progress and consider consulting legal counsel about potential registration and documentation needs for your AI infrastructure.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
+          "sourceName": "CNBC",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:52:29.381Z"
+    },
+    {
       "date": "2026-12-16",
       "title": "The briefing for Wednesday, December 16, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
