@@ -26,9 +26,20 @@
           "sourceUrl": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
           "sourceName": "The Wall Street Journal",
           "category": "ethics"
+        },
+        {
+          "title": "Healthcare AI Will Shift From Documentation to Clinical Intelligence by 2027",
+          "tease": "Hospitals and payers are both deploying AI tools to process claims faster, creating pressure to move beyond surface-level clinical documentation.",
+          "why": "Hospitals and payers are both deploying AI tools to process claims faster, creating pressure to move beyond surface-level clinical documentation.",
+          "body": "Clinical AI has matured from research experiments to production systems in hospitals, with ambient note-taking and autonomous coding now common. But Becker's Hospital Review reports that an arms race is emerging as payers use AI to audit claims while hospitals use it to defend them, with Medicaid coverage uncertainties adding pressure. The real gap, according to the analysis, isn't in note-taking--it's that hospitals must learn to extract and act on the 30,000 data points buried in charts that never make it to claims.",
+          "action": "If you're building clinical AI tools, consider focusing on the data extraction and clinical reasoning layer rather than documentation alone. Buyers should evaluate whether your vendor's platform can defend clinical decisions against payer scrutiny with evidence from raw chart data.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.beckershospitalreview.com/strategy/three-ways-clinical-ai-will-matter-in-2027/",
+          "sourceName": "Becker's Hospital Review",
+          "category": "industry"
         }
       ],
-      "updatedAt": "2026-12-17T14:54:08.462Z"
+      "updatedAt": "2026-12-17T20:19:35.207Z"
     },
     {
       "date": "2026-12-16",
