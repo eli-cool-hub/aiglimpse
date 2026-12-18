@@ -15,9 +15,20 @@
           "sourceUrl": "http://arxiv.org/abs/2612.28478v1",
           "sourceName": "arXiv",
           "category": "research"
+        },
+        {
+          "title": "Nvidia Requires Cloud Providers to Vet GPU Customers for Export Compliance",
+          "tease": "Nvidia is mandating that GPU rental operators police their downstream customers and report suspected export control violations.",
+          "why": "Nvidia is mandating that GPU rental operators police their downstream customers and report suspected export control violations.",
+          "body": "Nvidia has issued new compliance requirements asking neocloud operators,companies that rent out GPU capacity,to vet the end-users accessing their computing power and report known or suspected violations of U.S. export controls directly to the chipmaker, according to CNBC. The GPU maker also requires these operators to maintain vetting records and provide them upon request. The move follows November's tightening of U.S. export restrictions on advanced AI chips.",
+          "action": "If you're building on rented GPU infrastructure, understand your provider's new compliance obligations and documentation requirements. If you're evaluating cloud GPU providers, ask directly about their vetting procedures and how they handle Nvidia's compliance reporting.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+          "sourceName": "CNBC",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-18T04:12:35.138Z"
+      "updatedAt": "2026-12-18T14:44:08.388Z"
     },
     {
       "date": "2026-12-17",
