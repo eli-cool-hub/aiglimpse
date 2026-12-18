@@ -26,9 +26,20 @@
           "sourceUrl": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
           "sourceName": "CNBC",
           "category": "ethics"
+        },
+        {
+          "title": "UK Records 1,371 Personal-Data Breaches in Q3, Highest on Record",
+          "tease": "Britain experienced over 100 cyber-attacks weekly in the third quarter, according to the Information Commissioner's Office.",
+          "why": "Britain experienced over 100 cyber-attacks weekly in the third quarter, according to the Information Commissioner's Office.",
+          "body": "The UK's Information Commissioner's Office logged 1,371 personal-data cyber incidents between July and September 2026, marking the highest quarterly total since tracking began in 2019, per AI Weekly reporting via The Guardian. Organizations have already reported 3,270 similar incidents in the first nine months of the year, nearly matching the entire 2025 total, with the regulator predicting the final quarter will be worse.",
+          "action": "If you're building or deploying AI tools that handle personal data, audit your security infrastructure against the latest ICO compliance requirements. Review the enterprise-ai-security-best-practices guide to ensure your systems include proper encryption, access controls, and incident response protocols.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+          "sourceName": "theguardian.com",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-18T14:44:08.388Z"
+      "updatedAt": "2026-12-18T20:20:32.133Z"
     },
     {
       "date": "2026-12-17",
