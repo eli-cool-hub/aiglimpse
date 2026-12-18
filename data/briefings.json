@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "title": "The briefing for Friday, December 18, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Merging Expert Models First Cuts Multi-Teacher Training Time by 8x",
+          "tease": "Initializing a student model from merged teacher weights reduces distillation steps from full training to just 25 iterations on small language models.",
+          "why": "Initializing a student model from merged teacher weights reduces distillation steps from full training to just 25 iterations on small language models.",
+          "body": "Researchers at arXiv found that starting multi-teacher on-policy distillation (MOPD) from a strong merged initialization dramatically accelerates convergence while recovering expert performance more completely than existing methods. Their Merge-Guided MOPD approach uses domain-specific proxy teachers and selective down-weighting to prevent the student from unlearning strengths when it matches or exceeds its teachers. On SmolLM3-3B and Qwen3-4B, the method achieved 8x and 4x speedups versus fully trained baselines while reaching 102% and 99% expert performance recovery.",
+          "action": "If you're building multi-expert systems or fine-tuning smaller models on limited compute, test whether initializing from merged weights first reduces your training cycles. Consider this approach when combining domain-specific models to reach production faster without sacrificing performance.",
+          "guide": "open-source-llms-comparison-2026",
+          "sourceUrl": "http://arxiv.org/abs/2612.28478v1",
+          "sourceName": "arXiv",
+          "category": "research"
+        }
+      ],
+      "updatedAt": "2026-12-18T04:12:35.138Z"
+    },
+    {
       "date": "2026-12-17",
       "title": "The briefing for Thursday, December 17, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
