@@ -26,9 +26,20 @@
           "sourceUrl": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
           "sourceName": "gizmodo.com",
           "category": "ethics"
+        },
+        {
+          "title": "FAA Whistleblower: SMART AI Tool Creates Flight Safety Risk",
+          "tease": "A 20-year air traffic control veteran told Congress the FAA's new AI routing system poses substantial danger to aviation safety.",
+          "why": "A 20-year air traffic control veteran told Congress the FAA's new AI routing system poses substantial danger to aviation safety.",
+          "body": "Michael Rejent, an experienced air traffic controller, filed a disclosure with Congress on December 18 through the Government Accountability Project alleging that SMART (Strategic Management of Airspace, Routes and Trajectories) endangers the flying public, according to CBS News. The AI tool went nationwide in November after what the complaint characterizes as an inadequate testing period. Rejent's concerns center on safety risks introduced by the system's nationwide deployment.",
+          "action": "Review your AI deployment processes against aviation and safety-critical industry standards, even if your tools operate outside regulated sectors. Consider whether rapid nationwide rollouts of AI systems warrant extended validation periods and independent safety audits before full implementation.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/",
+          "sourceName": "cbsnews.com",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-19T13:52:58.670Z"
+      "updatedAt": "2026-12-19T19:33:00.211Z"
     },
     {
       "date": "2026-12-18",
