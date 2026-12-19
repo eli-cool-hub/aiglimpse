@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-19",
+      "title": "The briefing for Saturday, December 19, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "HKUST Lab Open-Sources Recurva Framework for Testing Self-Improving AI",
+          "tease": "Recurva, a new auditing infrastructure, separates what AI optimizers can observe from what they're scored on, raising vulnerability detection rates by 14 percentage points on some benchmarks.",
+          "why": "Recurva, a new auditing infrastructure, separates what AI optimizers can observe from what they're scored on, raising vulnerability detection rates by 14 percentage points on some benchmarks.",
+          "body": "Hong Kong University of Science and Technology's LARK lab released Recurva, an infrastructure designed to clarify recursive self-improvement in AI systems by enforcing strict separation between observable and scoring mechanisms. When instantiated with the Harness 2 algorithm on CyberGym, a cybersecurity benchmark, the approach improved vulnerability reproduction rates from 28.47% to 42.87%. However, the same setup showed no significant gains on the Harvey LAB legal-agent benchmark, according to AI Weekly.",
+          "action": "If you're building safety-critical AI systems or evaluating self-improving agents, review Recurva's open-source code to understand audit mechanisms for recursive improvement. Consider how separating observability from scoring metrics might apply to your own AI evaluation pipelines.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://huggingface.co/papers/2612.29132",
+          "sourceName": "huggingface.co",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-19T04:06:46.145Z"
+    },
+    {
       "date": "2026-12-18",
       "title": "The briefing for Friday, December 18, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
