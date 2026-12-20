@@ -15,9 +15,20 @@
           "sourceUrl": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/",
           "sourceName": "fortune.com",
           "category": "ethics"
+        },
+        {
+          "title": "India's Data Centers Face Major Water Stress This Decade",
+          "tease": "60-80% of Indian data centers could experience high water stress by 2030, according to S&P Global.",
+          "why": "60-80% of Indian data centers could experience high water stress by 2030, according to S&P Global.",
+          "body": "S&P Global warns that most of India's data centers are concentrated in water-scarce regions like Chennai, Bengaluru, and Hyderabad, where summer temperatures exceed 48 degrees Celsius. The sector consumed roughly 150 billion liters of water in 2025, with cooling demands expected to rise significantly as temperatures climb. India holds only 4% of the world's freshwater despite having 18% of its population, creating a critical sustainability challenge for the AI infrastructure boom.",
+          "action": "If you're building or deploying AI infrastructure in India, evaluate alternative cooling technologies like liquid cooling or air-cooled systems now. Consider geographic diversification of compute workloads to regions with better water availability, or factor water offset strategies into your operational planning.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf",
+          "sourceName": "Financial Times",
+          "category": "industry"
         }
       ],
-      "updatedAt": "2026-12-20T03:53:05.445Z"
+      "updatedAt": "2026-12-20T09:56:38.610Z"
     },
     {
       "date": "2026-12-19",
