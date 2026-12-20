@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "title": "The briefing for Sunday, December 20, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "45% of Americans Now Expect AI to Hurt Society Within 20 Years",
+          "tease": "Public skepticism about AI's societal impact has grown significantly, with concerns about personal harm and environmental damage rising sharply.",
+          "why": "Public skepticism about AI's societal impact has grown significantly, with concerns about personal harm and environmental damage rising sharply.",
+          "body": "A Pew Research Center survey of 5,273 adults found 45% expect negative AI impacts over the next 20 years, up from 40% in February 2026. Personal concern also increased, with 36% now worried AI will hurt them individually versus 31% earlier in the year. Environmental worries showed the steepest increase, nearly doubling since 2024, according to AI Weekly.",
+          "action": "Tool builders should review how their products address transparency, environmental efficiency, and user control to build trust with skeptical buyers. Procurement teams evaluating AI solutions should prioritize vendors demonstrating safety practices and sustainability measures as these concerns influence purchasing decisions.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/",
+          "sourceName": "fortune.com",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-20T03:53:05.445Z"
+    },
+    {
       "date": "2026-12-19",
       "title": "The briefing for Saturday, December 19, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
