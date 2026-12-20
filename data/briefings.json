@@ -26,9 +26,20 @@
           "sourceUrl": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf",
           "sourceName": "Financial Times",
           "category": "industry"
+        },
+        {
+          "title": "Majority of Americans Expect AI Crisis Within Year, Poll Finds",
+          "tease": "A Washington Post-Ipsos poll shows most Americans fear a major AI-caused crisis in the U.S. within 12 months.",
+          "why": "A Washington Post-Ipsos poll shows most Americans fear a major AI-caused crisis in the U.S. within 12 months.",
+          "body": "According to the poll published Saturday, a majority of Americans expect artificial intelligence to trigger a major crisis domestically within the next year, with similar numbers saying federal regulation is insufficient. Concerns were highest among liberals, low-income people, and women, per reporting from the Washington Post's Miriam Waldvogel and Scott Clement.",
+          "action": "Tool builders should audit their AI systems for safety mechanisms and document risk mitigation strategies to address user concerns about reliability. Buyers evaluating AI platforms should prioritize vendors with transparent governance policies and third-party security certifications.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/",
+          "sourceName": "The Washington Post",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-20T09:56:38.610Z"
+      "updatedAt": "2026-12-20T16:55:50.017Z"
     },
     {
       "date": "2026-12-19",
