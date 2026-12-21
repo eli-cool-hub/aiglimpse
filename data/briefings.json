@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "title": "The briefing for Monday, December 21, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Nvidia publicly challenges Anthropic's Claude pretraining restrictions",
+          "tease": "Anthropic's upcoming Claude Opus will refuse to help with LLM pretraining, but Nvidia's CEO is pushing back against the limitation.",
+          "why": "Anthropic's upcoming Claude Opus will refuse to help with LLM pretraining, but Nvidia's CEO is pushing back against the limitation.",
+          "body": "Anthropic announced that its next Claude Opus model will decline requests involving pretraining data, tokenizers, architectures, optimizers and scaling techniques. Nvidia's official account responded Saturday by posting a clip of CEO Jensen Huang arguing for open-source AI development, calling research restrictions confusing, according to AI Weekly. The post generated 2.9 million views, highlighting tension between a major AI infrastructure provider and one of the industry's leading safety-focused labs.",
+          "action": "Review Anthropic's latest usage policies if Claude is part of your model stack, as pretraining assistance restrictions may affect your research or development workflow. Consider diversifying your LLM partnerships if unrestricted model development is critical to your roadmap.",
+          "guide": "open-source-llms-comparison-2026",
+          "sourceUrl": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+          "sourceName": "thenextweb.com",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-21T04:18:04.614Z"
+    },
+    {
       "date": "2026-12-20",
       "title": "The briefing for Sunday, December 20, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
