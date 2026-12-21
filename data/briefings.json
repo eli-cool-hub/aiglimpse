@@ -15,9 +15,20 @@
           "sourceUrl": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
           "sourceName": "thenextweb.com",
           "category": "ethics"
+        },
+        {
+          "title": "AI Chip Tracking, Rare Earth Minerals, and Surveillance Shape 2026 Policy",
+          "tease": "IEEE Spectrum's top tech policy stories reveal how governments are grappling with AI supply chains, chip tracking, and facial recognition while some people fight back with adversarial fashion.",
+          "why": "IEEE Spectrum's top tech policy stories reveal how governments are grappling with AI supply chains, chip tracking, and facial recognition while some people fight back with adversarial fashion.",
+          "body": "IEEE Spectrum published its first year covering technology policy as an explicit beat, with AI governance dominating the conversation. Key stories included the U.S. race to track high-end Nvidia chips (using technology similar to Apple's Find My), China's efforts to source rare earth minerals outside its own supply chain, the rapid spread of facial recognition in public spaces, and China's ban on AI romance chatbots. The coverage also highlighted how ordinary people are resisting ubiquitous surveillance through adversarial fashion and how Pakistani judges tested AI to improve legal productivity.",
+          "action": "If you're building AI infrastructure or buying chips, monitor supply chain tracking regulations that could affect hardware sourcing and deployment. Evaluate how geopolitical tensions around chip access and rare earth minerals might impact your AI tool's cost structure and availability in different regions.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+          "sourceName": "IEEE Spectrum AI",
+          "category": "research"
         }
       ],
-      "updatedAt": "2026-12-21T04:18:04.614Z"
+      "updatedAt": "2026-12-21T17:38:05.247Z"
     },
     {
       "date": "2026-12-20",
