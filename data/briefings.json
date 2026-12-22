@@ -26,9 +26,20 @@
           "sourceUrl": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
           "sourceName": "CNBC",
           "category": "ethics"
+        },
+        {
+          "title": "Anthropic Enforces 30-Day Data Retention on Claude Opus 5.6",
+          "tease": "Anthropic's new Claude Opus 5.6 model requires data retention by default, affecting all users whether they access the API directly or through cloud providers.",
+          "why": "Anthropic's new Claude Opus 5.6 model requires data retention by default, affecting all users whether they access the API directly or through cloud providers.",
+          "body": "Anthropic shipped Claude Opus 5.6 on December 21 with a mandatory data retention policy that overrides previous zero-retention settings. Users on accounts without data retention eligibility will receive 400 errors when calling Opus 5.6 until they enable retention, according to AI Weekly. The requirement applies uniformly across direct API access and cloud provider integrations.",
+          "action": "Review your current data retention settings if you use Claude Opus 5.6 and have compliance or privacy requirements around data storage. Plan to either enable retention or confirm your account eligibility before the enforcement fully takes effect.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "sourceName": "claude.com",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-22T11:01:41.633Z"
+      "updatedAt": "2026-12-22T18:50:31.697Z"
     },
     {
       "date": "2026-12-21",
