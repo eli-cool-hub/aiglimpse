@@ -15,9 +15,20 @@
           "sourceUrl": "https://wired.com/story/expired-tired-wired-smartglasses-ethics",
           "sourceName": "WIRED",
           "category": "ethics"
+        },
+        {
+          "title": "ASML Warns MATCH Act Could Limit China Chip Equipment Services",
+          "tease": "The U.S. House unanimously passed the MATCH Act, which ASML says may weaken its ability to service customers in China.",
+          "why": "The U.S. House unanimously passed the MATCH Act, which ASML says may weaken its ability to service customers in China.",
+          "body": "The Dutch lithography equipment maker ASML saw shares drop 3% after the House passed the Multilateral Alignment of Technology Controls on Hardware bill 331-0, sending it to President Trump's desk, according to CNBC. While ASML said the vote doesn't immediately change operations, the company expressed concern the act could 'weaken' its capacity to fulfill service obligations to existing customers. The legislation tightens U.S. export controls on advanced chip-making hardware.",
+          "action": "If you rely on ASML tools or chipmaking equipment for AI model development, monitor how the MATCH Act's final rules affect servicing timelines and availability. Consider diversifying your supply chain or accelerating any pending equipment orders before new restrictions take effect.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "sourceName": "CNBC",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-22T01:58:27.105Z"
+      "updatedAt": "2026-12-22T11:01:41.633Z"
     },
     {
       "date": "2026-12-21",
