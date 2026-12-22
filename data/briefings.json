@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "title": "The briefing for Tuesday, December 22, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Meta, Google Launch Privacy-First Smartglasses After Consumer Backlash",
+          "tease": "Meta and Google are adding privacy protections to smartglasses, including face redaction and voice filtering, after criticism over surveillance concerns.",
+          "why": "Meta and Google are adding privacy protections to smartglasses, including face redaction and voice filtering, after criticism over surveillance concerns.",
+          "body": "Meta released camera-free glasses in October, while Google and Samsung launched Android XR eyewear in December with built-in privacy features like facial redaction, voice filtering, and tamper-evident indicator lights, according to AI Weekly citing Wired. These moves reflect a strategic shift following public backlash against Meta's Ray-Ban cameras over data collection practices. The companies are now positioning privacy safeguards as core product features rather than afterthoughts.",
+          "action": "If you're evaluating smartglasses platforms for enterprise or consumer use, compare privacy certifications and data handling policies across vendors. Review whether privacy features like on-device processing and redaction are hardware-enforced or software-based, as this affects trustworthiness for sensitive environments.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://wired.com/story/expired-tired-wired-smartglasses-ethics",
+          "sourceName": "WIRED",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-22T01:58:27.105Z"
+    },
+    {
       "date": "2026-12-21",
       "title": "The briefing for Monday, December 21, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
