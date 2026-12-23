@@ -15,9 +15,20 @@
           "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
           "sourceName": "The Verge",
           "category": "tools"
+        },
+        {
+          "title": "Multi-Agent RL Learns Physical Cooperation Without Interaction Data",
+          "tease": "Researchers achieved 82% success on contact-rich two-agent tasks using a shared latent action space learned from single-human motion data.",
+          "why": "Researchers achieved 82% success on contact-rich two-agent tasks using a shared latent action space learned from single-human motion data.",
+          "body": "A team from arXiv published research on decentralized multi-agent reinforcement learning for physical interaction between embodied agents. The approach uses a shared latent action space derived from single-human motion capture to enable two virtual agents to coordinate contact-rich tasks like physical assistance. By bootstrapping online RL with synthetic interaction demonstrations generated through centralized trajectory optimization, the method dramatically improved task success rates across varying body shapes and poses.",
+          "action": "If you're building multi-agent embodied AI systems or robotic applications requiring close physical coordination, evaluate whether a shared latent action space approach could reduce your need for paired interaction data collection. Consider this technique for contact-rich manipulation, physical human-robot interaction, or collaborative embodied tasks where decentralized control is essential.",
+          "guide": "ai-coding-agents-developer-guide-2026",
+          "sourceUrl": "http://arxiv.org/abs/2612.37736v1",
+          "sourceName": "arXiv",
+          "category": "research"
         }
       ],
-      "updatedAt": "2026-12-23T00:11:29.058Z"
+      "updatedAt": "2026-12-23T11:12:57.556Z"
     },
     {
       "date": "2026-12-22",
