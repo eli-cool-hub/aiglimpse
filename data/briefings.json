@@ -37,9 +37,20 @@
           "sourceUrl": "http://arxiv.org/abs/2612.37735v1",
           "sourceName": "arXiv",
           "category": "research"
+        },
+        {
+          "title": "Altman Calls for Federal Agency to Regulate Advanced AI Systems",
+          "tease": "OpenAI's Sam Altman is pushing the US government to create a new federal agency that would cap how advanced AI systems can become.",
+          "why": "OpenAI's Sam Altman is pushing the US government to create a new federal agency that would cap how advanced AI systems can become.",
+          "body": "In a post on X, Altman argued that AI models have reached a qualitative shift where they're now smarter than humans in important ways, requiring federal government attention. He proposed a new agency with jurisdiction over only the most advanced AI systems from a handful of companies - specifically those 'reasonably capable of causing catastrophic harm,' according to AI Weekly. The proposal signals growing concern among leading AI builders about the need for oversight as capabilities advance.",
+          "action": "Review your AI tool stack's compliance readiness, as federal regulation of advanced systems could eventually affect API access and model availability. Monitor announcements from major AI providers about policy changes, as new regulations may reshape pricing, feature availability, or deployment options for enterprise and builder customers.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "sourceName": "TechCrunch",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-23T18:44:02.633Z"
+      "updatedAt": "2026-12-23T23:58:21.645Z"
     },
     {
       "date": "2026-12-22",
