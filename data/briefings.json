@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-23",
+      "title": "The briefing for Wednesday, December 23, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Grammarly settles $3M lawsuit over unauthorized use of experts' names",
+          "tease": "Grammarly's parent company agreed to pay $3 million to $3.5 million after using journalists' and experts' names without permission in its AI 'Expert Review' feature.",
+          "why": "Grammarly's parent company agreed to pay $3 million to $3.5 million after using journalists' and experts' names without permission in its AI 'Expert Review' feature.",
+          "body": "Superhuman, Grammarly's parent company, reached a settlement in a class-action lawsuit filed by journalist Julia Angwin alleging the company violated privacy and publicity rights by using real experts' names and likenesses in its Expert Review AI feature without consent, according to The Verge. The feature has been disabled since March following reporting on the unauthorized use. CEO Shishir Mehrotra acknowledged the settlement, indicating the company will pay between $3 million and $3.5 million.",
+          "action": "Review your AI tool's terms of service and data usage policies to ensure you have proper consent before using any third-party names, likenesses, or content. If building AI features that reference real people or experts, implement strict authorization workflows to avoid similar legal exposure.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "sourceName": "The Verge",
+          "category": "tools"
+        }
+      ],
+      "updatedAt": "2026-12-23T00:11:29.058Z"
+    },
+    {
       "date": "2026-12-22",
       "title": "The briefing for Tuesday, December 22, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
