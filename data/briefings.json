@@ -26,9 +26,20 @@
           "sourceUrl": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
           "sourceName": "theguardian.com",
           "category": "ethics"
+        },
+        {
+          "title": "Trump to Sign Chip Export Controls Bill Despite Trade War Warnings",
+          "tease": "The Export Controls Modernization Act, unanimously passed by Congress, will be signed into law despite Trump's earlier concerns about triggering a large-scale trade war.",
+          "why": "The Export Controls Modernization Act, unanimously passed by Congress, will be signed into law despite Trump's earlier concerns about triggering a large-scale trade war.",
+          "body": "President Trump confirmed to NBC News on December 24 that he will sign the Export Controls Modernization Act, a chip-export bill that Congress passed unanimously this week. Trump had previously told the Wall Street Journal the measure would likely cause significant problems and a large-scale trade war, but he reversed course saying he won't veto it. According to AI Weekly, Trump also stated that U.S.-China relations are strong and that the country is doing well with Beijing.",
+          "action": "Review how new chip export restrictions may affect your AI infrastructure decisions, particularly if you rely on advanced semiconductors or plan to scale models internationally. Consider diversifying your compute providers and evaluating alternatives like edge computing or international data center partnerships now, before restrictions tighten.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+          "sourceName": "NBC News",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-24T15:28:14.282Z"
+      "updatedAt": "2026-12-24T21:03:46.644Z"
     },
     {
       "date": "2026-12-23",
