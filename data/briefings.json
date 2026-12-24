@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "title": "The briefing for Thursday, December 24, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "US-China Trade Truce Extended to July 2027, Securing AI Chip Supply",
+          "tease": "The US and China extended their Busan trade pact by six months, keeping tariffs capped on Chinese imports including rare earths critical to AI chip manufacturing.",
+          "why": "The US and China extended their Busan trade pact by six months, keeping tariffs capped on Chinese imports including rare earths critical to AI chip manufacturing.",
+          "body": "Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced Wednesday that the trade truce will now expire July 10, 2027 instead of January 10. The extension maintains the tariff caps on Chinese imports and ensures continued access to rare earths and critical minerals essential for semiconductor production, according to AI Weekly citing Reuters.",
+          "action": "Review your AI infrastructure supply chain to understand tariff exposure. If you rely on chips, GPUs, or components sourced from China-linked suppliers, model scenarios for potential tariffs post-July 2027 and explore domestic or allied sourcing alternatives now.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+          "sourceName": "Reuters",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-24T05:48:59.816Z"
+    },
+    {
       "date": "2026-12-23",
       "title": "The briefing for Wednesday, December 23, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
