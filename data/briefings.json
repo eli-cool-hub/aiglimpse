@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-25",
+      "title": "The briefing for Friday, December 25, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Pentagon Shifts to 'Cyber Effects as a Service' Model",
+          "tease": "The Department of Defense published its 2026 Cyber Strategy, introducing a new procurement approach that outsources cyber capabilities to industry partners.",
+          "why": "The Department of Defense published its 2026 Cyber Strategy, introducing a new procurement approach that outsources cyber capabilities to industry partners.",
+          "body": "Secretary of Defense Pete Hegseth signed the Pentagon's 2026 Cyber Strategy memorandum on November 20, with the document published December 24, according to DefenseScoop. The strategy's core innovation is Cyber Effects as a Service, a procurement model where commercial vendors deliver mission-ready cyber outcomes and services while DOD maintains strategic direction and oversight. This represents a significant shift in how the military acquires and operates cyber defense capabilities.",
+          "action": "AI tool builders should explore how government agencies are structuring outsourced AI and cyber services contracts. Buyers evaluating vendor platforms should understand that federal procurement models are increasingly favoring managed service approaches rather than traditional software licensing.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+          "sourceName": "defensescoop.com",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-25T04:53:07.215Z"
+    },
+    {
       "date": "2026-12-24",
       "title": "The briefing for Thursday, December 24, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
