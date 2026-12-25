@@ -26,9 +26,20 @@
           "sourceUrl": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
           "sourceName": "The Information",
           "category": "ethics"
+        },
+        {
+          "title": "RUA-R1: Vision-Language Robot Agent Trained Across 7 Simulators Hits 80% Success",
+          "tease": "Researchers trained a generalist robot agent on 13,890 scenarios across multiple simulators and physics engines, achieving 80% average success and zero-shot transfer to physical robots.",
+          "why": "Researchers trained a generalist robot agent on 13,890 scenarios across multiple simulators and physics engines, achieving 80% average success and zero-shot transfer to physical robots.",
+          "body": "RUA-R1, built on Qwen 3.8-27B, was trained via online reinforcement learning across seven different simulators, five physics engines, and ten robot embodiments without requiring human demonstrations. The system uses geometric perception, action chunking, and asynchronous optimization to handle the complexity of training across heterogeneous environments. According to arXiv preprint authors including researchers from multiple institutions, the agent reaches 89% success on LIBERO benchmarks and matches GPT-6 Astra performance on physical robots with 3.1x faster execution.",
+          "action": "If you're building robot manipulation systems, evaluate whether multi-simulator training improves your sample efficiency and transfer capabilities versus single-environment approaches. Consider the infrastructure requirements for asynchronous training across diverse physics engines when architecting your RL pipeline.",
+          "guide": "ai-coding-agents-developer-guide-2026",
+          "sourceUrl": "http://arxiv.org/abs/2612.41437v1",
+          "sourceName": "arXiv",
+          "category": "research"
         }
       ],
-      "updatedAt": "2026-12-25T15:29:51.957Z"
+      "updatedAt": "2026-12-25T21:08:04.974Z"
     },
     {
       "date": "2026-12-24",
