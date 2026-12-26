@@ -15,9 +15,20 @@
           "sourceUrl": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
           "sourceName": "thenextweb.com",
           "category": "ethics"
+        },
+        {
+          "title": "China's NDA to Accelerate AI Training Data Rules",
+          "tease": "China's National Data Administration announced plans to speed up policies that allow AI models to train on legally obtained data.",
+          "why": "China's National Data Administration announced plans to speed up policies that allow AI models to train on legally obtained data.",
+          "body": "At its annual work conference on December 25, China's National Data Administration said it would expedite development of rules supporting the use of lawful data for AI model training and deployment, according to Bloomberg. Liu Liehong, head of the NDA, delivered the work report alongside Zheng Shanjie, chairman of the National Development and Reform Commission. The move signals China's intent to clarify data governance for AI developers operating within the country.",
+          "action": "If you're building AI tools for the Chinese market or considering expansion there, monitor these regulatory developments closely as they will shape data sourcing requirements. Review your current data licensing practices now to ensure compliance with emerging standards that may affect training pipelines.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "sourceName": "Bloomberg",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-26T04:50:46.056Z"
+      "updatedAt": "2026-12-26T14:43:02.955Z"
     },
     {
       "date": "2026-12-25",
