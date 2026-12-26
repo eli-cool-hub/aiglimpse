@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "title": "The briefing for Saturday, December 26, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "BBVA bans customers from sharing passwords with AI agents",
+          "tease": "Spain's BBVA is rewriting its banking contracts to prohibit customers from sharing passwords with AI tools, effective February 2027.",
+          "why": "Spain's BBVA is rewriting its banking contracts to prohibit customers from sharing passwords with AI tools, effective February 2027.",
+          "body": "Spain's BBVA is adding a new clause to its retail banking contracts that classifies passwords as 'personal and non-transferable,' covering AI agents and bots alongside other people. Under the new terms taking effect February 24, 2027, customers who share credentials with outside AI tools assume all liability for what those agents do with their access. According to AI Weekly, BBVA will not be responsible for unauthorized actions taken by third-party agents using shared credentials.",
+          "action": "If you're building AI agents that require customer authentication, plan for password-free authentication methods like OAuth or API tokens instead. Banks and fintech companies should review their terms of service now to establish clear policies on credential sharing before similar restrictions become industry standard.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+          "sourceName": "thenextweb.com",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-26T04:50:46.056Z"
+    },
+    {
       "date": "2026-12-25",
       "title": "The briefing for Friday, December 25, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
