@@ -26,9 +26,20 @@
           "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
           "sourceName": "Bloomberg",
           "category": "ethics"
+        },
+        {
+          "title": "Safety Concerns Fuel 'Pace-Quitting' at OpenAI, Anthropic, DeepMind",
+          "tease": "At least 16 safety researchers have departed major AI labs since February, citing concerns that capability development is outpacing safety work.",
+          "why": "At least 16 safety researchers have departed major AI labs since February, citing concerns that capability development is outpacing safety work.",
+          "body": "According to AI Weekly's year-end analysis, a pattern of departures from OpenAI, Anthropic, and Google DeepMind reveals internal friction over development speed versus safety protocols. Researchers including Anthropic's Shaya Zarkesh have resigned after losing confidence that their organizations could responsibly manage the pace of capability shipping. The trend, termed 'pace-quitting,' signals potential governance gaps at leading AI companies.",
+          "action": "When evaluating AI tools and APIs, prioritize vendors with published safety frameworks and transparent model evaluation practices. Ask providers about their internal safety review processes and timelines before committing to production deployments.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+          "sourceName": "TechCrunch",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-26T14:43:02.955Z"
+      "updatedAt": "2026-12-26T19:57:04.353Z"
     },
     {
       "date": "2026-12-25",
