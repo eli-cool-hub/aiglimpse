@@ -37,9 +37,20 @@
           "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
           "sourceName": "TechCrunch",
           "category": "ethics"
+        },
+        {
+          "title": "Ransomware hits record high as AI accelerates cyberattacks",
+          "tease": "November saw 1,123 ransomware incidents, the highest monthly total on record and 54% above last year.",
+          "why": "November saw 1,123 ransomware incidents, the highest monthly total on record and 54% above last year.",
+          "body": "Organizations faced an average of 2,332 weekly cyberattacks in November, up 16% year-over-year, according to Check Point Software's latest Cyber Threat update reported by CNBC. Ransomware incidents reached 1,123 that month alone, marking the highest monthly figure ever recorded. The surge reflects how AI is being weaponized to accelerate attack sophistication, though traditional vectors like phishing and stolen credentials remain persistent threats.",
+          "action": "If you're building or deploying AI tools, integrate security-first architecture from the start and ensure robust authentication mechanisms. Evaluate any third-party AI services or integrations for their security posture and incident response capabilities before adoption.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "sourceName": "CNBC",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-26T19:57:04.353Z"
+      "updatedAt": "2026-12-26T23:28:41.106Z"
     },
     {
       "date": "2026-12-25",
