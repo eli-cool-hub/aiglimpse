@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-27",
+      "title": "The briefing for Sunday, December 27, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Outgoing Officials Fast-Track AI Data Center Permits Before Successors Take Office",
+          "tease": "Lame-duck governors in Texas, Georgia, Ohio and Alabama rushed through data-center approvals and tax breaks in the weeks after November's election, even as voters rejected such projects in 40 of 41 local referenda.",
+          "why": "Lame-duck governors in Texas, Georgia, Ohio and Alabama rushed through data-center approvals and tax breaks in the weeks after November's election, even as voters rejected such projects in 40 of 41 local referenda.",
+          "body": "Outgoing state and county officials signed off on AI data-center permits and tax incentives days before incoming administrations that campaigned on moratoria take office, according to AI Weekly reporting from The Intercept. Texas Gov. Greg Abbott lifted the state's pause on data-center environmental permits less than two weeks after losing reelection. The pattern suggests officials are attempting to lock in infrastructure deals before policy shifts.",
+          "action": "If you're evaluating data-center sites or incentives in these four states, monitor permit databases and tax-break announcements closely over the next 60 days as new administrations take office and may reverse or block recent approvals. Factor regulatory uncertainty into cost projections and timelines for any planned expansions in jurisdictions where political leadership is shifting.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks",
+          "sourceName": "theintercept.com",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-27T04:38:32.162Z"
+    },
+    {
       "date": "2026-12-26",
       "title": "The briefing for Saturday, December 26, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
