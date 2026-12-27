@@ -26,9 +26,20 @@
           "sourceUrl": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
           "sourceName": "thenextweb.com",
           "category": "ethics"
+        },
+        {
+          "title": "Ant Group releases SingVL, a family of open moderation vision-language models",
+          "tease": "Ant Group's AI Safety Lab released SingVL, a content-moderation vision-language model available in three sizes, with the 27B version achieving 89.52 on end-to-end moderation benchmarks.",
+          "why": "Ant Group's AI Safety Lab released SingVL, a content-moderation vision-language model available in three sizes, with the 27B version achieving 89.52 on end-to-end moderation benchmarks.",
+          "body": "Ant Group's AI Safety Lab introduced SingVL, a vision-language model family designed specifically for content moderation in three parameter sizes: 2B (Lite), 9B (Base), and 27B (Large). According to AI Weekly, the largest model scores 89.52 on end-to-end content moderation, with improvements of 17 to 30 points over foundation models across the family. All variants retain at least 99.9% of their base model's general performance.",
+          "action": "If you're building moderation systems, evaluate whether SingVL's open-source availability offers better cost or performance than proprietary alternatives for your use case. Consider the 9B version as a middle ground if the 27B model is too resource-intensive for your infrastructure.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://arxiv.org/abs/2612.33738",
+          "sourceName": "arXiv",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-27T15:06:50.520Z"
+      "updatedAt": "2026-12-27T20:24:55.232Z"
     },
     {
       "date": "2026-12-26",
