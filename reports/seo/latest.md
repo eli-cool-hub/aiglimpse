@@ -1,63 +1,59 @@
 # AI Glimpse SEO + Traffic Report
-_Generated 2026-12-27T11:56:54.358Z_
+_Generated 2026-12-28T14:41:11.870Z_
 
 Dashboard: https://aiglimpse.ai/dashboard.html (Basic Auth required)
 
-## Morning briefing — Watch
+## Morning briefing — Good
 
-Growth continues but a few items need attention. Search visibility -4.5% DoD (63 impressions), traffic +0.0% DoD (1 sessions). Organic search is still minimal while Google indexes new URLs. 1 issue(s) flagged below.
+Overall trajectory looks healthy. Search visibility -1.6% DoD (62 impressions), traffic +0.0% DoD (1 sessions). Organic search is still minimal while Google indexes new URLs. 2 item(s) on the watch list.
 
 ### Wins
 
-- Week-over-week momentum: impressions -71.1%, sessions +100.0%.
+- Average search position improved to 20.4 (was 21.3).
+- Week-over-week momentum: impressions -1.6%, sessions +100.0%.
 - 31 evergreen guides live — good hub depth.
-- 53 URL(s) confirmed indexed in Search Console (46% of 116).
-- GSC sitemap counter (240) is above live (40) — stale GSC tally; live sitemap is authoritative.
+- 53 URL(s) confirmed indexed in Search Console (44% of 121).
+- GSC sitemap counter (250) is above live (40) — stale GSC tally; live sitemap is authoritative.
 - 721 articles syndicated (Dev.to 721, Medium 0).
 
 ### Watch list
 
-- GSC impressions down -71.1% vs 7 days ago.
-- Latest briefing (2026-12-27) has only 1 item(s).
+- Latest briefing (2026-12-28) has only 1 item(s).
 - 21 URLs still "unknown" to Google (53 indexed).
-
-### Issues
-
-- Search visibility declining: impressions -71.1% WoW with 0 organic sessions — throttle news, push evergreen hubs + distribution.
 
 ### Suggested actions
 
-- [CTR: Starlette/FastAPI meta auto-tuned daily (63 impressions, 0 clicks)](/articles/critical-flaw-in-popular-python-framework-exposes-ai-agents-globally-dba2f662)
+- [CTR: Starlette/FastAPI meta auto-tuned daily (62 impressions, 0 clicks)](/articles/critical-flaw-in-popular-python-framework-exposes-ai-agents-globally-dba2f662)
 - [Indexing runs daily at 08:15 UTC](https://github.com/eli-cool-hub/aiglimpse/actions/workflows/indexing.yml)
 
 ### Operations snapshot
 
 - Articles on site: **1270** (0 in last 24h)
 - Organic sessions (7d): **0**
-- Indexing: **53** indexed (133%), **42** waiting, **21** unknown
+- Indexing: **53** indexed (133%), **47** waiting, **21** unknown
 
 ## At a glance (last 7 days)
 
 | | GSC | GA4 |
 |---|---:|---:|
 | Clicks | 0 | - |
-| Impressions | 63 | - |
-| Avg position | 21.3 | - |
+| Impressions | 62 | - |
+| Avg position | 20.4 | - |
 | Sessions | - | 1 |
 | Users | - | 1 |
 | Pageviews | - | 1 |
 
 ## Sitemap
 
-- GSC submitted tally: **240**
+- GSC submitted tally: **250**
 - GSC sitemap "indexed" counter: **0** (often stays 0)
-- URL Inspection: **53** indexed, **42** waiting, **21** unknown (116 live URLs)
+- URL Inspection: **53** indexed, **47** waiting, **21** unknown (121 live URLs)
 - Errors: 0
-- Last downloaded: 2026-12-26T14:51:50.224Z
+- Last downloaded: 2026-12-27T15:16:22.753Z
 
 ## Recommendations
 
-- **[info]** GSC sitemap API still reports 0 indexed of 240 submitted. That counter is often empty — trust URL Inspection coverage on the dashboard instead.
+- **[info]** GSC sitemap API still reports 0 indexed of 250 submitted. That counter is often empty — trust URL Inspection coverage on the dashboard instead.
 
 ## Top queries (GSC, 7d)
 
@@ -71,7 +67,6 @@ Growth continues but a few items need attention. Search visibility -4.5% DoD (63
 | glimpse ai | 0 | 1 | 0.0% | 91.0 |
 | glimpse diffusion ai | 0 | 1 | 0.0% | 2.0 |
 | humanoid generalist robot policy applications | 0 | 2 | 0.0% | 66.5 |
-| pneumatic robot | 0 | 1 | 0.0% | 80.0 |
 
 ## Top landing pages (GSC, 7d)
 
