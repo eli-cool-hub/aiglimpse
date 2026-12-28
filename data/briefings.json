@@ -15,9 +15,20 @@
           "sourceUrl": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
           "sourceName": "NBC News",
           "category": "ethics"
+        },
+        {
+          "title": "Pentagon Removes Chinese DRAM Maker From Military Blacklist",
+          "tease": "The US Department of Defense delisted Changxin Memory Technologies from its Section 1260H military-tied companies list following a court ruling on due process.",
+          "why": "The US Department of Defense delisted Changxin Memory Technologies from its Section 1260H military-tied companies list following a court ruling on due process.",
+          "body": "The Pentagon filed a delisting notice for Changxin Memory Technologies (CXMT), China's leading DRAM manufacturer, with the Federal Register on December 29, according to Reuters. The removal follows an August 2026 Court of Appeals ruling in Hesai Technology Co., Ltd. v. Department of Defense that found the defense department violated due process in its listing procedures. The decision signals potential changes to how the US designates foreign companies as military-connected entities.",
+          "action": "If you source chips or components from Chinese manufacturers, monitor ongoing delisting decisions as supply chain restrictions may evolve. Review your current vendor compliance documentation against updated Pentagon lists to ensure your procurement remains within regulatory guidelines.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+          "sourceName": "Reuters",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2026-12-28T05:00:33.497Z"
+      "updatedAt": "2026-12-28T18:39:12.597Z"
     },
     {
       "date": "2026-12-27",
