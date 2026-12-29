@@ -1,59 +1,53 @@
 # AI Glimpse SEO + Traffic Report
-_Generated 2026-12-28T14:41:11.870Z_
+_Generated 2026-12-29T13:48:43.162Z_
 
 Dashboard: https://aiglimpse.ai/dashboard.html (Basic Auth required)
 
 ## Morning briefing — Good
 
-Overall trajectory looks healthy. Search visibility -1.6% DoD (62 impressions), traffic +0.0% DoD (1 sessions). Organic search is still minimal while Google indexes new URLs. 2 item(s) on the watch list.
+Overall trajectory looks healthy. Search visibility +1.6% DoD (63 impressions), traffic +0.0% DoD (1 sessions). Organic search is still minimal while Google indexes new URLs. 1 item(s) on the watch list.
 
 ### Wins
 
-- Average search position improved to 20.4 (was 21.3).
-- Week-over-week momentum: impressions -1.6%, sessions +100.0%.
+- Week-over-week momentum: impressions +34.0%, sessions +100.0%.
+- 1 search click(s) in the last 7 days.
 - 31 evergreen guides live — good hub depth.
-- 53 URL(s) confirmed indexed in Search Console (44% of 121).
-- GSC sitemap counter (250) is above live (40) — stale GSC tally; live sitemap is authoritative.
+- 54 URL(s) confirmed indexed in Search Console (43% of 125).
+- GSC sitemap counter (258) is above live (40) — stale GSC tally; live sitemap is authoritative.
 - 721 articles syndicated (Dev.to 721, Medium 0).
 
 ### Watch list
 
-- Latest briefing (2026-12-28) has only 1 item(s).
-- 21 URLs still "unknown" to Google (53 indexed).
-
-### Suggested actions
-
-- [CTR: Starlette/FastAPI meta auto-tuned daily (62 impressions, 0 clicks)](/articles/critical-flaw-in-popular-python-framework-exposes-ai-agents-globally-dba2f662)
-- [Indexing runs daily at 08:15 UTC](https://github.com/eli-cool-hub/aiglimpse/actions/workflows/indexing.yml)
+- Latest briefing (2026-12-29) has only 2 item(s).
 
 ### Operations snapshot
 
 - Articles on site: **1270** (0 in last 24h)
 - Organic sessions (7d): **0**
-- Indexing: **53** indexed (133%), **47** waiting, **21** unknown
+- Indexing: **54** indexed (135%), **55** waiting, **16** unknown
 
 ## At a glance (last 7 days)
 
 | | GSC | GA4 |
 |---|---:|---:|
-| Clicks | 0 | - |
-| Impressions | 62 | - |
-| Avg position | 20.4 | - |
+| Clicks | 1 | - |
+| Impressions | 63 | - |
+| Avg position | 20.2 | - |
 | Sessions | - | 1 |
 | Users | - | 1 |
 | Pageviews | - | 1 |
 
 ## Sitemap
 
-- GSC submitted tally: **250**
+- GSC submitted tally: **258**
 - GSC sitemap "indexed" counter: **0** (often stays 0)
-- URL Inspection: **53** indexed, **47** waiting, **21** unknown (121 live URLs)
+- URL Inspection: **54** indexed, **55** waiting, **16** unknown (125 live URLs)
 - Errors: 0
-- Last downloaded: 2026-12-27T15:16:22.753Z
+- Last downloaded: 2026-12-28T18:56:16.281Z
 
 ## Recommendations
 
-- **[info]** GSC sitemap API still reports 0 indexed of 250 submitted. That counter is often empty — trust URL Inspection coverage on the dashboard instead.
+- **[info]** GSC sitemap API still reports 0 indexed of 258 submitted. That counter is often empty — trust URL Inspection coverage on the dashboard instead.
 
 ## Top queries (GSC, 7d)
 
@@ -72,6 +66,7 @@ Overall trajectory looks healthy. Search visibility -1.6% DoD (62 impressions), 
 
 | Page | Clicks | Impressions | CTR | Position |
 |---|---:|---:|---:|---:|
+| /articles/meta-says-muse-ai-can-engage-in-adult-content-within-private-systems-45a4706b | 1 | 11 | 9.1% | 15.5 |
 | / | 0 | 2 | 0.0% | 46.5 |
 | /articles/ai-agents-are-dismantling-the-saas-business-model-785f1f28 | 0 | 3 | 0.0% | 86.0 |
 | /articles/ai-coding-agents-developer-guide-2026 | 0 | 1 | 0.0% | 8.0 |
@@ -86,7 +81,6 @@ Overall trajectory looks healthy. Search visibility -1.6% DoD (62 impressions), 
 | /articles/fastapi-starlette-security-ai-agents-guide | 0 | 3 | 0.0% | 3.0 |
 | /articles/generalists-foundation-model-learns-to-control-diverse-robot-hands-72f71c33 | 0 | 3 | 0.0% | 55.0 |
 | /articles/how-developers-use-codex-to-sustain-complex-projects-over-time-0c40d2dc | 0 | 1 | 0.0% | 7.0 |
-| /articles/local-llms-vs-cloud-api | 0 | 1 | 0.0% | 4.0 |
 
 ## Top pages (GA4, 7d)
 
