@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "title": "The briefing for Thursday, December 31, 2026",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "China Signals Gradual Response to US Chip Export Restrictions",
+          "tease": "China plans measured retaliation to US chip controls taking effect January 2, with early warnings followed by escalating responses if implementation proceeds.",
+          "why": "China plans measured retaliation to US chip controls taking effect January 2, with early warnings followed by escalating responses if implementation proceeds.",
+          "body": "Chinese government advisers told Bloomberg that China will issue early warnings when new US chip export restrictions become law in January, with more substantial responses to follow based on how the Trump administration enforces the rules. Wu Xinbo, director of the Center for American Studies at Fudan University and Foreign Ministry adviser, indicated the staggered approach signals Beijing's preference for negotiation over immediate escalation. The strategy suggests China is preparing contingency measures affecting US tech companies while keeping diplomatic channels open.",
+          "action": "Review your supply chain dependencies on Chinese components and markets. Consider diversifying semiconductor sourcing and monitoring policy updates that could affect your AI infrastructure costs and availability.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-30/china-chip-retaliation-may-turn-on-trump-evening-briefing-americas",
+          "sourceName": "Bloomberg",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2026-12-31T05:16:30.287Z"
+    },
+    {
       "date": "2026-12-30",
       "title": "The briefing for Wednesday, December 30, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
