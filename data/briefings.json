@@ -15,9 +15,20 @@
           "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-30/china-chip-retaliation-may-turn-on-trump-evening-briefing-americas",
           "sourceName": "Bloomberg",
           "category": "ethics"
+        },
+        {
+          "title": "QMimic trains humanoid motion tracking policy in 10 minutes on single GPU",
+          "tease": "Researchers trained a single policy to track 129,514 humanoid motions without a world model, matching the accuracy of model-based methods.",
+          "why": "Researchers trained a single policy to track 129,514 humanoid motions without a world model, matching the accuracy of model-based methods.",
+          "body": "QMimic, a model-free reinforcement learning approach from Thomas Bi, Carmelo Sferrazza, and Raffaello D'Andrea, scales up HE-FastSAC to train motion-tracking policies for humanoids at unprecedented speed. The method achieves this by eliminating the need for learned world models or differentiable simulator gradients that typically slow training. On the BONES-SEED dataset, QMimic trained a Unitree G1 robot policy to track all 129,514 motions in 10 minutes on a single RTX 5090 GPU with accuracy matching MimicNow, a recent world-model-based competitor.",
+          "action": "If you're building robot control systems or simulations, test QMimic as a faster alternative to world-model approaches,the reduced training time could accelerate iteration cycles. Buyers evaluating motion-tracking solutions should request benchmarks comparing this model-free approach against world-model methods for your specific hardware and motion datasets.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "http://arxiv.org/abs/2612.49114v1",
+          "sourceName": "arXiv",
+          "category": "research"
         }
       ],
-      "updatedAt": "2026-12-31T05:16:30.287Z"
+      "updatedAt": "2026-12-31T16:01:09.930Z"
     },
     {
       "date": "2026-12-30",
