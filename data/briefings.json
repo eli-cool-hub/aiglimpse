@@ -15,9 +15,20 @@
           "sourceUrl": "https://arxiv.org/abs/2502.03349",
           "sourceName": "arXiv",
           "category": "ethics"
+        },
+        {
+          "title": "Meta Pays Texas $150M to Settle Cambridge Analytica Privacy Claims",
+          "tease": "Meta will pay Texas $150 million over eight years to resolve privacy violations from the Cambridge Analytica scandal, bringing total settlements to $609 million.",
+          "why": "Meta will pay Texas $150 million over eight years to resolve privacy violations from the Cambridge Analytica scandal, bringing total settlements to $609 million.",
+          "body": "Meta reached a settlement with Texas to close out Cambridge Analytica-era privacy claims, according to AI Weekly. The $150 million payment will be made in annual installments over eight years, with the first due in January 2027. This settlement represents roughly one-third of what Meta paid to 48 other US states and territories in August.",
+          "action": "Review Meta's settlement details and compliance obligations if you build products integrating Meta APIs or handle user data. Consider how privacy settlements impact vendor risk assessments when evaluating platforms for your AI tools.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
+          "sourceName": "news.bloomberglaw.com",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2027-01-01T01:13:27.105Z"
+      "updatedAt": "2027-01-01T12:13:49.852Z"
     },
     {
       "date": "2026-12-31",
