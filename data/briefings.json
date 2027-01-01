@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "title": "The briefing for Friday, January 1, 2027",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Self-play simulation trains autonomous driving policy on 1.6B km",
+          "tease": "Gigaflow, a batched simulator, trained a driving policy without any human driving data by synthesizing 42 years of experience per hour on a single 8-GPU node.",
+          "why": "Gigaflow, a batched simulator, trained a driving policy without any human driving data by synthesizing 42 years of experience per hour on a single 8-GPU node.",
+          "body": "Researchers developed Gigaflow, a simulator that trains autonomous driving policies through pure self-play rather than human demonstrations. The resulting policy outperformed prior state-of-the-art methods when tested on real-world driving scenarios, despite never observing human drivers during training. According to the arxiv paper cited by AI Weekly, the approach accumulated 1.6 billion kilometers of simulated experience.",
+          "action": "If you're building autonomous systems or simulation tools, evaluate whether self-play training could reduce your dependence on expensive human data collection. Consider whether your GPU infrastructure can support high-throughput batch simulation similar to Gigaflow's approach.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://arxiv.org/abs/2502.03349",
+          "sourceName": "arXiv",
+          "category": "ethics"
+        }
+      ],
+      "updatedAt": "2027-01-01T01:13:27.105Z"
+    },
+    {
       "date": "2026-12-31",
       "title": "The briefing for Thursday, December 31, 2026",
       "dek": "What changed, who it affects, and the original reporting.",
