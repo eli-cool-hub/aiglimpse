@@ -26,9 +26,20 @@
           "sourceUrl": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
           "sourceName": "news.bloomberglaw.com",
           "category": "ethics"
+        },
+        {
+          "title": "Virginia Declares Cyber Emergency After Holiday Attacks on State Systems",
+          "tease": "Virginia Gov. Spanberger declared a 45-day state of emergency and activated the National Guard following cyberattacks on state agencies during Christmas.",
+          "why": "Virginia Gov. Spanberger declared a 45-day state of emergency and activated the National Guard following cyberattacks on state agencies during Christmas.",
+          "body": "Virginia's Department of Social Services and Department of Wildlife Resources were targeted in cyberattacks over the holiday period, prompting the emergency declaration on December 31. The order allocates $12 million in emergency funding, including $2 million for the Virginia Department of Military Affairs, according to NBC News. The activation of the National Guard signals the severity of the threat and represents a significant escalation in state-level cyber response.",
+          "action": "Review your organization's incident response protocols and ensure security tools can detect and respond to attacks during off-hours periods. Consider implementing AI-powered threat detection systems that operate continuously, especially if your infrastructure handles sensitive citizen data like social services agencies.",
+          "guide": "enterprise-ai-security-best-practices",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+          "sourceName": "NBC News",
+          "category": "ethics"
         }
       ],
-      "updatedAt": "2027-01-01T12:13:49.852Z"
+      "updatedAt": "2027-01-01T21:58:56.198Z"
     },
     {
       "date": "2026-12-31",
