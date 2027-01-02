@@ -15,9 +15,20 @@
           "sourceUrl": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/baptist-health-south-floridas-epic-ai-pilot-saves-analysts-136-hours/",
           "sourceName": "Becker's Hospital Review",
           "category": "industry"
+        },
+        {
+          "title": "Skild AI's S1 Robot Learns Soccer Through 140 Years of Self-Play",
+          "tease": "A humanoid robot mastered soccer by playing against itself in simulation, with no human demonstrations required.",
+          "why": "A humanoid robot mastered soccer by playing against itself in simulation, with no human demonstrations required.",
+          "body": "Skild AI trained its S1 humanoid robot using reinforcement learning in NVIDIA's Isaac Sim, where the robot competed against progressively improving versions of itself for roughly 140 simulated years with a single objective: score goals. The learned policy transferred directly to physical hardware for real-world matches, according to AI Weekly. The approach demonstrates how self-play can bootstrap complex motor skills without relying on human-provided examples.",
+          "action": "If you're building robotics applications, evaluate whether self-play simulation training could reduce your dependency on expensive human demonstrations. Consider whether NVIDIA's Isaac Sim or similar digital twins fit your development pipeline and hardware constraints.",
+          "guide": "nvidia-gpu-ai-infrastructure-guide",
+          "sourceUrl": "https://youtube.com/watch?v=lCDNzEXiloY",
+          "sourceName": "youtube.com",
+          "category": "robotics"
         }
       ],
-      "updatedAt": "2027-01-02T05:03:19.878Z"
+      "updatedAt": "2027-01-02T15:08:14.840Z"
     },
     {
       "date": "2027-01-01",
