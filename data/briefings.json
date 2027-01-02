@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "title": "The briefing for Saturday, January 2, 2027",
+      "dek": "What changed, who it affects, and the original reporting.",
+      "items": [
+        {
+          "title": "Epic's AI Assistant Saved Hospital Analysts 136 Hours in Two-Week Pilot",
+          "tease": "Baptist Health South Florida's analysts used Epic's new AI-powered build assistant to slash research and troubleshooting time by 136 hours across 29 team members.",
+          "why": "Baptist Health South Florida's analysts used Epic's new AI-powered build assistant to slash research and troubleshooting time by 136 hours across 29 team members.",
+          "body": "Baptist Health South Florida piloted Epic's Analyst Build Assistant, an AI tool designed to help the analysts who build and maintain the EHR system. The 29 analysts working across 25 Epic applications achieved high adoption rates, with 93% meeting a five-session threshold and 94% of tool responses receiving positive feedback, according to Becker's Hospital Review. Baptist Health shared its pilot findings with other Epic customers including Johns Hopkins Medicine, which is migrating to Epic for a 2027 go-live.",
+          "action": "If you manage EHR implementation teams, track how vendor-specific AI assistants measure productivity gains and adoption metrics - Baptist Health's 136-hour savings is a concrete benchmark. Consider requesting early access to AI tools from your vendors and structuring feedback loops to surface improvement opportunities for their development teams.",
+          "guide": "ai-coding-agents-developer-guide-2026",
+          "sourceUrl": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/baptist-health-south-floridas-epic-ai-pilot-saves-analysts-136-hours/",
+          "sourceName": "Becker's Hospital Review",
+          "category": "industry"
+        }
+      ],
+      "updatedAt": "2027-01-02T05:03:19.878Z"
+    },
+    {
       "date": "2027-01-01",
       "title": "The briefing for Friday, January 1, 2027",
       "dek": "What changed, who it affects, and the original reporting.",
